@@ -1,0 +1,18 @@
+.menu_option {
+--option-bg: var(--color-on-surface);
+--option-fg: var(--color-secondary);
+display: flex;
+background-color: var(--option-bg);
+color: var(--option-fg);
+font-size: $font-label;
+font-weight: bold;
+padding: $space-2;
+gap: $space-3;
+&--vertical {
+    flex-direction: column;
+}
+&:hover, &--vertical:hover {
+    --option-bg: var(--color-secondary);
+    --option-fg: var(--color-on-secondary);
+}   
+}
