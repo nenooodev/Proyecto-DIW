@@ -1,1 +1,15 @@
-.input
+.input {
+--color-bg: var(--color-surface);
+--color-fg: var(--color-on-surface-text);
+--color-border: var(--color-primary)
+background-color: var(--color-on-surface);
+color: var(--color-on-surface-text);
+border: var(--color-border);
+border-radius: $radius-full;
+padding: $space-2;
+font-size: $font-body;
+&--area {
+    padding: $space-2 $space-8 $space-8 $space-2;
+    border-radius: var($radius-lg);
+}
+}
