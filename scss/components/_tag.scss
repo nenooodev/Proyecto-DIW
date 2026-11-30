@@ -5,6 +5,8 @@ display: inline-flex;
 padding: $space-3 $space-2;
 gap: $space-2;
 border-radius: $radius-lg;
+font-size: $font-label;
+font-weight: bold;
 &--secondary {
     --tag-bg: var(--color-tag-bg);
     --tag-fg: var(--color-primary);
