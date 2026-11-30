@@ -2,10 +2,9 @@
 @use "../settings/variables" as *;
 
 .circle-button {
+    display: inline-flex;
     background-color: var(--color-surface);
     color: var(--color-on-surface-text);
-    width: fit-content;
-    height: fit-content;
     padding: $space-2;
     gap: $space-3;
     border-radius: $radius-full;

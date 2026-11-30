@@ -1,7 +1,8 @@
 .input {
 --color-bg: var(--color-surface);
 --color-fg: var(--color-on-surface-text);
---color-border: var(--color-primary)
+--color-border: var(--color-primary);
+display: inline-flex;
 background-color: var(--color-on-surface);
 color: var(--color-on-surface-text);
 border: var(--color-border);
