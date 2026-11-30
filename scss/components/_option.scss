@@ -1,0 +1,14 @@
+.option {
+--option-bg: var(--color-on-surface-bg);
+--option-fg: var(--color-primary);
+background-color: var(--option-bg);
+padding: $space-2;
+color: var(--option-fg);
+font-size: var($font-body);
+font-weight: bold;
+&:hover {
+@include elevation-1;
+--option-bg: var(--color-primary);
+--option-fg: var(--color-on-surface);
+}
+}

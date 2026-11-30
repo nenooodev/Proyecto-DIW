@@ -113,7 +113,7 @@
   .button--light {
     background-color: var(--color-secondary);
   }
-  .button:hover {
+  .button--light:hover {
     box-shadow: 0 0 4 rgba(0, 0, 0, 0.2) inset;
   }
   .button--reversed {
