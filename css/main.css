@@ -88,15 +88,17 @@
 @layer objects {
   .o-footer {
     display: flex;
+    width: 100%;
     padding: var(--space-2);
     gap: var(--space-4);
     justify-content: center;
   }
   .o_page-top-padding {
+    height: 100dvh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 3rem;
+    padding-top: 3rem;
   }
 }
 @layer components {
@@ -233,6 +235,7 @@
     font-weight: bold;
     padding: 0.5rem;
     gap: 0.5rem;
+    border-radius: 0.5rem;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
   }
   .search--big {

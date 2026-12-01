@@ -11,6 +11,7 @@
     font-weight: bold;
     padding: $space-2;
     gap: $space-2;
+    border-radius: $space-2;
     @include elevation-1;
 &--big {
 width: fit-content;
