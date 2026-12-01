@@ -12,6 +12,13 @@ padding: $space-2;
 gap: $space-3;
 &--vertical {
     flex-direction: column;
+    background-color: var(--option-bg);
+    color: var(--option-fg);
+    font-size: $font-label;
+    font-weight: bold;
+    padding: $space-2;
+    gap: $space-3;
+
 }
 &:hover, &--vertical:hover {
     --option-bg: var(--color-secondary);

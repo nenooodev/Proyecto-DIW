@@ -3,11 +3,15 @@
 .search {
     --search-bg: var(--color-surface);
     --search-fg: var(--color-on-surface-text);
+    display: block;
     width: 100%;
     background-color: var(--search-bg);
     color: var(--search-fg);
     font-size: $font-body;
     font-weight: bold;
+    padding: $space-2;
+    gap: $space-2;
+    @include elevation-1;
 &--big {
 width: fit-content;
 height: fit-content;

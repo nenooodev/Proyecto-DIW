@@ -6,7 +6,10 @@
 @layer settings   { @include meta.load-css("settings/custom-properties"); }
 @layer generic    { @include meta.load-css("generic/reset"); }
 @layer elements   { @include meta.load-css("elements/text");  }
-@layer objects    { @include meta.load-css("objects/footer"); /* ... */ }
+@layer objects    { 
+    @include meta.load-css("objects/footer"); 
+    @include meta.load-css("objects/page-top-padding"); 
+}
 @layer components { @include meta.load-css("components/button"); 
 @include meta.load-css("components/circle-button");
 @include meta.load-css("components/form");

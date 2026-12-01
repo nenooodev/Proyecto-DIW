@@ -1,0 +1,7 @@
+@use "../settings/variables" as *;
+.o_page-top-padding { 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: $space-12; 
+}
