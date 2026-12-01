@@ -1,3 +1,5 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
 .form {
     --form-bg: var(--color-on-surface-bg);
     --form-border: var(--color-primary);

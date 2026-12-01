@@ -1,3 +1,5 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
 .select {
     --select-bg: var(--color-on-surface-bg);
     --select-fg: var(--color-primary);

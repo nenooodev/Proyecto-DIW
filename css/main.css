@@ -127,6 +127,133 @@
     background-color: var(--disabled);
     color: var(--color-on-surface-text);
   }
+  .circle-button {
+    display: inline-flex;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface-text);
+    padding: 0.5rem;
+    gap: 0.75rem;
+    border-radius: 624.9375rem;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
+  }
+  .circle-button:hover {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    box-shadow: 0 0 4 rgba(0, 0, 0, 0.2) inset;
+  }
+  .form {
+    --form-bg: var(--color-on-surface-bg);
+    --form-border: var(--color-primary);
+    display: inline-flex;
+    background-color: var(--form-bg);
+    border: var(--form-border) solid;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    gap: 1rem;
+  }
+  .input {
+    --color-bg: var(--color-surface);
+    --color-fg: var(--color-on-surface-text);
+    --color-border: var(--color-primary);
+    display: inline-flex;
+    background-color: var(--color-on-surface);
+    color: var(--color-on-surface-text);
+    border: var(--color-border);
+    border-radius: 624.9375rem;
+    padding: 0.5rem;
+    font-size: 1rem;
+  }
+  .input--area {
+    padding: 0.5rem 2rem 2rem 0.5rem;
+    border-radius: var(1rem);
+  }
+  .menu_option {
+    --option-bg: var(--color-on-surface);
+    --option-fg: var(--color-secondary);
+    display: flex;
+    background-color: var(--option-bg);
+    color: var(--option-fg);
+    font-size: 0.875rem;
+    font-weight: bold;
+    padding: 0.5rem;
+    gap: 0.75rem;
+  }
+  .menu_option--vertical {
+    flex-direction: column;
+  }
+  .menu_option:hover, .menu_option--vertical:hover {
+    --option-bg: var(--color-secondary);
+    --option-fg: var(--color-on-secondary);
+  }
+  .option {
+    --option-bg: var(--color-on-surface-bg);
+    --option-fg: var(--color-primary);
+    display: inline-flex;
+    background-color: var(--option-bg);
+    padding: 0.5rem;
+    color: var(--option-fg);
+    font-size: var(1rem);
+    font-weight: bold;
+  }
+  .option:hover {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
+    --option-bg: var(--color-primary);
+    --option-fg: var(--color-on-surface);
+  }
+  .review {
+    --review-bg: var(--color-on-surface-bg);
+    --review-border: var(--color-primary);
+    --review-fg: var(--color-on-surface-text);
+    display: inline-flex;
+    background-color: var(--review-bg);
+    color: var(--review-fg);
+    border: var(--review-border) solid;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    gap: 0.75rem;
+  }
+  .search {
+    --search-bg: var(--color-surface);
+    --search-fg: var(--color-on-surface-text);
+    width: 100%;
+    background-color: var(--search-bg);
+    color: var(--search-fg);
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  .search--big {
+    width: fit-content;
+    height: fit-content;
+  }
+  .select {
+    --select-bg: var(--color-on-surface-bg);
+    --select-fg: var(--color-primary);
+    display: inline-flex;
+    background-color: var(--select-bg);
+    color: var(--select-fg);
+    border: solid var(--select-fg);
+    font-size: 0.875rem;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
+  }
+  .select:hover {
+    box-shadow: 0 0 4 rgba(0, 0, 0, 0.2) inset;
+  }
+  .tag {
+    --tag-bg: var(--color-primary);
+    --tag-fg: var(--color-on-primary);
+    display: inline-flex;
+    padding: 0.75rem 0.5rem;
+    gap: 0.5rem;
+    border-radius: 1rem;
+    font-size: 0.875rem;
+    font-weight: bold;
+  }
+  .tag--secondary {
+    --tag-bg: var(--color-tag-bg);
+    --tag-fg: var(--color-primary);
+  }
 }
 /*@layer utilities  { @include meta.load-css("utilities/visually-hidden"); }*/
 @layer tools {}

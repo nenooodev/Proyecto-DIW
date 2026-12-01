@@ -1,3 +1,5 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
 .review {
     --review-bg: var(--color-on-surface-bg);
     --review-border: var(--color-primary);

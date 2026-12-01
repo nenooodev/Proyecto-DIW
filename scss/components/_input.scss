@@ -1,3 +1,5 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
 .input {
 --color-bg: var(--color-surface);
 --color-fg: var(--color-on-surface-text);

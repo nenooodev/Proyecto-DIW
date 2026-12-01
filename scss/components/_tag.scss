@@ -1,3 +1,5 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
 .tag {
 --tag-bg: var(--color-primary);
 --tag-fg: var(--color-on-primary);

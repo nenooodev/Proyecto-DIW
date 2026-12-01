@@ -1,3 +1,5 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
 .search {
     --search-bg: var(--color-surface);
     --search-fg: var(--color-on-surface-text);

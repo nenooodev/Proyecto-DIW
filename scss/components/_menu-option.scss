@@ -1,3 +1,5 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
 .menu_option {
 --option-bg: var(--color-on-surface);
 --option-fg: var(--color-secondary);
