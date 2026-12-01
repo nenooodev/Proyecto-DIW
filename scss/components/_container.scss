@@ -1,7 +1,7 @@
 .container {
     --form-bg: var(--color-on-surface-bg);
     --form-border: var(--color-primary);
-    width: 100%;
+    display: inline-flex;
     background-color: var(--form-bg);
     border: var(--form-border) solid;
 }
