@@ -1,0 +1,8 @@
+.search {
+    --search-bg: var(--color-surface);
+    --search-fg: var(--color-on-surface-text);
+    background-color: var(--search-bg);
+    color: var(--search-fg);
+    font-size: $font-body;
+    font-weight: bold;
+}
