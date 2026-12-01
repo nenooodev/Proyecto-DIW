@@ -1,0 +1,14 @@
+.review {
+    --review-bg: var(--color-on-surface-bg);
+    --review-border: var(--color-primary);
+    --review-fg: var(--color-on-surface-text);
+    display: inline-flex;
+    background-color: var(--review-bg);
+    color: var(--review-fg);
+    border: var(--review-border) solid;
+    font-size: $font-heading-3;
+    font-weight: bold;
+    border-radius: $space-2;
+    padding: $space-2;
+    gap: $space-3;
+}
