@@ -1,6 +1,9 @@
 // main.scss
 @use "sass:meta";
 
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;700&display=swap');
+
+
 @layer settings, generic, elements, objects, components, utilities;
 
 @layer settings   { @include meta.load-css("settings/custom-properties"); }

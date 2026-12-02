@@ -1,5 +1,5 @@
 // generic/_reset.scss
-*, *::before, *::after { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: border-box; text-decoration: none}
 body { margin: 0; }
 img, picture, video, svg { display: block; max-width: 100%; height: auto; }
 input, button, textarea, select { font: inherit; }

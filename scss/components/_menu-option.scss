@@ -8,13 +8,16 @@ background-color: var(--option-bg);
 color: var(--option-fg);
 font-size: $font-label;
 font-weight: bold;
+font-family: $font-mukta;
 padding: $space-2;
 gap: $space-3;
 &--vertical {
+    display: flex;
     flex-direction: column;
     background-color: var(--option-bg);
     color: var(--option-fg);
     font-size: $font-label;
+    font-family: $font-mukta;
     font-weight: bold;
     padding: $space-2;
     gap: $space-3;
