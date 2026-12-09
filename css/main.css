@@ -95,6 +95,30 @@
     gap: var(--space-4);
     justify-content: center;
   }
+  .map {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+  }
+  .map--home {
+    background-image: url("../img/map-home.png");
+  }
+  .map--place-preview {
+    background-image: url("../img/map-place-preview.png");
+    background-position: 87.96% 0;
+    background-size: 304.63% 100%;
+  }
+  .map--in-route {
+    background-image: url("../img/map-in-route.jpg");
+  }
+  .map--start-route {
+    background-image: url("../img/map-start-route.png");
+    background-position: 77.47% 105.19%;
+    background-size: 197.12% 105.01%;
+  }
   .o_page-top-padding {
     height: 100dvh;
     display: flex;
