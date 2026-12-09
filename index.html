@@ -12,28 +12,36 @@
         <link rel="stylesheet" href="css/main.css" />
         <script src="JS/app.js"></script>
     </head>
-    <body class="o_page-top-padding">
+    <body class="o_page--padding">
         <header class="header">
             <a class="search" href="search.html">
                 <div class="search__icon" aria-hidden="true"></div>
                 <p class="search__text text-heading-3-bold">¿What's your next destiny?</p>
             </a>
         </header>
-        <main class="map map--home" aria-label="Mapa de rutas accesibles"></main>
+        <main class="map" aria-label="Mapa de rutas accesibles"></main>
         <footer>
-            <nav class="o-footer" aria-label="Menú principal">
-                <figure class="menu_option--vertical">
-                    <div class="settings__icon" aria-hidden="true"></div>
-                    <figcaption class="option__text">Settings</figcaption>
-                </figure>
-                <figure class="menu_option--vertical">
-                    <div class="bookmarks__icon" aria-hidden="true"></div>
-                    <figcaption class="option__text">Bookmarks</figcaption>
-                </figure>
-                <figure class="menu_option--vertical">
-                    <div class="account__icon" aria-hidden="true"></div>
-                    <figcaption class="option__text">Account</figcaption>
-                </figure>
+            <nav aria-label="Menú principal">
+                <ul>
+                    <li class="menu_option--vertical">
+                        <a href="/settings">
+                            <div class="settings__icon" aria-hidden="true"></div>
+                            <span class="option__text">Settings</span>
+                        </a>
+                    </li>
+                    <li class="menu_option--vertical">
+                        <a href="/bookmarks">
+                            <div class="bookmarks__icon" aria-hidden="true"></div>
+                            <span class="option__text">Bookmarks</span>
+                        </a>
+                    </li>
+                    <li class="menu_option--vertical">
+                        <a href="/account">
+                            <div class="account__icon" aria-hidden="true"></div>
+                            <span class="option__text">Account</span>
+                        </a>
+                    </li>
+                </ul>
             </nav>
         </footer>
     </body>
