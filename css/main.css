@@ -90,10 +90,6 @@
     width: 100%;
     background-color: var(--color-surface);
   }
-  .footer--actions {
-    background-color: var(--color-on-surface);
-    padding-block: 0.5rem;
-  }
   nav {
     width: 100%;
   }
@@ -124,7 +120,8 @@
   }
 }
 @layer components {
-  .button {
+  .button,
+  .button--light {
     --button-bg: var(--color-primary);
     --button-fg: var(--color-on-primary);
     display: inline-flex;
@@ -143,29 +140,17 @@
     cursor: pointer;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
   }
-  .button:hover {
+  .button:hover,
+  .button--light:hover {
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
   }
   .button--light {
     --button-bg: var(--color-secondary);
     --button-fg: var(--color-on-secondary);
-    background-color: var(--button-bg);
-    color: var(--button-fg);
-    padding: 0.5rem;
-    border-radius: 0.5rem;
-    font-size: 0.875rem;
-    font-weight: bold;
-    box-shadow: 0 4px 8px 0 --color-secondary, 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
-  }
-  .button--light:hover {
-    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
   }
   .button--reversed {
     background-color: var(--color-on-surface);
     color: var(--color-secondary);
-  }
-  .button--reversed:hover {
-    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
   }
   .button--disabled {
     background-color: var(--disabled);
@@ -186,6 +171,10 @@
     background-color: var(--color-primary);
     color: var(--color-surface);
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
+  }
+  .footer--actions {
+    background-color: var(--color-on-surface);
+    padding-block: 0.5rem;
   }
   .form {
     display: inline-flex;

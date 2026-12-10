@@ -1,36 +1,36 @@
 @use "../tools/mixins" as *;
 @use "../settings/variables" as *;
-.button {
---button-bg: var(--color-primary);
---button-fg: var(--color-on-primary);
-display: inline-flex;
-align-items: center;
-justify-content: center;
-background-color: var(--button-bg);
-color: var(--button-fg);
-width: 90px;
-height: 48px;
-padding: $space-2;
-border-radius: $radius-md;
-font-family: $font-mukta;
-font-size: $font-label;
-font-weight: bold;
-cursor: pointer;
-@include elevation-1;
-&:hover {@include elevation-0}
-&--light {
-    --button-bg: var(--color-secondary);
-    --button-fg: var(--color-on-secondary);
+
+.button,
+.button--light {
+    --button-bg: var(--color-primary);
+    --button-fg: var(--color-on-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background-color: var(--button-bg);
     color: var(--button-fg);
+    width: 90px;
+    height: 48px;
     padding: $space-2;
+    border: 0;
     border-radius: $radius-md;
+    font-family: $font-mukta;
     font-size: $font-label;
     font-weight: bold;
-    @include elevation-1(--color-secondary);
+    cursor: pointer;
+    @include elevation-1;
+
+    &:hover {
+        @include elevation-0;
+    }
 }
-&--light:hover {@include elevation-0}
-&--reversed {background-color: var(--color-on-surface); color: var(--color-secondary);}
-&--reversed:hover {@include elevation-0}
-&--disabled {background-color: var(--disabled); color: var(--color-on-surface-text);}
+
+.button {
+    &--light {
+        --button-bg: var(--color-secondary);
+        --button-fg: var(--color-on-secondary);
+    }
+    &--reversed {background-color: var(--color-on-surface); color: var(--color-secondary);}
+    &--disabled {background-color: var(--disabled); color: var(--color-on-surface-text);}
 }

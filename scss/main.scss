@@ -16,6 +16,7 @@
 }
 @layer components { @include meta.load-css("components/button"); 
     @include meta.load-css("components/circle-button");
+    @include meta.load-css("components/footer");
     @include meta.load-css("components/form");
     @include meta.load-css("components/input");
     @include meta.load-css("components/menu-option");
