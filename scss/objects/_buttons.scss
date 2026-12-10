@@ -1,0 +1,7 @@
+@use "../settings/variables" as *;
+.o_buttons-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-6;
+}

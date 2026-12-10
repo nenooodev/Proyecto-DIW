@@ -12,6 +12,7 @@
 @layer objects    { 
     @include meta.load-css("objects/search-results"); 
     @include meta.load-css("objects/search"); 
+    @include meta.load-css("objects/buttons"); 
 }
 @layer components { @include meta.load-css("components/button"); 
     @include meta.load-css("components/circle-button");

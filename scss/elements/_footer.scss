@@ -1,5 +1,13 @@
+@use "../settings/variables" as *;
+
 footer {
     width: 100%;
     background-color: var(--color-surface);
- 
+}
+
+.footer {
+    &--actions {
+        background-color: var(--color-on-surface);
+        padding-block: $space-2;
+    }
 }

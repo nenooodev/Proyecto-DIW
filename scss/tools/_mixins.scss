@@ -4,7 +4,7 @@
     0 8px 4px 0 $color-3 inset;
 }
 @mixin elevation-0($color: rgba(0,0,0,20%)) {
-    box-shadow: 0 0 4 $color inset;
+    box-shadow: 0 0 4px $color inset;
 }
 
 @mixin container($color: var(--color-primary)) {
