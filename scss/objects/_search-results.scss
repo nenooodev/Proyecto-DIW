@@ -1,0 +1,6 @@
+@use "../settings/variables" as *;
+.o_search-results {
+ display: flex;
+ flex-direction: column;
+ gap: $space-1;   
+}

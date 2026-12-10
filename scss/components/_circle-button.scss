@@ -5,6 +5,8 @@
     display: inline-flex;
     background-color: var(--color-surface);
     color: var(--color-on-surface-text);
+    width: $space-12;
+    height: $space-12;
     padding: $space-2;
     gap: $space-3;
     border-radius: $radius-full;
