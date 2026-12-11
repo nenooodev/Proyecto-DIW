@@ -1,8 +1,13 @@
 @use "../settings/variables" as *;
 
-.place-info__photo {
+.place-info__photo,
+.route-info__photo {
     margin-inline: $space-2;
     border-radius: $radius-lg;
+}
+
+.route-info__subtitle {
+    margin-left: $space-6;
 }
 
 .search__text {
