@@ -1,0 +1,8 @@
+@use "../settings/variables" as *;
+.o_info-minipanel {
+    display: flex;
+    width: fit-content;
+    height: fit-content;
+    gap: $space-8;
+    justify-content: center;
+}

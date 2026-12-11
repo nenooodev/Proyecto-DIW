@@ -7,12 +7,14 @@
 display: inline-flex;
 background-color: var(--color-on-surface);
 color: var(--color-on-surface-text);
-border: var(--color-border);
+border: 1px solid var(--color-border);
 border-radius: $radius-full;
 padding: $space-2;
+font-family: $font-ek-mukta;
 font-size: $font-body;
+font-weight: 400;
 &--area {
     padding: $space-2 $space-8 $space-8 $space-2;
-    border-radius: var($radius-lg);
+    border-radius: $radius-lg;
 }
 }

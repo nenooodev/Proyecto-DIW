@@ -1,4 +1,31 @@
-h1 { font: var(--font-heading-1); }
-h2 { font: var(--font-heading-2); }
-h3 { font: var(--font-heading-3); }
-p {font: var(--font-body)};
+@use "../settings/variables" as *;
+
+body {
+    font-family: $font-ek-mukta;
+    font-size: $font-body;
+    font-weight: 400;
+}
+
+h1 {
+    font-family: $font-merriweather;
+    font-size: $font-heading-1;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: $font-merriweather;
+    font-size: $font-heading-2;
+    font-weight: 700;
+}
+
+h3 {
+    font-family: $font-merriweather;
+    font-size: $font-heading-3;
+    font-weight: 400;
+}
+
+p {
+    font-family: $font-ek-mukta;
+    font-size: $font-body;
+    font-weight: 400;
+}

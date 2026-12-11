@@ -1,3 +1,14 @@
+@use "../settings/variables" as *; 
 .info-container {
---bg: var(--color-on-surface)
+--color-bg: var(--color-on-surface);
+--color-fg: var(--color-primary);
+background-color: var(--color-bg);
+color: var(--color-fg);
+display: flex;
+width: 100%;
+flex-direction: column;
+justify-content: center;
+padding: 0 $space-4 0 $space-4;
+gap: $space-4;
+border-radius: $radius-lg;
 }

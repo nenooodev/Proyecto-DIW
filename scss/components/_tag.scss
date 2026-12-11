@@ -3,14 +3,29 @@
 .tag {
 --tag-bg: var(--color-primary);
 --tag-fg: var(--color-on-primary);
-display: inline-flex;
+background-color: var(--tag-bg);
+color: var(--tag-fg);
+width: fit-content;
+height: fit-content;
 padding: $space-3 $space-2;
 gap: $space-2;
 border-radius: $radius-lg;
 font-size: $font-label;
+font-family: $font-ek-mukta;
 font-weight: bold;
 &--secondary {
     --tag-bg: var(--color-tag-bg);
     --tag-fg: var(--color-primary);
+    background-color: var(--tag-bg);
+    width: fit-content;
+    height: fit-content;
+    color: var(--tag-fg);
+    display: inline-flex;
+    padding: $space-3 $space-2;
+    gap: $space-2;
+    border-radius: $radius-lg;
+    font-family: $font-ek-mukta;
+    font-size: $font-label;
+    font-weight: bold;
 }
 }

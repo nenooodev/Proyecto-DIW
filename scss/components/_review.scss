@@ -4,11 +4,40 @@
     --review-bg: var(--color-on-surface-bg);
     --review-fg: var(--color-on-surface-text);
     display: inline-flex;
+    flex-direction: column;
     color: var(--review-fg);
-    font-size: $font-heading-3;
-    font-weight: bold;
+    width: 100%;
+    font-family: $font-ek-mukta;
+    font-size: $font-body;
+    font-weight: 400;
     border-radius: $space-2;
     padding: $space-2;
     gap: $space-3;
     @include container;
+}
+.review--username,
+.review__name {
+    font-family: $font-merriweather;
+    font-size: $font-heading-3;
+    font-weight: bold;
+}
+.review--comment,
+.review--rating,
+.review__score,
+.review__text {
+    font-family: $font-ek-mukta;
+    font-size: $font-body;
+    font-weight: 400;
+}
+.review__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-2;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.review__actions {
+    display: flex;
+    justify-content: flex-end;
 }

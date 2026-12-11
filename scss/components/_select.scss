@@ -7,7 +7,11 @@
     background-color: var(--select-bg);
     color: var(--select-fg);
     border: solid var(--select-fg);
+    font-family: $font-ek-mukta;
     font-size: $font-label;
+    font-weight: 400;
+    padding: $space-2 $space-3;
+    border-radius: $radius-full;
     @include elevation-1;
 &:hover {@include elevation-0;}
 }

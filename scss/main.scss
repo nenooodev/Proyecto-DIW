@@ -1,18 +1,21 @@
 // main.scss
 @use "sass:meta";
 
-@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ek+Mukta:wght@400;700&family=Merriweather+Sans:wght@400;700&display=swap');
 
 
 @layer settings, generic, elements, objects, components, utilities;
 
 @layer settings   { @include meta.load-css("settings/custom-properties"); }
 @layer generic    { @include meta.load-css("generic/reset"); }
-@layer elements   { @include meta.load-css("elements/text"); @include meta.load-css("elements/footer"); @include meta.load-css("elements/nav"); @include meta.load-css("elements/ul"); }
+@layer elements   { @include meta.load-css("elements/text"); @include meta.load-css("elements/footer"); @include meta.load-css("elements/nav"); }
 @layer objects    { 
     @include meta.load-css("objects/search-results"); 
     @include meta.load-css("objects/search"); 
     @include meta.load-css("objects/buttons"); 
+    @include meta.load-css("objects/footer-menu"); 
+    @include meta.load-css("objects/info-minipanel"); 
+    @include meta.load-css("objects/review-form"); 
 }
 @layer components { @include meta.load-css("components/button"); 
     @include meta.load-css("components/circle-button");
@@ -26,7 +29,10 @@
 @include meta.load-css("components/select");
 @include meta.load-css("components/tag");
 @include meta.load-css("components/map");
-@include meta.load-css("components/page"); 
+@include meta.load-css("components/page");
+@include meta.load-css("components/info-container");
+@include meta.load-css("components/info-panel");
+@include meta.load-css("components/place-info");
 }
-/*@layer utilities  { @include meta.load-css("utilities/visually-hidden"); }*/
+@layer utilities  { @include meta.load-css("utilities/visually-hidden"); }
 @layer tools  { @include meta.load-css("tools/mixins"); }

@@ -1,0 +1,17 @@
+@use "../settings/variables" as *;
+
+.place-info__photo {
+    margin-inline: $space-2;
+    border-radius: $radius-lg;
+}
+
+.search__text {
+    margin: 0;
+}
+
+.reviews {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    width: 100%;
+}

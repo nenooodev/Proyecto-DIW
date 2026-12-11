@@ -15,7 +15,7 @@
     padding: $space-2;
     border: 0;
     border-radius: $radius-md;
-    font-family: $font-mukta;
+    font-family: $font-ek-mukta;
     font-size: $font-label;
     font-weight: bold;
     cursor: pointer;
@@ -32,5 +32,5 @@
         --button-fg: var(--color-on-secondary);
     }
     &--reversed {background-color: var(--color-on-surface); color: var(--color-secondary);}
-    &--disabled {background-color: var(--disabled); color: var(--color-on-surface-text);}
+    &--disabled {background-color: var(--color-deactivated); color: var(--color-on-deactivated);}
 }

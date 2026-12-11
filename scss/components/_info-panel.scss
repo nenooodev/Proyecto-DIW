@@ -1,0 +1,16 @@
+@use "../settings/variables" as *;
+.info-panel {
+    display: flex;
+    width: 100%;
+    justify-content: start;
+&--title {
+    font-size: $font-heading-2;
+    font-family: $font-merriweather;
+    font-weight: bold;
+}
+&--subtitle {
+    font-size: $font-heading-3;
+    font-family: $font-ek-mukta;
+    
+}
+}

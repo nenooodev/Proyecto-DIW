@@ -27,7 +27,9 @@ $font-heading-3: f.rem(20px); // 1.25rem — usuario, categorías, rating
 $font-body: f.rem(16px); // 1rem — texto principal
 $font-label: f.rem(14px); // 0.875rem — texto de botones
 $font-caption: f.rem(14px); // 0.875rem — anotaciones y textos auxiliares
-$font-mukta: "Mukta", "sans-serif";
+// Familias de Figma: Ek Mukta para texto y Merriweather Sans para títulos.
+$font-ek-mukta: "Ek Mukta", "sans-serif";
+$font-merriweather: "Merriweather Sans", "sans-serif";
 
 // Anchura de lienzo / breakpoints (variable "Width" de Figma)
 $width-mobile: f.rem(400px); // 25rem
