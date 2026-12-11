@@ -5,23 +5,35 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="color-scheme" content="light dark" />
         <title>Proyecto DIW | Search</title>
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+        />
         <link rel="stylesheet" href="css/main.css" />
     </head>
     <body class="page">
         <header class="o_search">
-            <a class="circle-button" href="index.html"></a>
+            <a class="circle-button" href="index.html" aria-label="Volver">
+                <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+            </a>
             <div class="search">
-                <div class="search__icon" aria-hidden="true"></div>
+                <span class="material-symbols-rounded search__icon" aria-hidden="true">search</span>
                 <p class="search__text text-heading-3-bold"></p>
             </div>
         </header>
         <main class="o_search-results">
-            <div class="restaurant__icon" aria-hidden="true"></div>
-            <a href="place-preview.html" class="menu_option">Bar Antonio</a>
-            <div class="restaurant__icon" aria-hidden="true"></div>
-            <a href="place-preview.html" class="menu_option">Bar Manolo</a>
-            <div class="restaurant__icon" aria-hidden="true"></div>
-            <a href="place-preview.html" class="menu_option">Bar Juana La Loca</a>
+            <a href="place-preview.html" class="menu_option">
+                <span class="material-symbols-rounded restaurant__icon" aria-hidden="true">restaurant</span>
+                Bar Antonio
+            </a>
+            <a href="place-preview.html" class="menu_option">
+                <span class="material-symbols-rounded restaurant__icon" aria-hidden="true">restaurant</span>
+                Bar Manolo
+            </a>
+            <a href="place-preview.html" class="menu_option">
+                <span class="material-symbols-rounded restaurant__icon" aria-hidden="true">restaurant</span>
+                Bar Juana La Loca
+            </a>
         </main>
     </body>
 </html>

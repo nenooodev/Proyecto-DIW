@@ -8,6 +8,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    gap: $space-3;
     background-color: var(--button-bg);
     color: var(--button-fg);
     width: 90px;

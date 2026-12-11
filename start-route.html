@@ -9,42 +9,61 @@
             name="description"
             content="Mapa y datos de la ruta a Bar Manolo antes de empezar."
         />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+        />
         <link rel="stylesheet" href="css/main.css" />
     </head>
     <body class="page--padding-auto">
         <header class="info-container info-container--top">
             <div class="o_search">
-                <a class="circle-button" href="index.html" aria-label="Volver"></a>
+                <a class="circle-button" href="index.html" aria-label="Volver">
+                    <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                </a>
 
                 <search class="search" aria-label="Lugar actual">
+                    <span class="material-symbols-rounded search__icon" aria-hidden="true">search</span>
                     <p class="search__text">Bar Manolo</p>
                 </search>
             </div>
 
             <form class="o_route-form" aria-label="Datos de la ruta" method="get">
-                <input
-                    class="input input--padding"
-                    type="text"
-                    name="origin"
-                    aria-label="Origen"
-                    placeholder="Tu ubicación"
-                />
+                <div class="route-form__field">
+                    <span class="material-symbols-rounded route-form__icon" aria-hidden="true">navigation</span>
+                    <input
+                        class="input input--padding"
+                        type="text"
+                        name="origin"
+                        aria-label="Origen"
+                        placeholder="Tu ubicación"
+                    />
+                </div>
 
-                <input
-                    class="input input--padding"
-                    type="text"
-                    name="destination"
-                    aria-label="Destino"
-                    placeholder="Bar Manolo"
-                />
+                <div class="route-form__field">
+                    <span class="material-symbols-rounded route-form__icon" aria-hidden="true">location_on</span>
+                    <input
+                        class="input input--padding"
+                        type="text"
+                        name="destination"
+                        aria-label="Destino"
+                        placeholder="Bar Manolo"
+                    />
+                </div>
             </form>
         </header>
 
         <main class="map map--start-route" aria-label="Mapa de la ruta a Bar Manolo"></main>
 
         <footer class="o_buttons-group o_buttons-group--bottom">
-            <a class="button" href="in-route.html" lang="en">Go</a>
-            <a class="button button--light" href="route-info.html" lang="en">Info</a>
+            <a class="button" href="in-route.html" lang="en">
+                <span class="material-symbols-rounded button__icon" aria-hidden="true">my_location</span>
+                Go
+            </a>
+            <a class="button button--light" href="route-info.html" lang="en">
+                <span class="material-symbols-rounded button__icon" aria-hidden="true">visibility</span>
+                Info
+            </a>
         </footer>
     </body>
 </html>

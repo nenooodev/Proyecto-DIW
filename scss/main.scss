@@ -38,3 +38,6 @@
 }
 @layer utilities  { @include meta.load-css("utilities/visually-hidden"); }
 @layer tools  { @include meta.load-css("tools/mixins"); }
+// Iconos sin capa a propósito: deben ganar al font-size: 24px por defecto de
+// la hoja de Material Symbols de Google (ver components/_icon.scss).
+@include meta.load-css("components/icon");

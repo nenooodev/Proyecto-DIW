@@ -17,6 +17,9 @@
 }
 .review--username,
 .review__name {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
     font-family: $font-merriweather;
     font-size: $font-heading-3;
     font-weight: bold;

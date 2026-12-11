@@ -9,11 +9,18 @@
             name="description"
             content="Ruta en curso a Bar Manolo: próximo checkpoint, tiempo restante y hora de llegada."
         />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+        />
         <link rel="stylesheet" href="css/main.css" />
     </head>
     <body class="page--padding-auto">
         <header class="info-container info-container--top route-indicator">
-            <p class="route-indicator__distance">10km</p>
+            <p class="route-indicator__distance">
+                <span class="material-symbols-rounded route-indicator__icon" aria-hidden="true">arrow_upward</span>
+                10km
+            </p>
             <h1 class="info-panel--title route-indicator__heading" lang="en">
                 Next checkpoint
             </h1>
@@ -26,7 +33,9 @@
                 class="circle-button"
                 href="start-route.html"
                 aria-label="Terminar ruta"
-            ></a>
+            >
+                <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">close</span>
+            </a>
 
             <div class="route-status__info">
                 <p class="info-panel--title route-status__time">0 min</p>

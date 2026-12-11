@@ -6,3 +6,14 @@
     gap: $space-4;
     width: 100%;
 }
+
+.route-form__field {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    width: 100%;
+
+    & > .input {
+        flex: 1;
+    }
+}

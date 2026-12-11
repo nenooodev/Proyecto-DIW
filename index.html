@@ -9,13 +9,17 @@
             name="description"
             content="Search for your next destiny, with accesibility in mind"
         />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+        />
         <link rel="stylesheet" href="css/main.css" />
         <script src="JS/app.js"></script>
     </head>
     <body class="page--padding-auto">
         <header class="o_search">
             <a class="search" href="search.html">
-                <div class="search__icon" aria-hidden="true"></div>
+                <span class="material-symbols-rounded search__icon" aria-hidden="true">search</span>
                 <p class="search__text">¿What's your next destiny?</p>
             </a>
         </header>
@@ -23,21 +27,29 @@
         <footer>
             <nav aria-label="Menú principal">
                 <ul class="o_footer-menu">
-                    <li class="menu_option--vertical">
-                        <a href="/settings">
-                            <div class="settings__icon" aria-hidden="true"></div>
+                    <li>
+                        <a href="/settings" class="menu_option--vertical">
+                            <span class="material-symbols-rounded" aria-hidden="true"
+                                >settings</span
+                            >
                             <span class="option__text">Settings</span>
                         </a>
                     </li>
-                    <li class="menu_option--vertical">
-                        <a href="/bookmarks">
-                            <div class="bookmarks__icon" aria-hidden="true"></div>
+                    <li>
+                        <a href="/bookmarks" class="menu_option--vertical">
+                            <span
+                                class="material-symbols-rounded bookmarks__icon"
+                                aria-hidden="true"
+                                >bookmark</span
+                            >
                             <span class="option__text">Bookmarks</span>
                         </a>
                     </li>
-                    <li class="menu_option--vertical">
-                        <a href="/account">
-                            <div class="account__icon" aria-hidden="true"></div>
+                    <li>
+                        <a href="/account" class="menu_option--vertical">
+                            <span class="material-symbols-rounded account__icon" aria-hidden="true"
+                                >account_circle</span
+                            >
                             <span class="option__text">Account</span>
                         </a>
                     </li>

@@ -4,6 +4,7 @@
 --option-bg: var(--color-on-surface);
 --option-fg: var(--color-secondary);
 display: flex;
+align-items: center;
 background-color: var(--option-bg);
 color: var(--option-fg);
 font-size: $font-label;
@@ -14,6 +15,7 @@ gap: $space-3;
 &--vertical {
     display: flex;
     flex-direction: column;
+    align-items: center;
     background-color: var(--option-bg);
     color: var(--option-fg);
     font-size: $font-label;
