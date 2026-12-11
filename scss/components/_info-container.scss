@@ -12,3 +12,11 @@ padding: 0 $space-4 0 $space-4;
 gap: $space-4;
 border-radius: $radius-lg;
 }
+.info-container--top {
+padding-block: $space-3 $space-4;
+border-radius: 0 0 $radius-lg $radius-lg;
+}
+.info-photo {
+margin-inline: $space-2;
+border-radius: $radius-lg;
+}

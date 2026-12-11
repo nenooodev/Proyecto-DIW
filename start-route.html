@@ -5,37 +5,46 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="color-scheme" content="light dark" />
         <title>Proyecto DIW | Start Route</title>
+        <meta
+            name="description"
+            content="Mapa y datos de la ruta a Bar Manolo antes de empezar."
+        />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body>
-        <header class="header">
-            <a class="search__back-button" href="index.html"></a>
-            <div class="search">
-                <div class="search__icon" aria-hidden="true"></div>
-                <p class="search__text text-heading-3-bold">Bar Manolo</p>
-            </div>
-            <form class="route__form">
-                <label class="route__field">
-                    <span class="origin__icon" aria-hidden="true"></span>
-                    <input class="input" type="text" placeholder="Origen" />
-                </label>
+    <body class="page--padding-auto">
+        <header class="info-container info-container--top">
+            <div class="o_search">
+                <a class="circle-button" href="index.html" aria-label="Volver"></a>
 
-                <label class="route__field">
-                    <span class="destination__icon" aria-hidden="true"></span>
-                    <input class="input" type="text" placeholder="Destino" />
-                </label>
+                <search class="search" aria-label="Lugar actual">
+                    <p class="search__text">Bar Manolo</p>
+                </search>
+            </div>
+
+            <form class="o_route-form" aria-label="Datos de la ruta" method="get">
+                <input
+                    class="input input--padding"
+                    type="text"
+                    name="origin"
+                    aria-label="Origen"
+                    placeholder="Tu ubicación"
+                />
+
+                <input
+                    class="input input--padding"
+                    type="text"
+                    name="destination"
+                    aria-label="Destino"
+                    placeholder="Bar Manolo"
+                />
             </form>
         </header>
-        <main class="map map--start-route"></main>
-        <footer>
-            <a class="button--cta" href="start-route.html">
-                <div class="go__icon" aria-hidden="true"></div>
-                Go
-            </a>
-            <a class="button">
-                <div class="info__icon" aria-hidden="true"></div>
-                Info
-            </a>
+
+        <main class="map map--start-route" aria-label="Mapa de la ruta a Bar Manolo"></main>
+
+        <footer class="o_buttons-group o_buttons-group--bottom">
+            <a class="button" href="in-route.html" lang="en">Go</a>
+            <a class="button button--light" href="route-info.html" lang="en">Info</a>
         </footer>
     </body>
 </html>

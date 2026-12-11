@@ -15,7 +15,8 @@
     @include meta.load-css("objects/buttons"); 
     @include meta.load-css("objects/footer-menu"); 
     @include meta.load-css("objects/info-minipanel"); 
-    @include meta.load-css("objects/review-form"); 
+    @include meta.load-css("objects/review-form");
+    @include meta.load-css("objects/route-form"); 
 }
 @layer components { @include meta.load-css("components/button"); 
     @include meta.load-css("components/circle-button");
@@ -32,7 +33,6 @@
 @include meta.load-css("components/page");
 @include meta.load-css("components/info-container");
 @include meta.load-css("components/info-panel");
-@include meta.load-css("components/place-info");
 }
 @layer utilities  { @include meta.load-css("utilities/visually-hidden"); }
 @layer tools  { @include meta.load-css("tools/mixins"); }

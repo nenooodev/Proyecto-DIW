@@ -1,0 +1,8 @@
+@use "../settings/variables" as *;
+
+.o_route-form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    width: 100%;
+}
