@@ -5,32 +5,36 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="color-scheme" content="light dark" />
         <title>Proyecto DIW | In Route</title>
+        <meta
+            name="description"
+            content="Ruta en curso a Bar Manolo: próximo checkpoint, tiempo restante y hora de llegada."
+        />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body>
-        <header class="header">
-            <aside class="route-indicator">
-                <h1 class="indicator__next-checkpoint">Next checkpoint</h1>
-                <div>
-                    <div class="indication__icon"></div>
-                    <p class="indication__distance">1km</p>
-                </div>
-            </aside>
+    <body class="page--padding-auto">
+        <header class="info-container info-container--top route-indicator">
+            <p class="route-indicator__distance">10km</p>
+            <h1 class="info-panel--title route-indicator__heading" lang="en">
+                Next checkpoint
+            </h1>
         </header>
-        <main class="map map--in-route"></main>
-        <footer class="footer">
-            <aside class="route-info">
-                <a href="start-route.html" class="circle__button">
-                    <div class="cross__icon"></div>
-                </a>
-                <div class="info">
-                    <p class="info--time-left"></p>
-                    <div class="info--bottom__info">
-                        <p class="speed"></p>
-                        <p class="arrival-hour"></p>
-                    </div>
-                </div>
-            </aside>
+
+        <main class="map map--in-route" aria-label="Mapa de la ruta en curso"></main>
+
+        <footer class="info-container info-container--bottom route-status">
+            <a
+                class="circle-button"
+                href="start-route.html"
+                aria-label="Terminar ruta"
+            ></a>
+
+            <div class="route-status__info">
+                <p class="info-panel--title route-status__time">0 min</p>
+                <p class="info-panel--subtitle route-status__detail">
+                    <span>1 km</span>
+                    <time datetime="23:59">23:59</time>
+                </p>
+            </div>
         </footer>
     </body>
 </html>

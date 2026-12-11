@@ -33,6 +33,8 @@
 @include meta.load-css("components/page");
 @include meta.load-css("components/info-container");
 @include meta.load-css("components/info-panel");
+@include meta.load-css("components/route-indicator");
+@include meta.load-css("components/route-status");
 }
 @layer utilities  { @include meta.load-css("utilities/visually-hidden"); }
 @layer tools  { @include meta.load-css("tools/mixins"); }

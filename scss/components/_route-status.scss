@@ -1,0 +1,23 @@
+@use "../settings/variables" as *;
+
+.route-status {
+    flex-direction: row;
+    align-items: center;
+}
+
+.route-status__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-2;
+}
+
+.route-status__time {
+    margin: 0;
+}
+
+.route-status__detail {
+    display: flex;
+    gap: $space-3;
+    margin: 0;
+}

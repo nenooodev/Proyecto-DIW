@@ -1,0 +1,16 @@
+@use "../settings/variables" as *;
+
+.route-indicator {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.route-indicator__distance {
+    margin: 0;
+    font-size: $font-label;
+}
+
+.route-indicator__heading {
+    margin: 0;
+}
