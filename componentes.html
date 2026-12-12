@@ -312,15 +312,21 @@
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
-                        <span class="tag">Accessible</span>
+                        <ul class="review__tags" role="list" lang="en">
+                            <li class="tag">Accessible</li>
+                        </ul>
                         <p class="showcase-demo__label">.tag — Acessibility Level Tag</p>
                     </div>
                     <div class="showcase-demo">
-                        <span class="tag tag--secondary">Wheelchair</span>
+                        <ul class="review__tags" role="list" lang="en">
+                            <li class="tag tag--secondary">Wheelchair</li>
+                        </ul>
                         <p class="showcase-demo__label">.tag--secondary — Movement Method Tag</p>
                     </div>
                     <div class="showcase-demo">
-                        <span class="tag tag--secondary">Walker</span>
+                        <ul class="review__tags" role="list" lang="en">
+                            <li class="tag tag--secondary">Walker</li>
+                        </ul>
                         <p class="showcase-demo__label">
                             .tag--secondary (without .tag, as in route-info)
                         </p>
@@ -331,7 +337,7 @@
             <section class="showcase-section" id="starbar" aria-labelledby="titulo-starbar">
                 <h2 class="showcase-section__title" id="titulo-starbar">StarBar</h2>
                 <p class="showcase-section__note">
-                    Figma: Default Star (star-bg gray) and Variant 2 (secondary, on hover or with
+                    Figma: Default Star (star-bg gray) and Variant 2 (primary, on hover or with
                     <code>.star-bar__star--selected</code>).
                 </p>
                 <div class="showcase-row showcase-row--start">
@@ -502,14 +508,23 @@
                                 >
                                 Manolo
                             </h3>
-                            <p class="review__rating">
-                                <span class="review__score">5/5</span>
-                                <span
-                                    class="material-symbols-rounded review__star-icon"
-                                    aria-hidden="true"
-                                    >star</span
-                                >
-                            </p>
+                            <span class="star-bar star-bar--static" role="img" aria-label="Rating: 5 out of 5">
+                                <span class="star-bar__star star-bar__star--selected">
+                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                </span>
+                                <span class="star-bar__star star-bar__star--selected">
+                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                </span>
+                                <span class="star-bar__star star-bar__star--selected">
+                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                </span>
+                                <span class="star-bar__star star-bar__star--selected">
+                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                </span>
+                                <span class="star-bar__star star-bar__star--selected">
+                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                </span>
+                            </span>
                         </header>
                         <ul class="review__tags" role="list" lang="en">
                             <li class="tag">Accessible</li>
@@ -1028,11 +1043,41 @@ Everything was great, very wide ramp</textarea
 
             <section class="showcase-section" id="accessibility-check" aria-labelledby="titulo-accessibility-check">
                 <h2 class="showcase-section__title" id="titulo-accessibility-check">Accesibility check</h2>
-                <p class="showcase-section__note">Movement method and accessibility level indicators.</p>
-                <div class="showcase-demo">
-                    <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
-                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
-                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                <p class="showcase-section__note">
+                    Movement method (<code>accessible</code> / <code>elderly</code>) and accessibility
+                    level (<code>check_box</code> / <code>warning</code> / <code>disabled_by_default</code>)
+                    indicators. The first two combinations are the ones used in the Figma mockups; the
+                    last two are the Material equivalents of the Figma Icons <em>Partially accesible</em>
+                    and <em>Not Accesible</em>.
+                </p>
+                <div class="showcase-row showcase-row--start">
+                    <div class="showcase-demo">
+                        <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                        </div>
+                        <p class="showcase-demo__label">accessible + check_box — Wheelchair; accessible</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <div class="accessibility-check" role="img" aria-label="Walker; accessible">
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">elderly</span>
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                        </div>
+                        <p class="showcase-demo__label">elderly + check_box — Walker; accessible</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <div class="accessibility-check" role="img" aria-label="Wheelchair; partially accessible">
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">warning</span>
+                        </div>
+                        <p class="showcase-demo__label">accessible + warning — Wheelchair; partially accessible</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <div class="accessibility-check" role="img" aria-label="Wheelchair; not accessible">
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
+                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">disabled_by_default</span>
+                        </div>
+                        <p class="showcase-demo__label">accessible + disabled_by_default — Wheelchair; not accessible</p>
                     </div>
                 </div>
             </section>

@@ -53,6 +53,21 @@
                 height="600"
             />
 
+            <ul class="accessibility-checks" role="list" aria-label="Accessibility checks">
+                <li>
+                    <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="accessibility-check" role="img" aria-label="Walker; accessible">
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">elderly</span>
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                    </div>
+                </li>
+            </ul>
+
             <form class="o-review-form" aria-label="Write a review" method="post">
                 <div class="o-info-minipanel" role="group" aria-label="Review filters">
                     <select
@@ -126,10 +141,13 @@
                             <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
                             Manolo
                         </h3>
-                        <p class="review__rating">
-                            <span class="review__score">5/5</span>
-                            <span class="material-symbols-rounded review__star-icon" aria-hidden="true">star</span>
-                        </p>
+                        <span class="star-bar star-bar--static" role="img" aria-label="Rating: 5 out of 5">
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                        </span>
                     </header>
 
                     <ul class="review__tags" role="list" lang="en">
@@ -146,10 +164,13 @@
                             <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
                             Lola
                         </h3>
-                        <p class="review__rating">
-                            <span class="review__score">3/5</span>
-                            <span class="material-symbols-rounded review__star-icon" aria-hidden="true">star</span>
-                        </p>
+                        <span class="star-bar star-bar--static" role="img" aria-label="Rating: 3 out of 5">
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                        </span>
                     </header>
 
                     <ul class="review__tags" role="list" lang="en">

@@ -1,5 +1,11 @@
 @use "../settings/variables" as *;
 
+.accessibility-checks {
+    display: flex;
+    align-items: center;
+    gap: $space-8;
+}
+
 .accessibility-check {
     display: inline-flex;
     flex-direction: column;

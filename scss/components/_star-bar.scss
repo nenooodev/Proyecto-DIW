@@ -8,6 +8,24 @@
     gap: $space-1;
     min-width: 0;
     max-width: 100%;
+
+    &--static {
+        .star-bar__star {
+            cursor: default;
+
+            &:hover {
+                color: var(--color-star-bg);
+            }
+
+            &--selected:hover {
+                color: var(--star-selected);
+            }
+        }
+
+        .star-bar__icon {
+            font-size: $icon-rating-size;
+        }
+    }
 }
 
 .star-bar__star {
