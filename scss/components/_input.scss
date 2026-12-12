@@ -20,6 +20,7 @@
     &--area {
         padding: $space-2 $space-8 $space-8 $space-2;
         border-radius: $radius-lg;
+        resize: none;
     }
 
     &--padding {

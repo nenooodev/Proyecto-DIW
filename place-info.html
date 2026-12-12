@@ -38,10 +38,16 @@
             <header class="info-panel">
                 <hgroup>
                     <h1 class="info-panel__title" id="place-name">Bar Manolo</h1>
-                    <p class="info-panel__subtitle">
-                        <span lang="en">Restaurant</span> - 4/5
-                        <span class="material-symbols-rounded info-panel__icon" aria-hidden="true">star</span>
-                    </p>
+                    <h2 class="info-panel__subtitle">
+                        <span lang="en">Restaurant</span> -
+                        <span class="star-bar star-bar--static" role="img" aria-label="Rating: 4 out of 5">
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                        </span>
+                    </h2>
                 </hgroup>
             </header>
 
@@ -90,18 +96,18 @@
                         aria-label="Movement method"
                         lang="en"
                     >
-                        <option class="option" value="" selected>Method</option>
+                        <option class="option" value="" selected>Movement Method</option>
                         <option class="option" value="none">None</option>
                         <option class="option" value="wheelchair">Wheelchair</option>
                         <option class="option" value="walker">Walker</option>
                     </select>
                 </div>
 
-                <section class="review" aria-label="Your review">
+                <section class="review review--form" aria-label="Your review">
                     <textarea
                         class="input input--area"
                         name="review"
-                        rows="3"
+                        rows="1"
                         cols="32"
                         aria-label="Your review"
                         placeholder="Write your review..."

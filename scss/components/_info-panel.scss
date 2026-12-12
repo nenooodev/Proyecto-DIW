@@ -12,8 +12,14 @@
     }
 
     &__subtitle {
+        margin-block: $space-5;
         font-size: $font-heading-3;
         font-family: $font-ek-mukta;
+        font-weight: 400;
+
+        .star-bar {
+            vertical-align: middle;
+        }
 
         &--indented {
             margin-left: $space-6;

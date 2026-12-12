@@ -4,6 +4,7 @@
     --select-bg: var(--color-on-surface-bg);
     --select-fg: var(--color-primary);
     display: inline-flex;
+    field-sizing: content;
     min-width: 0;
     max-width: 100%;
     background-color: var(--select-bg);

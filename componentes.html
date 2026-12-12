@@ -888,21 +888,25 @@ Everything was great, very wide ramp</textarea
             <section class="showcase-section" id="info" aria-labelledby="titulo-info">
                 <h2 class="showcase-section__title" id="titulo-info">Info Card Header</h2>
                 <p class="showcase-section__note">
-                    Figma: Default (category + rating) and Variant 2 (category only).
+                    Figma: Default (category + rating) and Variant 2 (category only). On a place
+                    or route page the title is <code>h1</code> and this subtitle is
+                    <code>h2</code> (style guide); here they are <code>h3</code>/<code>h4</code>
+                    so the catalog hierarchy (<code>h1</code> Components &gt;
+                    <code>h2</code> section) is not broken.
                 </p>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container">
                         <header class="info-panel">
                             <hgroup>
                                 <h3 class="info-panel__title" id="info-demo-lugar">Bar Manolo</h3>
-                                <p class="info-panel__subtitle">
+                                <h4 class="info-panel__subtitle">
                                     <span lang="en">Restaurant</span> - 4/5
                                     <span
                                         class="material-symbols-rounded info-panel__icon"
                                         aria-hidden="true"
                                         >star</span
                                     >
-                                </p>
+                                </h4>
                             </hgroup>
                         </header>
                         <img
@@ -919,9 +923,9 @@ Everything was great, very wide ramp</textarea
                         <header class="info-panel">
                             <hgroup>
                                 <h3 class="info-panel__title" id="info-demo-ruta">Bar Manolo</h3>
-                                <p class="info-panel__subtitle info-panel__subtitle--indented">
+                                <h4 class="info-panel__subtitle info-panel__subtitle--indented">
                                     Route
-                                </p>
+                                </h4>
                             </hgroup>
                         </header>
                     </div>
@@ -935,7 +939,10 @@ Everything was great, very wide ramp</textarea
                 <h2 class="showcase-section__title" id="titulo-ruta">Route in progress</h2>
                 <p class="showcase-section__note">
                     Route Indicator (header) and Route Info / status (footer with close button
-                    and remaining time).
+                    and remaining time). On the in-route page the next checkpoint is
+                    <code>h1</code> and the remaining time/distance and arrival time are
+                    <code>h2</code> (style guide); here they are <code>h3</code>/<code>h4</code>
+                    for the same catalog hierarchy reason as the Info Card Header above.
                 </p>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container info-container--top route-indicator">
@@ -963,11 +970,11 @@ Everything was great, very wide ramp</textarea
                             >
                         </a>
                         <div class="route-status__info">
-                            <p class="info-panel__title route-status__time">0 min</p>
-                            <p class="info-panel__subtitle route-status__detail">
+                            <h4 class="info-panel__title route-status__time">0 min</h4>
+                            <h4 class="info-panel__subtitle route-status__detail">
                                 <span>1 km</span>
                                 <time datetime="23:59">23:59</time>
-                            </p>
+                            </h4>
                         </div>
                     </div>
                     <p class="showcase-demo__label">.route-status</p>
@@ -1086,7 +1093,10 @@ Everything was great, very wide ramp</textarea
                 <h2 class="showcase-section__title" id="titulo-session-modal">Session Modal</h2>
                 <p class="showcase-section__note">
                     Figma: Default (Login), Sign Up and Choose Method. The links only move the
-                    view to the other demo; there is no session flow yet.
+                    view to the other demo; there is no session flow yet. The style guide marks
+                    a standalone modal title as <code>h1</code>; here it stays
+                    <code>h3</code> under this section's <code>h2</code>, because an
+                    <code>h1</code> inside the catalog would break its hierarchy.
                 </p>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo showcase-demo--wide" id="session-modal-login">

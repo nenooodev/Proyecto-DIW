@@ -7,17 +7,3 @@
     gap: $space-8;
     justify-content: center;
 }
-
-@container info-content (max-width: #{$info-content-compact-width}) {
-    .o-info-minipanel {
-        flex-direction: column;
-        align-items: stretch;
-        width: 100%;
-        gap: $space-2;
-    }
-
-    .o-info-minipanel__select {
-        width: 100%;
-        padding-inline: $space-1;
-    }
-}
