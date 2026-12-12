@@ -1,30 +1,30 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="color-scheme" content="light dark" />
         <title>Proyecto DIW | Place Info</title>
-        <meta name="description" content="Información, accesibilidad y reseñas de Bar Manolo." />
+        <meta name="description" content="Information, accessibility and reviews of Bar Manolo." />
         <link
             rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
     <body class="page page--padding page--responsive o-map-layout">
         <aside class="o-side-menu o-map-layout__side-menu">
-            <nav aria-label="Navegación de escritorio">
+            <nav aria-label="Desktop navigation">
                 <ul class="o-side-menu__list">
                     <li><a class="menu-option menu-option--vertical menu-option--side" href="index.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
-                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
-                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Bookmarks not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Settings not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
                     <li><a class="menu-option menu-option--vertical menu-option--side" href="account.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
                 </ul>
             </nav>
         </aside>
         <header class="o-search o-map-layout__top">
-            <a class="circle-button" href="index.html" aria-label="Volver">
+            <a class="circle-button" href="index.html" aria-label="Back">
                 <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
             </a>
 
@@ -48,17 +48,17 @@
             <img
                 class="u-mobile-only"
                 src="img/bar-manolo.jpg"
-                alt="Barra del Bar Manolo"
+                alt="Bar counter at Bar Manolo"
                 width="1200"
                 height="600"
             />
 
-            <form class="o-review-form" aria-label="Escribir una reseña" method="post">
-                <div class="o-info-minipanel" role="group" aria-label="Filtros de la reseña">
+            <form class="o-review-form" aria-label="Write a review" method="post">
+                <div class="o-info-minipanel" role="group" aria-label="Review filters">
                     <select
                         class="select o-info-minipanel__select"
                         name="accessibility"
-                        aria-label="Nivel de accesibilidad"
+                        aria-label="Accessibility level"
                         lang="en"
                     >
                         <option class="option" value="" selected>Accessibility</option>
@@ -72,41 +72,41 @@
                     <select
                         class="select o-info-minipanel__select"
                         name="movement-method"
-                        aria-label="Método de desplazamiento"
+                        aria-label="Movement method"
                         lang="en"
                     >
-                        <option class="option" value="" selected>Método</option>
+                        <option class="option" value="" selected>Method</option>
                         <option class="option" value="none">None</option>
                         <option class="option" value="wheelchair">Wheelchair</option>
                         <option class="option" value="walker">Walker</option>
                     </select>
                 </div>
 
-                <section class="review" aria-label="Tu reseña">
+                <section class="review" aria-label="Your review">
                     <textarea
                         class="input input--area"
                         name="review"
                         rows="3"
                         cols="32"
-                        aria-label="Tu reseña"
+                        aria-label="Your review"
                         placeholder="Write your review..."
                     ></textarea>
 
                     <div class="review__actions">
-                        <div class="star-bar" role="group" aria-label="Tu valoración">
-                            <button class="star-bar__star" type="button" aria-label="1 estrella">
+                        <div class="star-bar" role="group" aria-label="Your rating">
+                            <button class="star-bar__star" type="button" aria-label="1 star">
                                 <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="2 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="2 stars">
                                 <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="3 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="3 stars">
                                 <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="4 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="4 stars">
                                 <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="5 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="5 stars">
                                 <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
                             </button>
                         </div>
@@ -118,7 +118,7 @@
             </form>
 
             <section class="reviews" aria-labelledby="reviews-title">
-                <h2 class="u-visually-hidden" id="reviews-title">Reseñas</h2>
+                <h2 class="u-visually-hidden" id="reviews-title">Reviews</h2>
 
                 <article class="review" aria-labelledby="review-author-1">
                     <header class="o-search">
@@ -137,7 +137,7 @@
                         <li class="tag tag--secondary">Wheelchair</li>
                     </ul>
 
-                    <p class="review__text">mi bar es 100% accesible,hago la berza mu wena</p>
+                    <p class="review__text">my bar is 100% accessible, I make a really good stew</p>
                 </article>
 
                 <article class="review" aria-labelledby="review-author-2">
@@ -157,7 +157,7 @@
                         <li class="tag tag--secondary">Walker</li>
                     </ul>
 
-                    <p class="review__text">Buen sitio, volveré.</p>
+                    <p class="review__text">Nice place, I'll be back.</p>
                 </article>
             </section>
         </main>

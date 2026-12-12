@@ -11,7 +11,7 @@
     font-size: $font-body;
     font-family: $font-ek-mukta;
     font-weight: bold;
-    padding: $space-2;
+    padding: $space-2 $space-3;
     gap: $space-2;
     border-radius: $space-2;
     @include elevation-1;
@@ -25,7 +25,7 @@ height: fit-content;
 &--expanded {
     flex-direction: column;
     align-items: stretch;
-    padding: $space-2;
+    padding: $space-2 $space-3;
     background-color: var(--color-on-surface);
 }
 &--suggestions {
@@ -36,7 +36,7 @@ height: fit-content;
         flex-direction: column;
         align-items: stretch;
         width: 100%;
-        padding: $space-2;
+        padding: $space-2 $space-3;
         background-color: var(--color-on-surface);
 
     }

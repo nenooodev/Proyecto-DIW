@@ -1,5 +1,12 @@
+@use "../settings/variables" as *;
+
 .o-search {
  display: flex;
  width: 100%;
  justify-content: space-between;
+}
+
+:where(.page > .o-search:has(> .circle-button)) {
+ padding-inline: $space-4;
+ gap: $space-3;
 }

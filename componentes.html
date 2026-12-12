@@ -1,54 +1,53 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="color-scheme" content="light dark" />
-        <title>Proyecto DIW | Componentes</title>
+        <title>Proyecto DIW | Components</title>
         <meta
             name="description"
-            content="Catálogo de componentes del proyecto con todos sus estados."
+            content="Project component catalog with all their states."
         />
         <link
             rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
     <body class="showcase-page">
         <main class="o-showcase">
             <header class="showcase-header">
-                <h1 class="showcase-title">Componentes</h1>
+                <h1 class="showcase-title">Components</h1>
                 <p class="showcase-section__note">
-                    Componentes implementados y estados disponibles; las piezas aún pendientes
-                    se enumeran al final. Los estados
-                    <strong>hover</strong> y <strong>focus-visible</strong> se ven interactuando:
-                    pasa el ratón por encima de cada pieza y navega con <strong>Tab</strong> para
-                    ver el anillo de foco.
+                    Implemented components and available states; pieces still pending are
+                    listed at the end. The <strong>hover</strong> and
+                    <strong>focus-visible</strong> states can be seen by interacting: hover over
+                    each piece and navigate with <strong>Tab</strong> to see the focus ring.
                 </p>
                 <fieldset class="showcase-mode">
-                    <legend>Modo de color del catálogo</legend>
+                    <legend>Catalog color mode</legend>
                     <label class="showcase-mode__label">
                         <input class="showcase-mode__choice" type="radio" name="showcase-mode" checked />
-                        Sistema
+                        System
                     </label>
                     <label class="showcase-mode__label">
                         <input class="showcase-mode__choice showcase-mode__choice--light" type="radio" name="showcase-mode" />
-                        Claro
+                        Light
                     </label>
                     <label class="showcase-mode__label">
                         <input class="showcase-mode__choice showcase-mode__choice--dark" type="radio" name="showcase-mode" />
-                        Oscuro
+                        Dark
                     </label>
                 </fieldset>
             </header>
 
             <section class="showcase-section" id="botones" aria-labelledby="titulo-botones">
-                <h2 class="showcase-section__title" id="titulo-botones">Botones</h2>
+                <h2 class="showcase-section__title" id="titulo-botones">Buttons</h2>
                 <p class="showcase-section__note">
-                    Figma: Predeterminada, hover (elevation-0), light, light hover, light reversed,
-                    light reversed hover y Deactivated. Sin variante de foco en Figma: anillo
-                    <code>focus-visible</code> añadido en CSS.
+                    Figma: Default, hover (elevation-0), light, light hover, light reversed,
+                    light reversed hover and Deactivated. No focus variant in Figma:
+                    <code>focus-visible</code> ring added in CSS.
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
@@ -58,7 +57,7 @@
                             >
                             Route
                         </button>
-                        <p class="showcase-demo__label">.button — Predeterminada</p>
+                        <p class="showcase-demo__label">.button — Default</p>
                     </div>
                     <div class="showcase-demo">
                         <button class="button button--light" type="button">
@@ -88,7 +87,7 @@
                             >
                             Go
                         </a>
-                        <p class="showcase-demo__label">.button como enlace, con icono</p>
+                        <p class="showcase-demo__label">.button as a link, with icon</p>
                     </div>
                 </div>
             </section>
@@ -100,29 +99,29 @@
             >
                 <h2 class="showcase-section__title" id="titulo-circle-button">Circle Button</h2>
                 <p class="showcase-section__note">
-                    Figma: Predeterminada y Variante2 (hover: fondo primary, icono surface,
+                    Figma: Default and Variant 2 (hover: primary background, surface icon,
                     elevation-0).
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
-                        <a class="circle-button" href="index.html" aria-label="Volver al inicio">
+                        <a class="circle-button" href="index.html" aria-label="Back to home">
                             <span
                                 class="material-symbols-rounded circle-button__icon"
                                 aria-hidden="true"
                                 >arrow_back</span
                             >
                         </a>
-                        <p class="showcase-demo__label">.circle-button — Predeterminada</p>
+                        <p class="showcase-demo__label">.circle-button — Default</p>
                     </div>
                     <div class="showcase-demo">
-                        <a class="circle-button" href="#circle-button" aria-label="Ir a la sección Circle Button">
+                        <a class="circle-button" href="#circle-button" aria-label="Go to the Circle Button section">
                             <span
                                 class="material-symbols-rounded circle-button__icon"
                                 aria-hidden="true"
                                 >close</span
                             >
                         </a>
-                        <p class="showcase-demo__label">.circle-button (hover: Variante2)</p>
+                        <p class="showcase-demo__label">.circle-button (hover: Variant 2)</p>
                     </div>
                 </div>
             </section>
@@ -130,8 +129,8 @@
             <section class="showcase-section" id="menu-option" aria-labelledby="titulo-menu-option">
                 <h2 class="showcase-section__title" id="titulo-menu-option">Menu Option</h2>
                 <p class="showcase-section__note">
-                    Figma: Predeterminada (vertical), Variante4 (vertical en hover), Horizontal y
-                    Horizontal hover.
+                    Figma: Default (vertical), Variant 4 (vertical on hover), Horizontal and
+                    Horizontal on hover.
                 </p>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo">
@@ -152,7 +151,7 @@
                             >
                             <span>Settings</span>
                         </a>
-                        <p class="showcase-demo__label">.menu-option--vertical — Predeterminada</p>
+                        <p class="showcase-demo__label">.menu-option--vertical — Default</p>
                     </div>
                 </div>
             </section>
@@ -160,17 +159,17 @@
             <section class="showcase-section" id="searchbar" aria-labelledby="titulo-searchbar">
                 <h2 class="showcase-section__title" id="titulo-searchbar">SearchBar</h2>
                 <p class="showcase-section__note">
-                    Figma: Predeterminada (barra con lupa y texto). Como enlace recibe foco; como
-                    <code>&lt;search&gt;</code> es solo etiqueta del lugar actual.
+                    Figma: Default (bar with search icon and text). As a link it receives focus;
+                    as <code>&lt;search&gt;</code> it is only a label for the current place.
                 </p>
                 <div class="showcase-demo showcase-demo--mobile">
                     <a class="search-bar" href="#searchbar">
                         <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
-                        <p class="search-bar__text">¿What's your next destiny?</p>
+                        <p class="search-bar__text">What's your next destination?</p>
                     </a>
-                    <p class="showcase-demo__label">.search-bar como enlace</p>
+                    <p class="showcase-demo__label">.search-bar as a link</p>
                 </div>
                 <div class="showcase-demo showcase-demo--mobile">
                     <div class="search-bar">
@@ -179,7 +178,7 @@
                         >
                         <p class="search-bar__text">Bar Manolo</p>
                     </div>
-                    <p class="showcase-demo__label">.search-bar estático</p>
+                    <p class="showcase-demo__label">.search-bar static</p>
                 </div>
                 <div class="showcase-demo">
                     <div class="search-bar search-bar--big">
@@ -198,15 +197,15 @@
                         </div>
                         <a class="menu-option search-bar__suggestion search-bar__suggestion--interactive" href="place-info.html">Bar Manolo</a>
                     </div>
-                    <p class="showcase-demo__label">.search-bar--expanded — Variante2</p>
+                    <p class="showcase-demo__label">.search-bar--expanded — Variant 2</p>
                 </div>
             </section>
 
             <section class="showcase-section" id="inputs" aria-labelledby="titulo-inputs">
                 <h2 class="showcase-section__title" id="titulo-inputs">Inputs</h2>
                 <p class="showcase-section__note">
-                    Figma: Predeterminada (pill) y area. Sin hover ni foco en Figma: anillo
-                    <code>focus-visible</code> añadido en CSS.
+                    Figma: Default (pill) and area. No hover or focus in Figma:
+                    <code>focus-visible</code> ring added in CSS.
                 </p>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo">
@@ -214,17 +213,17 @@
                             class="input"
                             type="text"
                             name="origen-demo"
-                            aria-label="Origen de ejemplo"
-                            placeholder="Tu ubicación"
+                            aria-label="Example origin"
+                            placeholder="Your location"
                         />
-                        <p class="showcase-demo__label">.input — Predeterminada</p>
+                        <p class="showcase-demo__label">.input — Default</p>
                     </div>
                     <div class="showcase-demo">
                         <input
                             class="input input--padding"
                             type="text"
                             name="destino-demo"
-                            aria-label="Destino de ejemplo"
+                            aria-label="Example destination"
                             placeholder="Bar Manolo"
                         />
                         <p class="showcase-demo__label">.input--padding</p>
@@ -235,7 +234,7 @@
                             name="resena-demo"
                             rows="3"
                             cols="32"
-                            aria-label="Reseña de ejemplo"
+                            aria-label="Example review"
                             placeholder="Write your review..."
                         ></textarea>
                         <p class="showcase-demo__label">.input--area</p>
@@ -245,20 +244,20 @@
 
             <section class="showcase-section" id="selects" aria-labelledby="titulo-selects">
                 <h2 class="showcase-section__title" id="titulo-selects">
-                    Selects y Dropdown option
+                    Selects and Dropdown option
                 </h2>
                 <p class="showcase-section__note">
                     Figma: Closed_default / Closed_accesible / Closed_partially_accesible /
-                    Closed_not_accesible y Movement Closed / Closed_Wheelchair / Closed_Walker (el
-                    estado es el valor seleccionado). Los estados Open se ven abriendo el
-                    desplegable nativo; la opción en hover/foco es el Dropdown option de Figma.
+                    Closed_not_accesible and Movement Closed / Closed_Wheelchair / Closed_Walker
+                    (the state is the selected value). Open states can be seen by opening the
+                    native dropdown; the hover/focus option is Figma's Dropdown option.
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
                         <select
                             class="select"
                             name="accesibilidad-vacia"
-                            aria-label="Nivel de accesibilidad (sin elegir)"
+                            aria-label="Accessibility level (not chosen)"
                             lang="en"
                         >
                             <option class="option" value="" selected>Accessibility</option>
@@ -274,7 +273,7 @@
                         <select
                             class="select"
                             name="accesibilidad-elegida"
-                            aria-label="Nivel de accesibilidad elegido"
+                            aria-label="Chosen accessibility level"
                             lang="en"
                         >
                             <option class="option" value="none">None</option>
@@ -290,7 +289,7 @@
                         <select
                             class="select"
                             name="movimiento-elegido"
-                            aria-label="Método de desplazamiento elegido"
+                            aria-label="Chosen movement method"
                             lang="en"
                         >
                             <option class="option" value="none">None</option>
@@ -309,7 +308,7 @@
             <section class="showcase-section" id="tags" aria-labelledby="titulo-tags">
                 <h2 class="showcase-section__title" id="titulo-tags">Tags</h2>
                 <p class="showcase-section__note">
-                    Figma: Acessibility Level Tag y Movement Method Tag. No interactivos.
+                    Figma: Acessibility Level Tag and Movement Method Tag. Not interactive.
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
@@ -323,7 +322,7 @@
                     <div class="showcase-demo">
                         <span class="tag tag--secondary">Walker</span>
                         <p class="showcase-demo__label">
-                            .tag--secondary (sin .tag, como en route-info)
+                            .tag--secondary (without .tag, as in route-info)
                         </p>
                     </div>
                 </div>
@@ -332,41 +331,41 @@
             <section class="showcase-section" id="starbar" aria-labelledby="titulo-starbar">
                 <h2 class="showcase-section__title" id="titulo-starbar">StarBar</h2>
                 <p class="showcase-section__note">
-                    Figma: Star Predeterminada (gris star-bg) y Variante2 (secondary, en hover o con
+                    Figma: Default Star (star-bg gray) and Variant 2 (secondary, on hover or with
                     <code>.star-bar__star--selected</code>).
                 </p>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo">
-                        <div class="star-bar" role="group" aria-label="Tu valoración (sin elegir)">
-                            <button class="star-bar__star" type="button" aria-label="1 estrella">
+                        <div class="star-bar" role="group" aria-label="Your rating (not chosen)">
+                            <button class="star-bar__star" type="button" aria-label="1 star">
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
                                     aria-hidden="true"
                                     >star</span
                                 >
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="2 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="2 stars">
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
                                     aria-hidden="true"
                                     >star</span
                                 >
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="3 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="3 stars">
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
                                     aria-hidden="true"
                                     >star</span
                                 >
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="4 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="4 stars">
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
                                     aria-hidden="true"
                                     >star</span
                                 >
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="5 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="5 stars">
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
                                     aria-hidden="true"
@@ -374,14 +373,14 @@
                                 >
                             </button>
                         </div>
-                        <p class="showcase-demo__label">.star-bar — Predeterminada</p>
+                        <p class="showcase-demo__label">.star-bar — Default</p>
                     </div>
                     <div class="showcase-demo">
-                        <div class="star-bar" role="group" aria-label="Tu valoración (3 estrellas)">
+                        <div class="star-bar" role="group" aria-label="Your rating (3 stars)">
                             <button
                                 class="star-bar__star star-bar__star--selected"
                                 type="button"
-                                aria-label="1 estrella"
+                                aria-label="1 star"
                             >
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
@@ -392,7 +391,7 @@
                             <button
                                 class="star-bar__star star-bar__star--selected"
                                 type="button"
-                                aria-label="2 estrellas"
+                                aria-label="2 stars"
                             >
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
@@ -403,7 +402,7 @@
                             <button
                                 class="star-bar__star star-bar__star--selected"
                                 type="button"
-                                aria-label="3 estrellas"
+                                aria-label="3 stars"
                             >
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
@@ -411,14 +410,14 @@
                                     >star</span
                                 >
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="4 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="4 stars">
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
                                     aria-hidden="true"
                                     >star</span
                                 >
                             </button>
-                            <button class="star-bar__star" type="button" aria-label="5 estrellas">
+                            <button class="star-bar__star" type="button" aria-label="5 stars">
                                 <span
                                     class="material-symbols-rounded star-bar__icon"
                                     aria-hidden="true"
@@ -426,15 +425,15 @@
                                 >
                             </button>
                         </div>
-                        <p class="showcase-demo__label">.star-bar__star--selected — Variante2</p>
+                        <p class="showcase-demo__label">.star-bar__star--selected — Variant 2</p>
                     </div>
                 </div>
             </section>
 
             <section class="showcase-section" id="iconos" aria-labelledby="titulo-iconos">
-                <h2 class="showcase-section__title" id="titulo-iconos">Iconos</h2>
+                <h2 class="showcase-section__title" id="titulo-iconos">Icons</h2>
                 <p class="showcase-section__note">
-                    Material Symbols Rounded con tamaño por contexto (components/_icon.scss).
+                    Material Symbols Rounded with size per context (components/_icon.scss).
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
@@ -489,8 +488,8 @@
             <section class="showcase-section" id="review" aria-labelledby="titulo-review">
                 <h2 class="showcase-section__title" id="titulo-review">Review</h2>
                 <p class="showcase-section__note">
-                    Tarjeta de reseña publicada, con tags de accesibilidad y método de
-                    desplazamiento. No interactiva.
+                    Published review card, with accessibility and movement method tags. Not
+                    interactive.
                 </p>
                 <div class="showcase-demo showcase-demo--wide">
                     <article class="review" aria-labelledby="review-demo-autor">
@@ -516,7 +515,7 @@
                             <li class="tag">Accessible</li>
                             <li class="tag tag--secondary">Wheelchair</li>
                         </ul>
-                        <p class="review__text">mi bar es 100% accesible, hago la berza mu wena</p>
+                        <p class="review__text">my bar is 100% accessible, I make a really good stew</p>
                     </article>
                     <p class="showcase-demo__label">.review</p>
                 </div>
@@ -525,25 +524,25 @@
             <section class="showcase-section" id="review-form" aria-labelledby="titulo-review-form">
                 <h2 class="showcase-section__title" id="titulo-review-form">Review Form</h2>
                 <p class="showcase-section__note">
-                    Figma: Empty Form (Publish Deactivated), Filled Form (Publish Light) y Error
-                    Form (borde error + mensaje «You must enter a valid review»).
+                    Figma: Empty Form (Publish Deactivated), Filled Form (Publish Light) and
+                    Error Form (error border + "You must enter a valid review" message).
                 </p>
 
                 <div class="showcase-demo showcase-demo--wide">
                     <form
                         class="o-review-form"
-                        aria-label="Escribir una reseña (vacío)"
+                        aria-label="Write a review (empty)"
                         method="post"
                     >
                         <div
                             class="o-info-minipanel"
                             role="group"
-                            aria-label="Filtros de la reseña"
+                            aria-label="Review filters"
                         >
                             <select
                                 class="select o-info-minipanel__select"
                                 name="accesibilidad-vacia-form"
-                                aria-label="Nivel de accesibilidad"
+                                aria-label="Accessibility level"
                                 lang="en"
                             >
                                 <option class="option" value="" selected>Accessibility</option>
@@ -552,28 +551,28 @@
                             <select
                                 class="select o-info-minipanel__select"
                                 name="movimiento-vacio-form"
-                                aria-label="Método de desplazamiento"
+                                aria-label="Movement method"
                                 lang="en"
                             >
-                                <option class="option" value="" selected>Método</option>
+                                <option class="option" value="" selected>Method</option>
                                 <option class="option" value="wheelchair">Wheelchair</option>
                             </select>
                         </div>
-                        <section class="review" aria-label="Tu reseña">
+                        <section class="review" aria-label="Your review">
                             <textarea
                                 class="input input--area"
                                 name="resena-vacia"
                                 rows="3"
                                 cols="32"
-                                aria-label="Tu reseña"
+                                aria-label="Your review"
                                 placeholder="Write your review..."
                             ></textarea>
                             <div class="review__actions">
-                                <div class="star-bar" role="group" aria-label="Tu valoración">
+                                <div class="star-bar" role="group" aria-label="Your rating">
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="1 estrella"
+                                        aria-label="1 star"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -584,7 +583,7 @@
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="2 estrellas"
+                                        aria-label="2 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -595,7 +594,7 @@
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="3 estrellas"
+                                        aria-label="3 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -606,7 +605,7 @@
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="4 estrellas"
+                                        aria-label="4 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -617,7 +616,7 @@
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="5 estrellas"
+                                        aria-label="5 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -643,18 +642,18 @@
                 <div class="showcase-demo showcase-demo--wide">
                     <form
                         class="o-review-form"
-                        aria-label="Escribir una reseña (relleno)"
+                        aria-label="Write a review (filled)"
                         method="post"
                     >
                         <div
                             class="o-info-minipanel"
                             role="group"
-                            aria-label="Filtros de la reseña"
+                            aria-label="Review filters"
                         >
                             <select
                                 class="select o-info-minipanel__select"
                                 name="accesibilidad-rellena-form"
-                                aria-label="Nivel de accesibilidad"
+                                aria-label="Accessibility level"
                                 lang="en"
                             >
                                 <option class="option" value="accessible" selected>
@@ -667,7 +666,7 @@
                             <select
                                 class="select o-info-minipanel__select"
                                 name="movimiento-relleno-form"
-                                aria-label="Método de desplazamiento"
+                                aria-label="Movement method"
                                 lang="en"
                             >
                                 <option class="option" value="wheelchair" selected>
@@ -676,23 +675,23 @@
                                 <option class="option" value="walker">Walker</option>
                             </select>
                         </div>
-                        <section class="review" aria-label="Tu reseña">
+                        <section class="review" aria-label="Your review">
                             <textarea
                                 class="input input--area"
                                 name="resena-rellena"
                                 rows="3"
                                 cols="32"
-                                aria-label="Tu reseña"
+                                aria-label="Your review"
                                 placeholder="Write your review..."
                             >
-Todo muy bien, rampa muy ancha</textarea
+Everything was great, very wide ramp</textarea
                             >
                             <div class="review__actions">
-                                <div class="star-bar" role="group" aria-label="Tu valoración">
+                                <div class="star-bar" role="group" aria-label="Your rating">
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="1 estrella"
+                                        aria-label="1 star"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -703,7 +702,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="2 estrellas"
+                                        aria-label="2 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -714,7 +713,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="3 estrellas"
+                                        aria-label="3 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -725,7 +724,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="4 estrellas"
+                                        aria-label="4 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -736,7 +735,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="5 estrellas"
+                                        aria-label="5 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -757,18 +756,18 @@ Todo muy bien, rampa muy ancha</textarea
                 <div class="showcase-demo showcase-demo--wide">
                     <form
                         class="o-review-form"
-                        aria-label="Escribir una reseña (error)"
+                        aria-label="Write a review (error)"
                         method="post"
                     >
                         <div
                             class="o-info-minipanel"
                             role="group"
-                            aria-label="Filtros de la reseña"
+                            aria-label="Review filters"
                         >
                             <select
                                 class="select o-info-minipanel__select"
                                 name="accesibilidad-error-form"
-                                aria-label="Nivel de accesibilidad"
+                                aria-label="Accessibility level"
                                 lang="en"
                             >
                                 <option class="option" value="" selected>Accessibility</option>
@@ -777,31 +776,31 @@ Todo muy bien, rampa muy ancha</textarea
                             <select
                                 class="select o-info-minipanel__select"
                                 name="movimiento-error-form"
-                                aria-label="Método de desplazamiento"
+                                aria-label="Movement method"
                                 lang="en"
                             >
-                                <option class="option" value="" selected>Método</option>
+                                <option class="option" value="" selected>Method</option>
                                 <option class="option" value="wheelchair">Wheelchair</option>
                             </select>
                         </div>
-                        <section class="review review--error" aria-label="Tu reseña">
+                        <section class="review review--error" aria-label="Your review">
                             <textarea
                                 class="input input--area"
                                 name="resena-error"
                                 rows="3"
                                 cols="32"
-                                aria-label="Tu reseña"
+                                aria-label="Your review"
                                 aria-invalid="true"
                                 aria-describedby="review-error-demo"
                                 placeholder="Write your review..."
                             ></textarea>
                             <p class="review__error" id="review-error-demo" lang="en">You must enter a valid review</p>
                             <div class="review__actions">
-                                <div class="star-bar" role="group" aria-label="Tu valoración">
+                                <div class="star-bar" role="group" aria-label="Your rating">
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="1 estrella"
+                                        aria-label="1 star"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -812,7 +811,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="2 estrellas"
+                                        aria-label="2 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -823,7 +822,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="3 estrellas"
+                                        aria-label="3 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -834,7 +833,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="4 estrellas"
+                                        aria-label="4 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -845,7 +844,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     <button
                                         class="star-bar__star"
                                         type="button"
-                                        aria-label="5 estrellas"
+                                        aria-label="5 stars"
                                     >
                                         <span
                                             class="material-symbols-rounded star-bar__icon"
@@ -874,7 +873,7 @@ Todo muy bien, rampa muy ancha</textarea
             <section class="showcase-section" id="info" aria-labelledby="titulo-info">
                 <h2 class="showcase-section__title" id="titulo-info">Info Card Header</h2>
                 <p class="showcase-section__note">
-                    Figma: Predeterminada (categoría + valoración) y Variante2 (solo categoría).
+                    Figma: Default (category + rating) and Variant 2 (category only).
                 </p>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container">
@@ -893,12 +892,12 @@ Todo muy bien, rampa muy ancha</textarea
                         </header>
                         <img
                             src="img/bar-manolo.jpg"
-                            alt="Barra del Bar Manolo"
+                            alt="Bar counter at Bar Manolo"
                             width="1200"
                             height="600"
                         />
                     </div>
-                    <p class="showcase-demo__label">Info Card Header — Predeterminada</p>
+                    <p class="showcase-demo__label">Info Card Header — Default</p>
                 </div>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container">
@@ -906,22 +905,22 @@ Todo muy bien, rampa muy ancha</textarea
                             <hgroup>
                                 <h3 class="info-panel__title" id="info-demo-ruta">Bar Manolo</h3>
                                 <p class="info-panel__subtitle info-panel__subtitle--indented">
-                                    Ruta
+                                    Route
                                 </p>
                             </hgroup>
                         </header>
                     </div>
                     <p class="showcase-demo__label">
-                        Info Card Header — Variante2 (sin valoración)
+                        Info Card Header — Variant 2 (no rating)
                     </p>
                 </div>
             </section>
 
             <section class="showcase-section" id="ruta" aria-labelledby="titulo-ruta">
-                <h2 class="showcase-section__title" id="titulo-ruta">Ruta en curso</h2>
+                <h2 class="showcase-section__title" id="titulo-ruta">Route in progress</h2>
                 <p class="showcase-section__note">
-                    Route Indicator (cabecera) y Route Info / status (pie con botón de cerrar y
-                    tiempo restante).
+                    Route Indicator (header) and Route Info / status (footer with close button
+                    and remaining time).
                 </p>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container info-container--top route-indicator">
@@ -941,7 +940,7 @@ Todo muy bien, rampa muy ancha</textarea
                 </div>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container info-container--bottom route-status">
-                        <a class="circle-button" href="start-route.html" aria-label="Terminar ruta">
+                        <a class="circle-button" href="start-route.html" aria-label="End route">
                             <span
                                 class="material-symbols-rounded circle-button__icon"
                                 aria-hidden="true"
@@ -962,7 +961,7 @@ Todo muy bien, rampa muy ancha</textarea
 
             <section class="showcase-section" id="form-footer" aria-labelledby="titulo-form-footer">
                 <h2 class="showcase-section__title" id="titulo-form-footer">
-                    Form y footer de acciones
+                    Form and actions footer
                 </h2>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo">
@@ -977,8 +976,8 @@ Todo muy bien, rampa muy ancha</textarea
                                     class="input input--padding o-route-form__input"
                                     type="text"
                                     name="origen-form"
-                                    aria-label="Origen"
-                                    placeholder="Tu ubicación"
+                                    aria-label="Origin"
+                                    placeholder="Your location"
                                 />
                             </div>
                             <div class="o-route-form__field">
@@ -991,7 +990,7 @@ Todo muy bien, rampa muy ancha</textarea
                                     class="input input--padding o-route-form__input"
                                     type="text"
                                     name="destino-form"
-                                    aria-label="Destino"
+                                    aria-label="Destination"
                                     placeholder="Bar Manolo"
                                 />
                             </div>
@@ -1014,24 +1013,24 @@ Todo muy bien, rampa muy ancha</textarea
 
             <section class="showcase-section" id="file-input" aria-labelledby="titulo-file-input">
                 <h2 class="showcase-section__title" id="titulo-file-input">File Input</h2>
-                <p class="showcase-section__note">Zona para seleccionar un documento: Predeterminada y Variante2.</p>
+                <p class="showcase-section__note">Area to select a document: Default and Variant 2.</p>
                 <div class="showcase-row">
                     <label class="file-input">
                         <span class="material-symbols-rounded file-input__icon" aria-hidden="true">add</span>
                         <span lang="en">Please upload a document that proves reduced mobility</span>
-                        <input class="file-input__control" type="file" aria-label="Documento que acredita la movilidad reducida" />
+                        <input class="file-input__control" type="file" aria-label="Document proving reduced mobility" />
                     </label>
                     <label class="file-input file-input--empty">
-                        <input class="file-input__control" type="file" aria-label="Seleccionar documento" />
+                        <input class="file-input__control" type="file" aria-label="Select document" />
                     </label>
                 </div>
             </section>
 
             <section class="showcase-section" id="accessibility-check" aria-labelledby="titulo-accessibility-check">
                 <h2 class="showcase-section__title" id="titulo-accessibility-check">Accesibility check</h2>
-                <p class="showcase-section__note">Indicadores de método de desplazamiento y nivel de accesibilidad.</p>
+                <p class="showcase-section__note">Movement method and accessibility level indicators.</p>
                 <div class="showcase-demo">
-                    <div class="accessibility-check" role="img" aria-label="Silla de ruedas; accesible">
+                    <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
                         <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
                         <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
                     </div>
@@ -1041,14 +1040,14 @@ Todo muy bien, rampa muy ancha</textarea
             <section class="showcase-section" id="session-modal" aria-labelledby="titulo-session-modal">
                 <h2 class="showcase-section__title" id="titulo-session-modal">Session Modal</h2>
                 <p class="showcase-section__note">
-                    Figma: Predeterminada (Login), Sign Up y Choose Method. Los enlaces solo
-                    desplazan la vista a la otra demostración; todavía no hay flujo de sesión.
+                    Figma: Default (Login), Sign Up and Choose Method. The links only move the
+                    view to the other demo; there is no session flow yet.
                 </p>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo showcase-demo--wide" id="session-modal-login">
                         <form class="session-modal" method="post" aria-labelledby="session-login-title">
                             <div class="session-modal__header">
-                                <a class="circle-button" href="#session-modal-choose" aria-label="Ir a elegir método de acceso">
+                                <a class="circle-button" href="#session-modal-choose" aria-label="Go to choose access method">
                                     <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
                                 </a>
                                 <h3 class="session-modal__title" id="session-login-title" lang="en">Login</h3>
@@ -1067,13 +1066,13 @@ Todo muy bien, rampa muy ancha</textarea
                                 <button class="button" type="submit" lang="en">Login</button>
                             </div>
                         </form>
-                        <p class="showcase-demo__label">Session Modal — Predeterminada (Login)</p>
+                        <p class="showcase-demo__label">Session Modal — Default (Login)</p>
                     </div>
 
                     <div class="showcase-demo showcase-demo--wide" id="session-modal-signup">
                         <form class="session-modal" method="post" aria-labelledby="session-signup-title">
                             <div class="session-modal__header">
-                                <a class="circle-button" href="#session-modal-choose" aria-label="Ir a elegir método de acceso">
+                                <a class="circle-button" href="#session-modal-choose" aria-label="Go to choose access method">
                                     <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
                                 </a>
                                 <h3 class="session-modal__title" id="session-signup-title" lang="en">Sign Up</h3>
@@ -1090,7 +1089,7 @@ Todo muy bien, rampa muy ancha</textarea
                                 <label class="file-input">
                                     <span class="material-symbols-rounded file-input__icon" aria-hidden="true">add</span>
                                     <span lang="en">Please upload a document that proves reduced mobility</span>
-                                    <input class="file-input__control" type="file" name="session-signup-document" aria-label="Documento que acredita la movilidad reducida" />
+                                    <input class="file-input__control" type="file" name="session-signup-document" aria-label="Document proving reduced mobility" />
                                 </label>
                             </div>
                             <div class="session-modal__actions">
@@ -1118,14 +1117,14 @@ Todo muy bien, rampa muy ancha</textarea
             <section class="showcase-section" id="route-selection-panel" aria-labelledby="titulo-route-selection-panel">
                 <h2 class="showcase-section__title" id="titulo-route-selection-panel">Route Selection Panel</h2>
                 <p class="showcase-section__note">
-                    Panel con SearchBar y campos de origen y destino. En las pantallas se
-                    compone con <code>.o-search</code>, <code>.search-bar</code> y
+                    Panel with SearchBar and origin and destination fields. On the screens it
+                    is composed with <code>.o-search</code>, <code>.search-bar</code> and
                     <code>.o-route-form</code>.
                 </p>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="route-selection-panel">
                         <div class="o-search route-selection-panel__header">
-                            <a class="circle-button" href="index.html" aria-label="Volver al inicio">
+                            <a class="circle-button" href="index.html" aria-label="Back to home">
                                 <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
                             </a>
                             <div class="search-bar">
@@ -1133,14 +1132,14 @@ Todo muy bien, rampa muy ancha</textarea
                                 <span>Bar Manolo</span>
                             </div>
                         </div>
-                        <form class="o-route-form route-selection-panel__form" method="get" aria-label="Datos de la ruta (demostración)">
+                        <form class="o-route-form route-selection-panel__form" method="get" aria-label="Route details (demo)">
                             <div class="o-route-form__field">
                                 <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">navigation</span>
-                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-origen" aria-label="Origen" placeholder="Tu ubicación" />
+                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-origen" aria-label="Origin" placeholder="Your location" />
                             </div>
                             <div class="o-route-form__field">
                                 <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">location_on</span>
-                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-destino" aria-label="Destino" placeholder="Bar Manolo" />
+                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-destino" aria-label="Destination" placeholder="Bar Manolo" />
                             </div>
                         </form>
                     </div>
@@ -1151,11 +1150,11 @@ Todo muy bien, rampa muy ancha</textarea
             <section class="showcase-section" id="side-option-panel" aria-labelledby="titulo-side-option-panel">
                 <h2 class="showcase-section__title" id="titulo-side-option-panel">Side Option Panel</h2>
                 <p class="showcase-section__note">
-                    Navegación lateral de escritorio, con las opciones principales arriba y
-                    Settings y Account abajo.
+                    Desktop side navigation, with the main options at the top and Settings and
+                    Account at the bottom.
                 </p>
                 <div class="showcase-demo">
-                    <nav class="side-option-panel" aria-label="Panel lateral (demostración)">
+                    <nav class="side-option-panel" aria-label="Side panel (demo)">
                         <ul class="side-option-panel__group">
                             <li>
                                 <a class="menu-option menu-option--vertical menu-option--side" href="index.html">
@@ -1164,7 +1163,7 @@ Todo muy bien, rampa muy ancha</textarea
                                 </a>
                             </li>
                             <li>
-                                <span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Marcadores no disponibles todavía">
+                                <span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Bookmarks not available yet">
                                     <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">bookmark</span>
                                     <span lang="en">Bookmarks</span>
                                 </span>
@@ -1172,7 +1171,7 @@ Todo muy bien, rampa muy ancha</textarea
                         </ul>
                         <ul class="side-option-panel__group">
                             <li>
-                                <span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Ajustes no disponibles todavía">
+                                <span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Settings not available yet">
                                     <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">settings</span>
                                     <span lang="en">Settings</span>
                                 </span>
@@ -1191,21 +1190,21 @@ Todo muy bien, rampa muy ancha</textarea
 
             <section class="showcase-section" id="pendientes" aria-labelledby="titulo-pendientes">
                 <h2 class="showcase-section__title" id="titulo-pendientes">
-                    Pendientes de Figma (sin implementar)
+                    Pending from Figma (not implemented)
                 </h2>
                 <ul class="showcase-list">
                     <li>
-                        La búsqueda y las sugerencias son pantallas estáticas: todavía no hay
-                        filtrado interactivo de resultados.
+                        Search and suggestions are static screens: there is no interactive
+                        filtering of results yet.
                     </li>
-                    <li>Selects Open_*: la lista abierta es nativa de html</li>
+                    <li>Open_* selects: the open list is native HTML</li>
                     <li>
-                        El flujo de sesión no está implementado: Login y Sign Up son
-                        demostraciones del catálogo, sin autenticación.
+                        The session flow is not implemented: Login and Sign Up are catalog
+                        demos, with no authentication.
                     </li>
                     <li>
-                        Mapa (.map y variantes): fondo fijo a pantalla completa por página, no tiene
-                        demo en este catálogo.
+                        Map (.map and variants): fixed full-screen background per page, it has
+                        no demo in this catalog.
                     </li>
                 </ul>
             </section>
