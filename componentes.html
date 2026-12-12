@@ -46,8 +46,10 @@
                 <h2 class="showcase-section__title" id="titulo-botones">Buttons</h2>
                 <p class="showcase-section__note">
                     Figma: Default, hover (elevation-0), light, light hover, light reversed,
-                    light reversed hover and Deactivated. No focus variant in Figma:
-                    <code>focus-visible</code> ring added in CSS.
+                    light reversed hover and Deactivated, plus a
+                    <code>focus-ring</code> variant of Default, Light and Light reversed
+                    (3px <code>color-primary</code> ring, 2px offset), replicated in CSS with
+                    <code>:focus-visible</code>.
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
@@ -204,8 +206,9 @@
             <section class="showcase-section" id="inputs" aria-labelledby="titulo-inputs">
                 <h2 class="showcase-section__title" id="titulo-inputs">Inputs</h2>
                 <p class="showcase-section__note">
-                    Figma: Default (pill) and area. No hover or focus in Figma:
-                    <code>focus-visible</code> ring added in CSS.
+                    Figma: Default (pill) and area, plus a <code>focus-ring</code> variant of
+                    each (3px <code>color-primary</code> ring, 2px offset), replicated in CSS
+                    with <code>:focus-visible</code>.
                 </p>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo">
@@ -897,17 +900,15 @@ Everything was great, very wide ramp</textarea
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container">
                         <header class="info-panel">
-                            <hgroup>
-                                <h3 class="info-panel__title" id="info-demo-lugar">Bar Manolo</h3>
-                                <h4 class="info-panel__subtitle">
-                                    <span lang="en">Restaurant</span> - 4/5
-                                    <span
-                                        class="material-symbols-rounded info-panel__icon"
-                                        aria-hidden="true"
-                                        >star</span
-                                    >
-                                </h4>
-                            </hgroup>
+                            <h3 class="info-panel__title" id="info-demo-lugar">Bar Manolo</h3>
+                            <h4 class="info-panel__subtitle">
+                                <span lang="en">Restaurant</span> - 4/5
+                                <span
+                                    class="material-symbols-rounded info-panel__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </h4>
                         </header>
                         <img
                             src="img/bar-manolo.jpg"
@@ -921,12 +922,10 @@ Everything was great, very wide ramp</textarea
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container">
                         <header class="info-panel">
-                            <hgroup>
-                                <h3 class="info-panel__title" id="info-demo-ruta">Bar Manolo</h3>
-                                <h4 class="info-panel__subtitle info-panel__subtitle--indented">
-                                    Route
-                                </h4>
-                            </hgroup>
+                            <h3 class="info-panel__title" id="info-demo-ruta">Bar Manolo</h3>
+                            <h4 class="info-panel__subtitle info-panel__subtitle--indented">
+                                Route
+                            </h4>
                         </header>
                     </div>
                     <p class="showcase-demo__label">

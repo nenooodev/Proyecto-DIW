@@ -1,9 +1,7 @@
 @use "../settings/variables" as *;
 
 .info-panel {
-    display: flex;
     width: 100%;
-    justify-content: start;
 
     &__title {
         font-size: clamp($font-heading-3, $font-heading-2-fluid, $font-heading-2);
