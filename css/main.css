@@ -72,6 +72,10 @@
     margin: 0;
     padding: 0;
   }
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
 }
 @layer elements {
   body {
@@ -189,17 +193,35 @@
   .button--light:hover {
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
   }
+  .button:focus-visible,
+  .button--light:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  .button:disabled,
+  .button--light:disabled {
+    background-color: var(--color-deactivated);
+    color: var(--color-on-deactivated);
+    cursor: not-allowed;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
+  }
   .button--light {
     --button-bg: var(--color-secondary);
     --button-fg: var(--color-on-secondary);
   }
   .button--reversed {
-    background-color: var(--color-on-surface);
+    background-color: var(--color-on-secondary);
     color: var(--color-secondary);
+  }
+  .button--reversed:hover {
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
   }
   .button--disabled {
     background-color: var(--color-deactivated);
     color: var(--color-on-deactivated);
+  }
+  .button--disabled:hover {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
   }
   .circle-button {
     display: inline-flex;
@@ -218,6 +240,10 @@
     background-color: var(--color-primary);
     color: var(--color-surface);
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
+  }
+  .circle-button:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
   }
   .footer--actions {
     background-color: var(--color-on-surface);
@@ -252,6 +278,10 @@
   .input--padding {
     padding: 0.75rem 1rem;
   }
+  .input:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
   .menu_option {
     --option-bg: var(--color-on-surface);
     --option-fg: var(--color-secondary);
@@ -282,6 +312,12 @@
     --option-bg: var(--color-secondary);
     --option-fg: var(--color-on-secondary);
   }
+  .menu_option:focus-visible, .menu_option--vertical:focus-visible {
+    --option-bg: var(--color-secondary);
+    --option-fg: var(--color-on-secondary);
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
   .option {
     --option-bg: var(--color-on-surface-bg);
     --option-fg: var(--color-primary);
@@ -292,11 +328,21 @@
     font-family: "Ek Mukta", "sans-serif";
     font-size: 0.875rem;
     font-weight: bold;
+    cursor: pointer;
   }
   .option:hover {
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
     --option-bg: var(--color-primary);
-    --option-fg: var(--color-on-surface);
+    --option-fg: var(--color-on-primary);
+    font-size: 1rem;
+  }
+  .option:focus-visible {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
+    --option-bg: var(--color-primary);
+    --option-fg: var(--color-on-primary);
+    font-size: 1rem;
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
   }
   .review {
     --review-bg: var(--color-on-surface-bg);
@@ -313,6 +359,17 @@
     gap: 0.75rem;
     border: var(--color-primary) solid;
     background-color: var(--color-on-surface-bg);
+  }
+  .review--error {
+    border-color: var(--color-error);
+  }
+  .review__error {
+    margin: 0;
+    font-family: "Ek Mukta", "sans-serif";
+    font-size: 0.875rem;
+    font-weight: bold;
+    color: var(--color-on-surface-text);
+    text-align: center;
   }
   .review--username,
   .review__name {
@@ -341,7 +398,9 @@
   }
   .review__actions {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
   }
   .reviews {
     display: flex;
@@ -364,6 +423,10 @@
     gap: 0.5rem;
     border-radius: 0.5rem;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
+  }
+  .search:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
   }
   .search--big {
     width: fit-content;
@@ -388,6 +451,37 @@
   }
   .select:hover {
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
+  }
+  .select:focus-visible {
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  .star-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .star-bar__star {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-star-bg);
+    cursor: pointer;
+  }
+  .star-bar__star:hover {
+    color: var(--color-secondary);
+  }
+  .star-bar__star--selected {
+    color: var(--color-secondary);
+  }
+  .star-bar__star:focus-visible {
+    color: var(--color-secondary);
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
   }
   .tag {
     --tag-bg: var(--color-primary);
@@ -516,6 +610,7 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    height: fit-content;
   }
   .route-indicator__distance {
     display: flex;
@@ -591,6 +686,10 @@
 .review__star-icon {
   font-size: 1.25rem;
   vertical-align: middle;
+}
+
+.star-bar__icon {
+  font-size: 2.875rem;
 }
 
 /*# sourceMappingURL=main.css.map */

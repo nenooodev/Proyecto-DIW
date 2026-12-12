@@ -11,3 +11,12 @@
         border: $color solid;
         background-color: var(--color-on-surface-bg);
 }
+
+// Anillo de foco visible por teclado. En Figma no hay variantes de foco,
+// así que se define una vez aquí y se aplica con &:focus-visible en cada
+// componente interactivo. El offset lo despega del borde del componente
+// (y de su sombra elevation-1) para que se lea sobre cualquier fondo.
+@mixin focus-ring($color: var(--color-primary)) {
+    outline: 3px solid $color;
+    outline-offset: 2px;
+}

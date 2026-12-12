@@ -14,4 +14,8 @@
     border-radius: $radius-full;
     @include elevation-1;
 &:hover {@include elevation-0;}
+&:focus-visible {
+    @include elevation-0;
+    @include focus-ring;
+}
 }

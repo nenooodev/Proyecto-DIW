@@ -26,8 +26,14 @@ gap: $space-3;
     border-radius: $space-2;
 
 }
+// Hover de Figma: "Horizontal hover" y "Variante4" (vertical).
 &:hover, &--vertical:hover {
     --option-bg: var(--color-secondary);
     --option-fg: var(--color-on-secondary);
-}   
+}
+&:focus-visible, &--vertical:focus-visible {
+    --option-bg: var(--color-secondary);
+    --option-fg: var(--color-on-secondary);
+    @include focus-ring;
+}
 }

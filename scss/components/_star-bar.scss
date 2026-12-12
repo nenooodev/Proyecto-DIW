@@ -1,0 +1,35 @@
+@use "../tools/mixins" as *;
+@use "../settings/variables" as *;
+
+// StarBar de Figma (977:254): fila de 5 estrellas de 46px con gap --space-1.
+// Estrella Predeterminada: --color-star-bg. Variante2 (--selected y hover):
+// --color-secondary. El tamaño del icono va en components/_icon.scss.
+.star-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-1;
+}
+
+.star-bar__star {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-star-bg);
+    cursor: pointer;
+
+    &:hover {
+        color: var(--color-secondary);
+    }
+
+    &--selected {
+        color: var(--color-secondary);
+    }
+
+    &:focus-visible {
+        color: var(--color-secondary);
+        @include focus-ring;
+    }
+}

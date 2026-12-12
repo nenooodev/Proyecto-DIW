@@ -20,4 +20,8 @@ font-weight: 400;
 &--padding {
     padding: $space-3 $space-4;
 }
+// Sin hover ni foco en Figma: anillo de foco por teclado.
+&:focus-visible {
+    @include focus-ring;
+}
 }

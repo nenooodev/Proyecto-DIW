@@ -25,6 +25,18 @@
     &:hover {
         @include elevation-0;
     }
+
+    &:focus-visible {
+        @include focus-ring;
+    }
+
+    // Estado Deactivated de Figma también con el atributo disabled.
+    &:disabled {
+        background-color: var(--color-deactivated);
+        color: var(--color-on-deactivated);
+        cursor: not-allowed;
+        @include elevation-1;
+    }
 }
 
 .button {
@@ -32,6 +44,23 @@
         --button-bg: var(--color-secondary);
         --button-fg: var(--color-on-secondary);
     }
-    &--reversed {background-color: var(--color-on-surface); color: var(--color-secondary);}
-    &--disabled {background-color: var(--color-deactivated); color: var(--color-on-deactivated);}
+    // Figma "light reversed": fondo --color-on-secondary (no on-surface)
+    // y texto --color-secondary; su hover es elevation-0, como el resto.
+    &--reversed {
+        background-color: var(--color-on-secondary);
+        color: var(--color-secondary);
+
+        &:hover {
+            @include elevation-0;
+        }
+    }
+    // Deactivated: sin hover de Figma, mantiene elevation-1.
+    &--disabled {
+        background-color: var(--color-deactivated);
+        color: var(--color-on-deactivated);
+
+        &:hover {
+            @include elevation-1;
+        }
+    }
 }

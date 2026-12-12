@@ -15,6 +15,19 @@
     gap: $space-3;
     @include container;
 }
+// Estado "Error Form" de Figma (1177:2886): borde de error en la tarjeta
+// del formulario de reseña (Empty/Filled usan primary vía container).
+.review--error {
+    border-color: var(--color-error);
+}
+.review__error {
+    margin: 0;
+    font-family: $font-ek-mukta;
+    font-size: $font-caption;
+    font-weight: bold;
+    color: var(--color-on-surface-text);
+    text-align: center;
+}
 .review--username,
 .review__name {
     display: flex;
@@ -42,7 +55,9 @@
 }
 .review__actions {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
+    align-items: center;
+    gap: $space-4;
 }
 .reviews {
     display: flex;

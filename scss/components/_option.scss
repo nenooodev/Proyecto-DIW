@@ -10,9 +10,20 @@ color: var(--option-fg);
 font-family: $font-ek-mukta;
 font-size: $font-label;
 font-weight: bold;
+cursor: pointer;
+// Hover de Figma ("Dropdown option hover"): fondo primary, texto
+// --color-on-primary (no on-surface) y fuente body, no label.
 &:hover {
 @include elevation-1;
 --option-bg: var(--color-primary);
---option-fg: var(--color-on-surface);
+--option-fg: var(--color-on-primary);
+font-size: $font-body;
+}
+&:focus-visible {
+@include elevation-1;
+--option-bg: var(--color-primary);
+--option-fg: var(--color-on-primary);
+font-size: $font-body;
+@include focus-ring;
 }
 }

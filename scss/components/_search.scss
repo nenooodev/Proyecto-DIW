@@ -15,6 +15,9 @@
     gap: $space-2;
     border-radius: $space-2;
     @include elevation-1;
+&:focus-visible {
+    @include focus-ring;
+}
 &--big {
 width: fit-content;
 height: fit-content;
