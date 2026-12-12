@@ -22,10 +22,21 @@
     &:hover,
     &--selected,
     &:focus-visible {
-        color: var(--color-secondary);
+        color: var(--star-selected);
     }
 
     &:focus-visible {
         @include focus-ring;
+    }
+
+    &:disabled {
+        cursor: not-allowed;
+        opacity: var(--state-disabled-opacity);
+    }
+}
+
+@container info-content (max-width: #{$info-content-compact-width}) {
+    .star-bar__icon {
+        font-size: clamp($icon-rating-size, $icon-star-fluid, $icon-star-size);
     }
 }

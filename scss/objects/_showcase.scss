@@ -4,7 +4,34 @@
     background-color: var(--color-surface);
 }
 
-.o_showcase {
+.showcase-page:has(.showcase-mode__choice--light:checked) {
+    color-scheme: light;
+}
+
+.showcase-page:has(.showcase-mode__choice--dark:checked) {
+    color-scheme: dark;
+}
+
+.showcase-mode {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-4;
+    border: $border-width-thin solid var(--color-primary);
+    border-radius: $radius-md;
+    color: var(--color-on-surface-text);
+}
+
+.showcase-mode__label {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+}
+
+.showcase-mode__choice {
+    accent-color: var(--color-primary);
+}
+
+.o-showcase {
     display: flex;
     flex-direction: column;
     gap: $space-12;

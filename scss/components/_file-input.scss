@@ -1,0 +1,47 @@
+@use "../settings/variables" as *;
+@use "../tools/mixins" as *;
+
+.file-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $space-2;
+    width: 100%;
+    max-width: $file-input-width;
+    min-height: $file-input-min-height;
+    padding: $space-4;
+    border: $border-width-thin dashed var(--color-primary);
+    background-color: var(--color-surface);
+    color: var(--color-secondary);
+    font-family: $font-ek-mukta;
+    font-size: $font-caption;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+
+    &:hover {
+        border-color: var(--input-border-hover);
+    }
+
+    &:focus-within {
+        @include focus-ring;
+    }
+
+    &--empty {
+        min-height: $file-input-hover-height;
+    }
+}
+
+.file-input__control {
+    position: absolute;
+    width: $visually-hidden-size;
+    height: $visually-hidden-size;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.file-input__icon {
+    font-size: $icon-button-size;
+    color: var(--color-primary);
+}

@@ -1,7 +1,7 @@
 @use "../tools/mixins" as *;
 @use "../settings/variables" as *;
 
-.menu_option {
+.menu-option {
     --option-bg: var(--color-on-surface);
     --option-fg: var(--color-secondary);
     display: flex;
@@ -19,8 +19,8 @@
 
     &:hover,
     &:focus-visible {
-        --option-bg: var(--color-secondary);
-        --option-fg: var(--color-on-secondary);
+        --option-bg: var(--option-bg-hover);
+        --option-fg: var(--option-fg-hover);
     }
 
     &:focus-visible {

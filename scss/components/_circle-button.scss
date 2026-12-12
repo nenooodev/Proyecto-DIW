@@ -18,11 +18,15 @@
         box-shadow $motion-duration $motion-easing;
     @include elevation-1;
 &:hover {
-    background-color: var(--color-primary);
-    color: var(--color-surface);
+    background-color: var(--circle-button-bg-hover);
+    color: var(--circle-button-fg-hover);
     @include elevation-0
 }
 &:focus-visible {
     @include focus-ring;
+}
+&:disabled {
+    cursor: not-allowed;
+    opacity: var(--state-disabled-opacity);
 }
 }

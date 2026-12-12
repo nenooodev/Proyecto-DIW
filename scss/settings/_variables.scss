@@ -11,6 +11,10 @@ $space-12: f.rem(48px);
 $space-16: f.rem(64px);
 $visually-hidden-size: f.rem(1px);
 $border-width-thin: f.rem(1px);
+$focus-ring-width: f.rem(3px);
+$focus-ring-offset: f.rem(2px);
+$shadow-small: f.rem(4px);
+$shadow-large: f.rem(8px);
 
 $radius-none: 0;
 $radius-md: f.rem(8px);
@@ -39,6 +43,22 @@ $desktop-account-width: f.rem(416px);
 $desktop-search-width: f.rem(350px);
 $profile-avatar-size: f.rem(72px);
 $button-min-height: $space-12;
+$file-input-width: f.rem(403px);
+$file-input-min-height: f.rem(81px);
+$file-input-hover-height: f.rem(71px);
+$icon-search-size: f.rem(28px);
+$icon-control-size: f.rem(24px);
+$icon-circle-button-size: f.rem(32px);
+$icon-button-size: f.rem(18px);
+$icon-route-indicator-size: f.rem(36px);
+$icon-rating-size: f.rem(20px);
+$icon-star-size: f.rem(46px);
+$icon-star-fluid: 8vw;
+
+$map-preview-position: 87.96% 0;
+$map-preview-size: 304.63% 100%;
+$map-route-position: 77.47% 105.19%;
+$map-route-size: 197.12% 105.01%;
 
 $motion-duration: 300ms;
 $motion-duration-dissolve: 200ms;

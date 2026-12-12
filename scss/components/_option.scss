@@ -29,4 +29,9 @@
     &:focus-visible {
         @include focus-ring;
     }
+
+    &:disabled {
+        cursor: not-allowed;
+        opacity: var(--state-disabled-opacity);
+    }
 }

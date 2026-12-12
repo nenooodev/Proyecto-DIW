@@ -1,11 +1,11 @@
 @use "../settings/variables" as *;
 
-.o_side-menu {
+.o-side-menu {
     display: none;
 }
 
 @media (min-width: $width-laptop) {
-    .o_side-menu {
+    .o-side-menu {
         display: flex;
         background-color: var(--color-on-surface);
         border-right: $border-width-thin solid var(--color-primary);

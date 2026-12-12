@@ -20,4 +20,12 @@
     @include elevation-0;
     @include focus-ring;
 }
+&:user-invalid,
+&[aria-invalid="true"] {
+    border-color: var(--select-border-error);
+}
+&:disabled {
+    cursor: not-allowed;
+    opacity: var(--state-disabled-opacity);
+}
 }

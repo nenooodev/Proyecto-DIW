@@ -17,7 +17,7 @@
     @include container;
 
     &--error {
-        border-color: var(--color-error);
+        border-color: var(--review-border-error);
     }
 
     &__name {
@@ -42,7 +42,7 @@
         font-family: $font-ek-mukta;
         font-size: $font-caption;
         font-weight: bold;
-        color: var(--color-on-surface-text);
+        color: var(--color-error);
         text-align: center;
     }
 
@@ -57,6 +57,7 @@
 
     &__actions {
         display: flex;
+        flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
         gap: $space-4;

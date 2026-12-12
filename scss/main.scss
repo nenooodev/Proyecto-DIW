@@ -2,9 +2,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Ek+Mukta:wght@400;700&family=Merriweather+Sans:wght@400;700&display=swap');
 
-@layer settings, generic, elements, objects, components, utilities;
+@layer settings, tools, generic, elements, objects, components, utilities;
 
 @layer settings   { @include meta.load-css("settings/custom-properties"); }
+@layer tools      { @include meta.load-css("tools/mixins"); }
 @layer generic    { @include meta.load-css("generic/reset"); }
 @layer elements   { @include meta.load-css("elements/text"); @include meta.load-css("elements/footer"); @include meta.load-css("elements/nav"); }
 @layer objects    {
@@ -20,6 +21,9 @@
     @include meta.load-css("objects/side-menu");
 }
 @layer components { @include meta.load-css("components/button");
+    @include meta.load-css("components/accessibility-check");
+    @include meta.load-css("components/file-input");
+    @include meta.load-css("components/icon");
     @include meta.load-css("components/circle-button");
     @include meta.load-css("components/footer");
     @include meta.load-css("components/form");
@@ -40,5 +44,3 @@
 @include meta.load-css("components/profile");
 }
 @layer utilities  { @include meta.load-css("utilities/visually-hidden"); @include meta.load-css("utilities/reduced-motion"); @include meta.load-css("utilities/responsive"); }
-@layer tools  { @include meta.load-css("tools/mixins"); }
-@include meta.load-css("components/icon");

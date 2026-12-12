@@ -18,8 +18,8 @@
 &--place-preview {
     --map-image: url("../img/map-place-preview.png");
 
-    background-position: 87.96% 0;
-    background-size: 304.63% 100%;
+    background-position: $map-preview-position;
+    background-size: $map-preview-size;
 }
 &--in-route {
     --map-image: url("../img/map-in-route.jpg");
@@ -27,8 +27,8 @@
 &--start-route {
     --map-image: url("../img/map-start-route.png");
 
-    background-position: 77.47% 105.19%;
-    background-size: 197.12% 105.01%;
+    background-position: $map-route-position;
+    background-size: $map-route-size;
 }
 &--desktop {
     @media (min-width: $width-laptop) {
@@ -39,7 +39,7 @@
         background-size: cover;
     }
 }
-&--start-route.map--desktop {
+&--desktop-route {
     @media (min-width: $width-laptop) {
         --map-image: url("../img/map-route-desktop.png");
     }

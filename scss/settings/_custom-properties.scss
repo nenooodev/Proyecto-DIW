@@ -11,4 +11,25 @@
   @each $name, $pair in t.$semantic {
     --color-#{$name}: light-dark(var(--#{list.nth($pair, 1)}), var(--#{list.nth($pair, 2)}));
   }
+
+  --shadow-ambient: color-mix(in srgb, var(--neutral-900) 25%, transparent);
+  --shadow-inset: color-mix(in srgb, var(--neutral-900) 20%, transparent);
+  --shadow-highlight: color-mix(in srgb, var(--neutral-100) 20%, transparent);
+  --button-bg-default: var(--color-primary);
+  --button-fg-default: var(--color-on-primary);
+  --button-bg-light: var(--color-secondary);
+  --button-fg-light: var(--color-on-secondary);
+  --button-bg-disabled: var(--color-deactivated);
+  --button-fg-disabled: var(--color-on-deactivated);
+  --input-border-default: var(--color-primary);
+  --input-border-error: var(--color-error);
+  --input-border-hover: var(--color-secondary);
+  --select-border-error: var(--color-error);
+  --circle-button-bg-hover: var(--color-primary);
+  --circle-button-fg-hover: var(--color-surface);
+  --option-bg-hover: var(--color-secondary);
+  --option-fg-hover: var(--color-on-secondary);
+  --review-border-error: var(--color-error);
+  --star-selected: var(--color-secondary);
+  --state-disabled-opacity: .6;
 }

@@ -1,6 +1,6 @@
 @use "../tools/mixins" as *;
 @use "../settings/variables" as *;
-.search {
+.search-bar {
     --search-bg: var(--color-surface);
     --search-fg: var(--color-on-surface-text);
     display: flex;
@@ -22,6 +22,12 @@
 width: fit-content;
 height: fit-content;
 }
+&--expanded {
+    flex-direction: column;
+    align-items: stretch;
+    padding: $space-2;
+    background-color: var(--color-on-surface);
+}
 &--suggestions {
     display: none;
 
@@ -33,13 +39,6 @@ height: fit-content;
         padding: $space-2;
         background-color: var(--color-on-surface);
 
-        .menu_option {
-            --option-bg: transparent;
-        }
-
-        .menu_option:not(.menu_option--static):hover {
-            --option-bg: var(--color-secondary);
-        }
     }
 }
 &--mobile {
@@ -48,7 +47,7 @@ height: fit-content;
     }
 }
 }
-.search__field {
+.search-bar__field {
     display: flex;
     align-items: center;
     gap: $space-2;
@@ -57,11 +56,21 @@ height: fit-content;
     border-radius: $radius-md;
     @include elevation-1;
 }
-.search__text {
+.search-bar__text {
     margin: 0;
 }
-.search__heading {
+.search-bar__heading {
     font-family: $font-ek-mukta;
     font-size: $font-body;
     font-weight: 400;
+}
+
+.search-bar__suggestion {
+    --option-bg: transparent;
+}
+
+@media (min-width: $width-laptop) {
+    .search-bar__suggestion--interactive:hover {
+        --option-bg: var(--option-bg-hover);
+    }
 }

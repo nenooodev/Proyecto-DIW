@@ -15,29 +15,29 @@
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body class="page page--padding page--responsive o_map-layout">
-        <aside class="o_side-menu o_map-layout__side-menu">
+    <body class="page page--padding page--responsive o-map-layout">
+        <aside class="o-side-menu o-map-layout__side-menu">
             <nav aria-label="Navegación de escritorio">
-                <ul class="o_side-menu__list">
-                    <li><a class="menu_option menu_option--vertical menu_option--side" href="index.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
-                    <li><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
-                    <li class="o_side-menu__settings"><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
-                    <li><a class="menu_option menu_option--vertical menu_option--side" href="account.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                <ul class="o-side-menu__list">
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="index.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="account.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
                 </ul>
             </nav>
         </aside>
-        <header class="o_search o_map-layout__top">
+        <header class="o-search o-map-layout__top">
             <a class="circle-button" href="start-route.html" aria-label="Volver">
                 <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
             </a>
 
-            <search class="search" aria-label="Lugar actual">
-                <span class="material-symbols-rounded search__icon" aria-hidden="true">search</span>
-                <p class="search__text">Bar Manolo</p>
-            </search>
+            <div class="search-bar">
+                <span class="material-symbols-rounded search-bar__icon" aria-hidden="true">search</span>
+                <p class="search-bar__text">Bar Manolo</p>
+            </div>
         </header>
 
-        <main class="info-container info-container--sidebar o_map-layout__panel">
+        <main class="info-container info-container--sidebar o-map-layout__panel">
             <header class="info-panel">
                 <hgroup>
                     <h1 class="info-panel__title" id="route-name">Bar Manolo</h1>
@@ -46,17 +46,17 @@
             </header>
 
             <img
-                class="info-photo u_mobile-only"
+                class="u-mobile-only"
                 src="img/map-start-route.png"
                 alt="Mapa de la ruta a Bar Manolo"
                 width="1723"
                 height="1041"
             />
 
-            <form class="o_review-form" aria-label="Escribir una reseña" method="post">
-                <div class="o_info-minipanel" role="group" aria-label="Filtros de la reseña">
+            <form class="o-review-form" aria-label="Escribir una reseña" method="post">
+                <div class="o-info-minipanel" role="group" aria-label="Filtros de la reseña">
                     <select
-                        class="select"
+                        class="select o-info-minipanel__select"
                         name="accessibility"
                         aria-label="Nivel de accesibilidad"
                         lang="en"
@@ -70,7 +70,7 @@
                     </select>
 
                     <select
-                        class="select"
+                        class="select o-info-minipanel__select"
                         name="movement-method"
                         aria-label="Método de desplazamiento"
                         lang="en"
@@ -117,7 +117,7 @@ Todo muy bien, rampa muy ancha</textarea
             </form>
 
             <section class="reviews" aria-labelledby="reviews-title">
-                <h2 class="u_visually-hidden" id="reviews-title">Reseñas</h2>
+                <h2 class="u-visually-hidden" id="reviews-title">Reseñas</h2>
 
                 <article class="review" aria-labelledby="review-author-1">
                     <header>
@@ -134,7 +134,7 @@ Todo muy bien, rampa muy ancha</textarea
                 </article>
 
                 <article class="review" aria-labelledby="review-author-2">
-                    <header class="o_search">
+                    <header class="o-search">
                         <h3 class="review__name" id="review-author-2">
                             <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
                             Lola
@@ -148,6 +148,6 @@ Todo muy bien, rampa muy ancha</textarea
                 </article>
             </section>
         </main>
-        <div class="map map--start-route map--desktop o_map-layout__map o_map-layout__map--desktop" aria-hidden="true"></div>
+        <div class="map map--start-route map--desktop map--desktop-route o-map-layout__map o-map-layout__map--desktop" aria-hidden="true"></div>
     </body>
 </html>

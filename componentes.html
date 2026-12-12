@@ -16,15 +16,31 @@
         <link rel="stylesheet" href="css/main.css" />
     </head>
     <body class="showcase-page">
-        <main class="o_showcase">
+        <main class="o-showcase">
             <header class="showcase-header">
                 <h1 class="showcase-title">Componentes</h1>
                 <p class="showcase-section__note">
-                    Todos los componentes del proyecto con sus estados. Los estados
+                    Componentes implementados y estados disponibles; las piezas aún pendientes
+                    se enumeran al final. Los estados
                     <strong>hover</strong> y <strong>focus-visible</strong> se ven interactuando:
                     pasa el ratón por encima de cada pieza y navega con <strong>Tab</strong> para
                     ver el anillo de foco.
                 </p>
+                <fieldset class="showcase-mode">
+                    <legend>Modo de color del catálogo</legend>
+                    <label class="showcase-mode__label">
+                        <input class="showcase-mode__choice" type="radio" name="showcase-mode" checked />
+                        Sistema
+                    </label>
+                    <label class="showcase-mode__label">
+                        <input class="showcase-mode__choice showcase-mode__choice--light" type="radio" name="showcase-mode" />
+                        Claro
+                    </label>
+                    <label class="showcase-mode__label">
+                        <input class="showcase-mode__choice showcase-mode__choice--dark" type="radio" name="showcase-mode" />
+                        Oscuro
+                    </label>
+                </fieldset>
             </header>
 
             <section class="showcase-section" id="botones" aria-labelledby="titulo-botones">
@@ -89,7 +105,7 @@
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
-                        <a class="circle-button" href="#" aria-label="Volver">
+                        <a class="circle-button" href="index.html" aria-label="Volver al inicio">
                             <span
                                 class="material-symbols-rounded circle-button__icon"
                                 aria-hidden="true"
@@ -99,7 +115,7 @@
                         <p class="showcase-demo__label">.circle-button — Predeterminada</p>
                     </div>
                     <div class="showcase-demo">
-                        <a class="circle-button" href="#" aria-label="Cerrar">
+                        <a class="circle-button" href="#circle-button" aria-label="Ir a la sección Circle Button">
                             <span
                                 class="material-symbols-rounded circle-button__icon"
                                 aria-hidden="true"
@@ -119,24 +135,24 @@
                 </p>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo">
-                        <a class="menu_option" href="#">
+                        <a class="menu-option" href="place-info.html">
                             <span
-                                class="material-symbols-rounded restaurant__icon"
+                                class="material-symbols-rounded menu-option__icon"
                                 aria-hidden="true"
                                 >restaurant</span
                             >
                             Bar Manolo
                         </a>
-                        <p class="showcase-demo__label">.menu_option — Horizontal</p>
+                        <p class="showcase-demo__label">.menu-option — Horizontal</p>
                     </div>
                     <div class="showcase-demo">
-                        <a class="menu_option menu_option--vertical" href="#">
-                            <span class="material-symbols-rounded settings__icon" aria-hidden="true"
+                        <a class="menu-option menu-option--vertical" href="index.html">
+                            <span class="material-symbols-rounded menu-option__icon" aria-hidden="true"
                                 >settings</span
                             >
                             <span>Settings</span>
                         </a>
-                        <p class="showcase-demo__label">.menu_option--vertical — Predeterminada</p>
+                        <p class="showcase-demo__label">.menu-option--vertical — Predeterminada</p>
                     </div>
                 </div>
             </section>
@@ -148,31 +164,41 @@
                     <code>&lt;search&gt;</code> es solo etiqueta del lugar actual.
                 </p>
                 <div class="showcase-demo showcase-demo--mobile">
-                    <a class="search" href="#searchbar">
-                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                    <a class="search-bar" href="#searchbar">
+                        <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
-                        <p class="search__text">¿What's your next destiny?</p>
+                        <p class="search-bar__text">¿What's your next destiny?</p>
                     </a>
-                    <p class="showcase-demo__label">.search como enlace</p>
+                    <p class="showcase-demo__label">.search-bar como enlace</p>
                 </div>
                 <div class="showcase-demo showcase-demo--mobile">
-                    <search class="search" aria-label="Lugar actual">
-                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                    <div class="search-bar">
+                        <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
-                        <p class="search__text">Bar Manolo</p>
-                    </search>
-                    <p class="showcase-demo__label">.search estático</p>
+                        <p class="search-bar__text">Bar Manolo</p>
+                    </div>
+                    <p class="showcase-demo__label">.search-bar estático</p>
                 </div>
                 <div class="showcase-demo">
-                    <search class="search search--big" aria-label="Lugar actual">
-                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                    <div class="search-bar search-bar--big">
+                        <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
-                        <p class="search__text">Bar Manolo</p>
-                    </search>
-                    <p class="showcase-demo__label">.search--big</p>
+                        <p class="search-bar__text">Bar Manolo</p>
+                    </div>
+                    <p class="showcase-demo__label">.search-bar--big</p>
+                </div>
+                <div class="showcase-demo showcase-demo--mobile">
+                    <div class="search-bar search-bar--expanded">
+                        <div class="search-bar__field">
+                            <span class="material-symbols-rounded search-bar__icon" aria-hidden="true">search</span>
+                            <span>Bar</span>
+                        </div>
+                        <a class="menu-option search-bar__suggestion search-bar__suggestion--interactive" href="place-info.html">Bar Manolo</a>
+                    </div>
+                    <p class="showcase-demo__label">.search-bar--expanded — Variante2</p>
                 </div>
             </section>
 
@@ -412,10 +438,10 @@
                 </p>
                 <div class="showcase-row">
                     <div class="showcase-demo">
-                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                        <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
-                        <p class="showcase-demo__label">.search__icon — 28px</p>
+                        <p class="showcase-demo__label">.search-bar__icon — 28px</p>
                     </div>
                     <div class="showcase-demo">
                         <span
@@ -426,10 +452,10 @@
                         <p class="showcase-demo__label">.circle-button__icon — 32px</p>
                     </div>
                     <div class="showcase-demo">
-                        <span class="material-symbols-rounded restaurant__icon" aria-hidden="true"
+                        <span class="material-symbols-rounded menu-option__icon" aria-hidden="true"
                             >restaurant</span
                         >
-                        <p class="showcase-demo__label">.restaurant__icon — 24px</p>
+                        <p class="showcase-demo__label">.menu-option__icon — 24px</p>
                     </div>
                     <div class="showcase-demo">
                         <span class="material-symbols-rounded button__icon" aria-hidden="true"
@@ -468,7 +494,7 @@
                 </p>
                 <div class="showcase-demo showcase-demo--wide">
                     <article class="review" aria-labelledby="review-demo-autor">
-                        <header class="o_search">
+                        <header class="o-search">
                             <h3 class="review__name" id="review-demo-autor">
                                 <span
                                     class="material-symbols-rounded review__icon"
@@ -505,17 +531,17 @@
 
                 <div class="showcase-demo showcase-demo--wide">
                     <form
-                        class="o_review-form"
+                        class="o-review-form"
                         aria-label="Escribir una reseña (vacío)"
                         method="post"
                     >
                         <div
-                            class="o_info-minipanel"
+                            class="o-info-minipanel"
                             role="group"
                             aria-label="Filtros de la reseña"
                         >
                             <select
-                                class="select"
+                                class="select o-info-minipanel__select"
                                 name="accesibilidad-vacia-form"
                                 aria-label="Nivel de accesibilidad"
                                 lang="en"
@@ -524,12 +550,12 @@
                                 <option class="option" value="accessible">Accessible</option>
                             </select>
                             <select
-                                class="select"
+                                class="select o-info-minipanel__select"
                                 name="movimiento-vacio-form"
                                 aria-label="Método de desplazamiento"
                                 lang="en"
                             >
-                                <option class="option" value="" selected>Movement Method</option>
+                                <option class="option" value="" selected>Método</option>
                                 <option class="option" value="wheelchair">Wheelchair</option>
                             </select>
                         </div>
@@ -616,17 +642,17 @@
 
                 <div class="showcase-demo showcase-demo--wide">
                     <form
-                        class="o_review-form"
+                        class="o-review-form"
                         aria-label="Escribir una reseña (relleno)"
                         method="post"
                     >
                         <div
-                            class="o_info-minipanel"
+                            class="o-info-minipanel"
                             role="group"
                             aria-label="Filtros de la reseña"
                         >
                             <select
-                                class="select"
+                                class="select o-info-minipanel__select"
                                 name="accesibilidad-rellena-form"
                                 aria-label="Nivel de accesibilidad"
                                 lang="en"
@@ -639,7 +665,7 @@
                                 </option>
                             </select>
                             <select
-                                class="select"
+                                class="select o-info-minipanel__select"
                                 name="movimiento-relleno-form"
                                 aria-label="Método de desplazamiento"
                                 lang="en"
@@ -730,17 +756,17 @@ Todo muy bien, rampa muy ancha</textarea
 
                 <div class="showcase-demo showcase-demo--wide">
                     <form
-                        class="o_review-form"
+                        class="o-review-form"
                         aria-label="Escribir una reseña (error)"
                         method="post"
                     >
                         <div
-                            class="o_info-minipanel"
+                            class="o-info-minipanel"
                             role="group"
                             aria-label="Filtros de la reseña"
                         >
                             <select
-                                class="select"
+                                class="select o-info-minipanel__select"
                                 name="accesibilidad-error-form"
                                 aria-label="Nivel de accesibilidad"
                                 lang="en"
@@ -749,12 +775,12 @@ Todo muy bien, rampa muy ancha</textarea
                                 <option class="option" value="accessible">Accessible</option>
                             </select>
                             <select
-                                class="select"
+                                class="select o-info-minipanel__select"
                                 name="movimiento-error-form"
                                 aria-label="Método de desplazamiento"
                                 lang="en"
                             >
-                                <option class="option" value="" selected>Movement Method</option>
+                                <option class="option" value="" selected>Método</option>
                                 <option class="option" value="wheelchair">Wheelchair</option>
                             </select>
                         </div>
@@ -765,9 +791,11 @@ Todo muy bien, rampa muy ancha</textarea
                                 rows="3"
                                 cols="32"
                                 aria-label="Tu reseña"
+                                aria-invalid="true"
+                                aria-describedby="review-error-demo"
                                 placeholder="Write your review..."
                             ></textarea>
-                            <p class="review__error" lang="en">You must enter a valid review</p>
+                            <p class="review__error" id="review-error-demo" lang="en">You must enter a valid review</p>
                             <div class="review__actions">
                                 <div class="star-bar" role="group" aria-label="Tu valoración">
                                     <button
@@ -913,7 +941,7 @@ Todo muy bien, rampa muy ancha</textarea
                 </div>
                 <div class="showcase-demo showcase-demo--wide">
                     <div class="info-container info-container--bottom route-status">
-                        <a class="circle-button" href="#" aria-label="Terminar ruta">
+                        <a class="circle-button" href="start-route.html" aria-label="Terminar ruta">
                             <span
                                 class="material-symbols-rounded circle-button__icon"
                                 aria-hidden="true"
@@ -938,29 +966,29 @@ Todo muy bien, rampa muy ancha</textarea
                 </h2>
                 <div class="showcase-row showcase-row--start">
                     <div class="showcase-demo">
-                        <div class="form o_route-form">
-                            <div class="route-form__field">
+                        <div class="form o-route-form">
+                            <div class="o-route-form__field">
                                 <span
-                                    class="material-symbols-rounded route-form__icon"
+                                    class="material-symbols-rounded o-route-form__icon"
                                     aria-hidden="true"
                                     >navigation</span
                                 >
                                 <input
-                                    class="input input--padding"
+                                    class="input input--padding o-route-form__input"
                                     type="text"
                                     name="origen-form"
                                     aria-label="Origen"
                                     placeholder="Tu ubicación"
                                 />
                             </div>
-                            <div class="route-form__field">
+                            <div class="o-route-form__field">
                                 <span
-                                    class="material-symbols-rounded route-form__icon"
+                                    class="material-symbols-rounded o-route-form__icon"
                                     aria-hidden="true"
                                     >location_on</span
                                 >
                                 <input
-                                    class="input input--padding"
+                                    class="input input--padding o-route-form__input"
                                     type="text"
                                     name="destino-form"
                                     aria-label="Destino"
@@ -969,17 +997,43 @@ Todo muy bien, rampa muy ancha</textarea
                             </div>
                         </div>
                         <p class="showcase-demo__label">
-                            .form + .o_route-form + .route-form__field
+                            .form + .o-route-form + .o-route-form__field
                         </p>
                     </div>
                     <div class="showcase-demo showcase-demo--mobile">
                         <footer class="footer--actions">
-                            <div class="o_buttons-group">
+                            <div class="o-buttons-group">
                                 <button class="button" type="button">Route</button>
                                 <button class="button button--light" type="button">Save</button>
                             </div>
                         </footer>
-                        <p class="showcase-demo__label">.footer--actions + .o_buttons-group</p>
+                        <p class="showcase-demo__label">.footer--actions + .o-buttons-group</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="showcase-section" id="file-input" aria-labelledby="titulo-file-input">
+                <h2 class="showcase-section__title" id="titulo-file-input">File Input</h2>
+                <p class="showcase-section__note">Zona para seleccionar un documento: Predeterminada y Variante2.</p>
+                <div class="showcase-row">
+                    <label class="file-input">
+                        <span class="material-symbols-rounded file-input__icon" aria-hidden="true">add</span>
+                        <span lang="en">Please upload a document that proves reduced mobility</span>
+                        <input class="file-input__control" type="file" aria-label="Documento que acredita la movilidad reducida" />
+                    </label>
+                    <label class="file-input file-input--empty">
+                        <input class="file-input__control" type="file" aria-label="Seleccionar documento" />
+                    </label>
+                </div>
+            </section>
+
+            <section class="showcase-section" id="accessibility-check" aria-labelledby="titulo-accessibility-check">
+                <h2 class="showcase-section__title" id="titulo-accessibility-check">Accesibility check</h2>
+                <p class="showcase-section__note">Indicadores de método de desplazamiento y nivel de accesibilidad.</p>
+                <div class="showcase-demo">
+                    <div class="accessibility-check" role="img" aria-label="Silla de ruedas; accesible">
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
                     </div>
                 </div>
             </section>
@@ -990,13 +1044,13 @@ Todo muy bien, rampa muy ancha</textarea
                 </h2>
                 <ul class="showcase-list">
                     <li>
-                        SearchBar Variante2 (barra desplegada con resultados): en código se resuelve
-                        con la lista de resultados de <code>search.html</code>.
+                        La búsqueda y las sugerencias son pantallas estáticas: todavía no hay
+                        filtrado interactivo de resultados.
                     </li>
                     <li>Selects Open_*: la lista abierta es nativa de html</li>
                     <li>
-                        Session Modal (Login, Sign Up, Choose Method), File Input y Accesibility
-                        check: componentes de Figma/mockups sin página en el código todavía.
+                        Session Modal (Login, Sign Up, Choose Method): componente de Figma
+                        sin página ni flujo de sesión en el código todavía.
                     </li>
                     <li>Side Option Panel y Route Selection Panel: solo desktop en los mockups.</li>
                     <li>

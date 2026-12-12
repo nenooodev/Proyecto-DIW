@@ -1,7 +1,8 @@
 @use "../settings/variables" as *;
 
-.o_footer-menu {
+.o-footer-menu {
     display: flex;
+    flex-wrap: wrap;
     width: 100%;
     margin: 0;
     padding: $space-2;

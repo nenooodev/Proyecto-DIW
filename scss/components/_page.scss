@@ -3,7 +3,7 @@
 .page {
     --color-bg: var(--color-surface);
     background-color: var(--color-bg);
-    height: 100dvh;
+    min-height: 100dvh;
     display: flex;
     flex-direction: column;
 

@@ -15,34 +15,34 @@
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body class="page page--padding-auto page--responsive o_map-layout">
-        <aside class="o_side-menu o_map-layout__side-menu">
+    <body class="page page--padding-auto page--responsive o-map-layout">
+        <aside class="o-side-menu o-map-layout__side-menu">
             <nav aria-label="Navegación de escritorio">
-                <ul class="o_side-menu__list">
-                    <li><a class="menu_option menu_option--vertical menu_option--side" href="index.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
-                    <li><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
-                    <li class="o_side-menu__settings"><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
-                    <li><a class="menu_option menu_option--vertical menu_option--side" href="account.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                <ul class="o-side-menu__list">
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="index.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="account.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
                 </ul>
             </nav>
         </aside>
-        <header class="info-container info-container--top o_map-layout__top">
-            <div class="o_search">
+        <header class="info-container info-container--top o-map-layout__top">
+            <div class="o-search">
                 <a class="circle-button" href="index.html" aria-label="Volver">
                     <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
                 </a>
 
-                <search class="search" aria-label="Lugar actual">
-                    <span class="material-symbols-rounded search__icon" aria-hidden="true">search</span>
-                    <h1 class="search__text search__heading">Bar Manolo</h1>
-                </search>
+                <div class="search-bar">
+                    <span class="material-symbols-rounded search-bar__icon" aria-hidden="true">search</span>
+                    <h1 class="search-bar__text search-bar__heading">Bar Manolo</h1>
+                </div>
             </div>
 
-            <form class="o_route-form" aria-label="Datos de la ruta" method="get">
-                <div class="route-form__field">
-                    <span class="material-symbols-rounded route-form__icon" aria-hidden="true">navigation</span>
+            <form class="o-route-form" aria-label="Datos de la ruta" method="get">
+                <div class="o-route-form__field">
+                    <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">navigation</span>
                     <input
-                        class="input input--padding"
+                        class="input input--padding o-route-form__input"
                         type="text"
                         name="origin"
                         aria-label="Origen"
@@ -50,10 +50,10 @@
                     />
                 </div>
 
-                <div class="route-form__field">
-                    <span class="material-symbols-rounded route-form__icon" aria-hidden="true">location_on</span>
+                <div class="o-route-form__field">
+                    <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">location_on</span>
                     <input
-                        class="input input--padding"
+                        class="input input--padding o-route-form__input"
                         type="text"
                         name="destination"
                         aria-label="Destino"
@@ -63,10 +63,10 @@
             </form>
         </header>
 
-        <main class="map map--start-route map--desktop o_map-layout__map" aria-label="Mapa de la ruta a Bar Manolo"></main>
+        <main class="map map--start-route map--desktop map--desktop-route o-map-layout__map" aria-label="Mapa de la ruta a Bar Manolo"></main>
 
-        <footer class="o_buttons-group o_buttons-group--bottom o_map-layout__bottom">
-            <a class="button u_mobile-only" href="in-route.html" lang="en">
+        <footer class="o-buttons-group o-map-layout__bottom">
+            <a class="button u-mobile-only" href="in-route.html" lang="en">
                 <span class="material-symbols-rounded button__icon" aria-hidden="true">my_location</span>
                 Go
             </a>

@@ -1,19 +1,20 @@
 @use "../settings/variables" as *;
 
-.o_route-form {
+.o-route-form {
     display: flex;
     flex-direction: column;
     gap: $space-4;
     width: 100%;
 }
 
-.route-form__field {
+.o-route-form__field {
     display: flex;
     align-items: center;
     gap: $space-2;
     width: 100%;
+}
 
-    & > .input {
-        flex: 1;
-    }
+.o-route-form__input {
+    flex: 1;
+    min-width: 0;
 }

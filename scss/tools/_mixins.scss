@@ -1,10 +1,12 @@
-@mixin elevation-1($color-1:rgba(0,0,0,25%), $color-2: rgba(0,0,0,20%), $color-3: rgba(255,255,255,20%)) {
-    box-shadow: 0 4px 8px 0 $color-1,
-    0 -4px 4px 0 $color-2 inset,
-    0 8px 4px 0 $color-3 inset;
+@use "../settings/variables" as v;
+
+@mixin elevation-1($color-1: var(--shadow-ambient), $color-2: var(--shadow-inset), $color-3: var(--shadow-highlight)) {
+    box-shadow: 0 v.$shadow-small v.$shadow-large 0 $color-1,
+    0 (0 - v.$shadow-small) v.$shadow-small 0 $color-2 inset,
+    0 v.$shadow-large v.$shadow-small 0 $color-3 inset;
 }
-@mixin elevation-0($color: rgba(0,0,0,20%)) {
-    box-shadow: 0 0 4px $color inset;
+@mixin elevation-0($color: var(--shadow-inset)) {
+    box-shadow: 0 0 v.$shadow-small $color inset;
 }
 
 @mixin container($color: var(--color-primary)) {
@@ -13,6 +15,6 @@
 }
 
 @mixin focus-ring($color: var(--color-primary)) {
-    outline: 3px solid $color;
-    outline-offset: 2px;
+    outline: v.$focus-ring-width solid $color;
+    outline-offset: v.$focus-ring-offset;
 }
