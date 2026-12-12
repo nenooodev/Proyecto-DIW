@@ -1,45 +1,33 @@
-// settings/_variables.scss
-// Variables SCSS (no son colores semánticos, que van como custom properties CSS).
-// Todos los valores en px se convierten a rem con la función preparada.
 @use "../tools/functions" as f;
 
-// Espaciados — escala de Figma basada en 4px.
-$space-1: f.rem(4px); // 0.25rem
-$space-2: f.rem(8px); // 0.5rem
-$space-3: f.rem(12px); // 0.75rem
-$space-4: f.rem(16px); // 1rem
-$space-5: f.rem(20px); // 1.25rem
-$space-6: f.rem(24px); // 1.5rem
-$space-8: f.rem(32px); // 2rem
-$space-12: f.rem(48px); // 3rem
-$space-16: f.rem(64px); // 4rem
+$space-1: f.rem(4px);
+$space-2: f.rem(8px);
+$space-3: f.rem(12px);
+$space-4: f.rem(16px);
+$space-5: f.rem(20px);
+$space-6: f.rem(24px);
+$space-8: f.rem(32px);
+$space-12: f.rem(48px);
+$space-16: f.rem(64px);
 
-// Radio de bordes
 $radius-none: 0;
-$radius-md: f.rem(8px); // 0.5rem
-$radius-lg: f.rem(16px); // 1rem
-$radius-full: f.rem(9999px); // 624.9375rem
+$radius-md: f.rem(8px);
+$radius-lg: f.rem(16px);
+$radius-full: f.rem(9999px);
 
-// Tamaños de fuente (colección "Font size" de Figma)
-$font-heading-1: f.rem(32px); // 2rem — título principal del perfil
-$font-heading-2: f.rem(24px); // 1.5rem — nombre de lugares y rutas
-$font-heading-3: f.rem(20px); // 1.25rem — usuario, categorías, rating
-$font-body: f.rem(16px); // 1rem — texto principal
-$font-label: f.rem(14px); // 0.875rem — texto de botones
-$font-caption: f.rem(14px); // 0.875rem — anotaciones y textos auxiliares
-// Familias de Figma: Ek Mukta para texto y Merriweather Sans para títulos.
+$font-heading-1: f.rem(32px);
+$font-heading-2: f.rem(24px);
+$font-heading-3: f.rem(20px);
+$font-body: f.rem(16px);
+$font-label: f.rem(14px);
+$font-caption: f.rem(14px);
+
 $font-ek-mukta: "Ek Mukta", "sans-serif";
 $font-merriweather: "Merriweather Sans", "sans-serif";
 
-// Anchura de lienzo / breakpoints (variable "Width" de Figma)
-$width-mobile: f.rem(400px); // 25rem
-$width-desktop: f.rem(1200px); // 75rem
+$width-mobile: f.rem(400px);
+$width-desktop: f.rem(1200px);
 
-// Animaciones — transiciones del prototipo de Figma: Smart Animate de
-// 0,3s EASE_OUT en los cambios de variante (hover/click) de Button,
-// Circle Button, Menu Option y Dropdown option; la apertura Open de los
-// selects usa DISSOLVE de 0,2s. Las navegaciones entre pantallas son
-// INSTANT (sin animación). En CSS se traducen a transition.
 $motion-duration: 300ms;
 $motion-duration-dissolve: 200ms;
 $motion-easing: ease-out;

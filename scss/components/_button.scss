@@ -20,7 +20,7 @@
     font-size: $font-label;
     font-weight: bold;
     cursor: pointer;
-    // Smart Animate de Figma (0,3s ease-out) al cambiar a hover/reversed.
+
     transition: background-color $motion-duration $motion-easing,
         color $motion-duration $motion-easing,
         box-shadow $motion-duration $motion-easing;
@@ -34,7 +34,6 @@
         @include focus-ring;
     }
 
-    // Estado Deactivated de Figma también con el atributo disabled.
     &:disabled {
         background-color: var(--color-deactivated);
         color: var(--color-on-deactivated);
@@ -48,8 +47,7 @@
         --button-bg: var(--color-secondary);
         --button-fg: var(--color-on-secondary);
     }
-    // Figma "light reversed": fondo --color-on-secondary (no on-surface)
-    // y texto --color-secondary; su hover es elevation-0, como el resto.
+
     &--reversed {
         background-color: var(--color-on-secondary);
         color: var(--color-secondary);
@@ -58,7 +56,7 @@
             @include elevation-0;
         }
     }
-    // Deactivated: sin hover de Figma, mantiene elevation-1.
+
     &--disabled {
         background-color: var(--color-deactivated);
         color: var(--color-on-deactivated);

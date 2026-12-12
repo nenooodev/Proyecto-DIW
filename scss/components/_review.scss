@@ -15,8 +15,7 @@
     gap: $space-3;
     @include container;
 }
-// Estado "Error Form" de Figma (1177:2886): borde de error en la tarjeta
-// del formulario de reseña (Empty/Filled usan primary vía container).
+
 .review--error {
     border-color: var(--color-error);
 }

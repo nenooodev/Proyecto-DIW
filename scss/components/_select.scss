@@ -12,8 +12,7 @@
     font-weight: 400;
     padding: $space-2 $space-3;
     border-radius: $radius-full;
-    // El trigger Open de Figma baja a elevation-0: Smart Animate 0,3s.
-    // (La lista al abrir usa DISSOLVE 200ms, no aplicable al select nativo.)
+
     transition: box-shadow $motion-duration $motion-easing;
     @include elevation-1;
 &:hover {@include elevation-0;}

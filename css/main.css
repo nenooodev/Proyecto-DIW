@@ -720,10 +720,6 @@
   .u_visually-hidden {
     display: none;
   }
-  :focus-visible {
-    outline: 3px solid var(--color-primary);
-    outline-offset: 2px;
-  }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
       transition-duration: 0.01ms;

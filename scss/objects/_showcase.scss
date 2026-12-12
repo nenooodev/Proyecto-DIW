@@ -1,7 +1,5 @@
 @use "../settings/variables" as *;
 
-// Página componentes.html: solo maquetación del catálogo. Los estilos de
-// cada componente vienen de components/; aquí no se redefine ninguno.
 .showcase-page {
     background-color: var(--color-surface);
 }

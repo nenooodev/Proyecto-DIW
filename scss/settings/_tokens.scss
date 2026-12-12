@@ -1,10 +1,5 @@
-// settings/_tokens.scss
-// Design tokens extraídos de Figma (archivo "Proyecto-DIW").
-// Fuente de verdad para los colores; _custom-properties.scss los emite como custom properties CSS.
-
-// Colores primitivos — escalas de Figma, idénticas en modo claro y oscuro.
 $primitives: (
-  // Escala Neutral
+
   "neutral-100": #FFFFFF,
   "neutral-200": #F2F2F3,
   "neutral-400": #CCCCCC,
@@ -14,7 +9,6 @@ $primitives: (
   "neutral-900": #363636,
   "neutral-950": #000000,
 
-  // Escala Primary
   "primary-50": #EEEBFF,
   "primary-100": #D5CCFF,
   "primary-200": #B4A3FF,
@@ -27,7 +21,6 @@ $primitives: (
   "primary-900": #14006B,
   "primary-950": #0D0047,
 
-  // Escala Secondary
   "secondary-50": #EDF8FD,
   "secondary-100": #EDF8FD,
   "secondary-200": #ADE0F5,
@@ -40,13 +33,11 @@ $primitives: (
   "secondary-900": #14006B,
   "secondary-950": #0D0047,
 
-  // Escala Error
   "error-400": #E3B8B8,
   "error-600": #FF8F8F,
   "error-900": #FF0004,
 );
 
-// Cada semántico: (primitivo en modo claro, primitivo en modo oscuro)
 $semantic: (
   "primary":         ("primary-400", "neutral-100"),
   "secondary":       ("secondary-700", "secondary-200"),

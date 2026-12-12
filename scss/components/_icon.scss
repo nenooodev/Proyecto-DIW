@@ -1,10 +1,5 @@
 @use "../tools/functions" as f;
 
-// Material Symbols Rounded (Google Fonts). Este componente se carga fuera de
-// @layer en main.scss: la hoja de Google define .material-symbols-rounded sin
-// capa con font-size: 24px, y lo no-layered gana a lo layered, así que los
-// tamaños por contexto de Figma solo prevalecen desde CSS sin capa.
-// El color se hereda (currentColor) del contexto, sin color propio.
 .material-symbols-rounded {
     display: inline-flex;
     align-items: center;
@@ -15,9 +10,6 @@
     font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
 }
 
-// Tamaños de Figma (Mockups): SearchBar 28px, Circle Button 32px,
-// Footer/Menu Option/inputs 24px, botones 18px, Up Arrow 36px,
-// Star de rating 20px, estrella de StarBar 46px.
 .search__icon {
     font-size: f.rem(28px);
 }
