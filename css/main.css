@@ -73,17 +73,6 @@
     margin: 0;
     padding: 0;
   }
-  :focus-visible {
-    outline: 3px solid var(--color-primary);
-    outline-offset: 2px;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      transition-duration: 0.01ms !important;
-      animation-duration: 0.01ms !important;
-      animation-iteration-count: 1 !important;
-    }
-  }
 }
 @layer elements {
   body {
@@ -730,6 +719,17 @@
 @layer utilities {
   .u_visually-hidden {
     display: none;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition-duration: 0.01ms;
+      animation-duration: 0.01ms;
+      animation-iteration-count: 1;
+    }
   }
 }
 @layer tools {}
