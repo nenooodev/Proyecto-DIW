@@ -1,65 +1,117 @@
 <!doctype html>
 <html lang="en">
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="color-scheme" content="light dark">
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="color-scheme" content="light dark" />
         <title>Proyecto DIW | Start Route</title>
-        <meta
-            name="description"
-            content="Map and route details to Bar Manolo before starting.">
+        <meta name="description" content="Map and route details to Bar Manolo before starting." />
         <link
             rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
-        <link rel="stylesheet" href="css/main.css">
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
+        />
+        <link rel="stylesheet" href="css/main.css" />
     </head>
     <body class="page page--auto page--responsive o-map-layout">
         <aside class="o-side-menu o-map-layout__side-menu">
             <nav aria-label="Desktop navigation">
                 <ul class="o-side-menu__list">
-                    <li><a class="menu-option menu-option--vertical menu-option--side" href="index.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
-                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Bookmarks not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
-                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Settings not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
-                    <li><a class="menu-option menu-option--vertical menu-option--side" href="account.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                    <li>
+                        <a
+                            class="menu-option menu-option--vertical menu-option--side"
+                            href="index.html"
+                            ><span
+                                class="material-symbols-rounded o-side-menu__icon"
+                                aria-hidden="true"
+                                >search</span
+                            >Explore</a
+                        >
+                    </li>
+                    <li>
+                        <span
+                            class="menu-option menu-option--vertical menu-option--side menu-option--static"
+                            title="Bookmarks not available yet"
+                            ><span
+                                class="material-symbols-rounded o-side-menu__icon"
+                                aria-hidden="true"
+                                >bookmark</span
+                            >Bookmarks</span
+                        >
+                    </li>
+                    <li class="o-side-menu__settings">
+                        <span
+                            class="menu-option menu-option--vertical menu-option--side menu-option--static"
+                            title="Settings not available yet"
+                            ><span
+                                class="material-symbols-rounded o-side-menu__icon"
+                                aria-hidden="true"
+                                >settings</span
+                            >Settings</span
+                        >
+                    </li>
+                    <li>
+                        <a
+                            class="menu-option menu-option--vertical menu-option--side"
+                            href="account.html"
+                            ><span
+                                class="material-symbols-rounded o-side-menu__icon"
+                                aria-hidden="true"
+                                >account_circle</span
+                            >Account</a
+                        >
+                    </li>
                 </ul>
             </nav>
         </aside>
         <header class="info-container info-container--top o-map-layout__top">
             <div class="o-search">
                 <a class="circle-button" href="index.html" aria-label="Back">
-                    <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                    <span class="material-symbols-rounded circle-button__icon" aria-hidden="true"
+                        >arrow_back</span
+                    >
                 </a>
 
                 <div class="search-bar">
-                    <span class="material-symbols-rounded search-bar__icon" aria-hidden="true">search</span>
-                    <h1 class="search-bar__text search-bar__heading">Bar Manolo</h1>
+                    <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
+                        >search</span
+                    >
+                    <p class="search-bar__text search-bar__heading">Bar Manolo</p>
                 </div>
             </div>
 
             <form class="o-route-form" aria-label="Route details" method="get">
                 <div class="o-route-form__field">
-                    <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">navigation</span>
+                    <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true"
+                        >navigation</span
+                    >
                     <input
                         class="input input--padding o-route-form__input"
                         type="text"
                         name="origin"
                         aria-label="Origin"
-                        placeholder="Your location">
+                        placeholder="Your location"
+                    />
                 </div>
 
                 <div class="o-route-form__field">
-                    <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">location_on</span>
+                    <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true"
+                        >location_on</span
+                    >
                     <input
                         class="input input--padding o-route-form__input"
                         type="text"
                         name="destination"
                         aria-label="Destination"
-                        placeholder="Bar Manolo">
+                        placeholder="Bar Manolo"
+                    />
                 </div>
             </form>
         </header>
 
-        <section class="info-container info-container--sidebar info-container--preview o-map-layout__panel o-map-layout__panel--below-selection" aria-labelledby="route-name">
+        <section
+            class="info-container info-container--sidebar info-container--preview o-map-layout__panel o-map-layout__panel--below-selection"
+            aria-labelledby="route-name"
+        >
             <header class="info-panel">
                 <h1 class="info-panel__title" id="route-name">Bar Manolo</h1>
                 <h2 class="info-panel__subtitle info-panel__subtitle--indented">Route</h2>
@@ -68,25 +120,50 @@
             <ul class="accessibility-checks" aria-label="Accessibility checks">
                 <li>
                     <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
-                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
-                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                        <span
+                            class="material-symbols-rounded accessibility-check__icon"
+                            aria-hidden="true"
+                            >accessible</span
+                        >
+                        <span
+                            class="material-symbols-rounded accessibility-check__icon"
+                            aria-hidden="true"
+                            >check_box</span
+                        >
                     </div>
                 </li>
                 <li>
                     <div class="accessibility-check" role="img" aria-label="Walker; accessible">
-                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">elderly</span>
-                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                        <span
+                            class="material-symbols-rounded accessibility-check__icon"
+                            aria-hidden="true"
+                            >elderly</span
+                        >
+                        <span
+                            class="material-symbols-rounded accessibility-check__icon"
+                            aria-hidden="true"
+                            >check_box</span
+                        >
                     </div>
                 </li>
             </ul>
 
             <div class="o-buttons-group">
                 <a class="button" href="place-info.html">
-                    <span class="material-symbols-rounded button__icon" aria-hidden="true">my_location</span>
+                    <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                        >my_location</span
+                    >
                     Place
                 </a>
-                <button class="button button--light" type="button" disabled title="Saving places is not available yet">
-                    <span class="material-symbols-rounded button__icon" aria-hidden="true">bookmark</span>
+                <button
+                    class="button button--light"
+                    type="button"
+                    disabled
+                    title="Saving places is not available yet"
+                >
+                    <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                        >bookmark</span
+                    >
                     Save
                 </button>
             </div>
@@ -134,22 +211,44 @@ Everything was great, very wide ramp</textarea
                     <div class="review__actions">
                         <div class="star-bar" role="group" aria-label="Your rating">
                             <button class="star-bar__star" type="button" aria-label="1 star">
-                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
                             </button>
                             <button class="star-bar__star" type="button" aria-label="2 stars">
-                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
                             </button>
                             <button class="star-bar__star" type="button" aria-label="3 stars">
-                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
                             </button>
                             <button class="star-bar__star" type="button" aria-label="4 stars">
-                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
                             </button>
                             <button class="star-bar__star" type="button" aria-label="5 stars">
-                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
                             </button>
                         </div>
-                        <button class="button button--light" type="submit" lang="en">Publish</button>
+                        <button class="button button--light" type="submit" lang="en">
+                            Publish
+                        </button>
                     </div>
                 </section>
             </form>
@@ -160,7 +259,9 @@ Everything was great, very wide ramp</textarea
                 <article class="review" aria-labelledby="review-author-1">
                     <header>
                         <h3 class="review__name" id="review-author-1">
-                            <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
+                            <span class="material-symbols-rounded review__icon" aria-hidden="true"
+                                >account_circle</span
+                            >
                             Manolo
                         </h3>
                     </header>
@@ -174,7 +275,9 @@ Everything was great, very wide ramp</textarea
                 <article class="review" aria-labelledby="review-author-2">
                     <header class="o-search">
                         <h3 class="review__name" id="review-author-2">
-                            <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
+                            <span class="material-symbols-rounded review__icon" aria-hidden="true"
+                                >account_circle</span
+                            >
                             Lola
                         </h3>
                     </header>
@@ -187,15 +290,22 @@ Everything was great, very wide ramp</textarea
             </section>
         </section>
 
-        <main class="map map--start-route map--desktop map--desktop-route o-map-layout__map" aria-label="Map of the route to Bar Manolo"></main>
+        <main
+            class="map map--start-route map--desktop map--desktop-route o-map-layout__map"
+            aria-label="Map of the route to Bar Manolo"
+        ></main>
 
         <footer class="o-buttons-group o-map-layout__bottom u-mobile-only">
             <a class="button" href="in-route.html" lang="en">
-                <span class="material-symbols-rounded button__icon" aria-hidden="true">my_location</span>
+                <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                    >my_location</span
+                >
                 Go
             </a>
             <a class="button button--light" href="route-info.html" lang="en">
-                <span class="material-symbols-rounded button__icon" aria-hidden="true">visibility</span>
+                <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                    >visibility</span
+                >
                 Info
             </a>
         </footer>
