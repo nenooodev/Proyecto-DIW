@@ -1,5 +1,6 @@
 @use "../tools/mixins" as *;
 @use "../settings/variables" as *;
+
 .review {
     --review-bg: var(--color-on-surface-bg);
     --review-fg: var(--color-on-surface-text);
@@ -14,50 +15,54 @@
     padding: $space-2;
     gap: $space-3;
     @include container;
+
+    &--error {
+        border-color: var(--color-error);
+    }
+
+    &__name {
+        display: flex;
+        align-items: center;
+        gap: $space-2;
+        font-family: $font-merriweather;
+        font-size: $font-heading-3;
+        font-weight: bold;
+    }
+
+    &__rating,
+    &__score,
+    &__text {
+        font-family: $font-ek-mukta;
+        font-size: $font-body;
+        font-weight: 400;
+    }
+
+    &__error {
+        margin: 0;
+        font-family: $font-ek-mukta;
+        font-size: $font-caption;
+        font-weight: bold;
+        color: var(--color-on-surface-text);
+        text-align: center;
+    }
+
+    &__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: $space-2;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &__actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: $space-4;
+    }
 }
 
-.review--error {
-    border-color: var(--color-error);
-}
-.review__error {
-    margin: 0;
-    font-family: $font-ek-mukta;
-    font-size: $font-caption;
-    font-weight: bold;
-    color: var(--color-on-surface-text);
-    text-align: center;
-}
-.review--username,
-.review__name {
-    display: flex;
-    align-items: center;
-    gap: $space-2;
-    font-family: $font-merriweather;
-    font-size: $font-heading-3;
-    font-weight: bold;
-}
-.review--comment,
-.review--rating,
-.review__score,
-.review__text {
-    font-family: $font-ek-mukta;
-    font-size: $font-body;
-    font-weight: 400;
-}
-.review__tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: $space-2;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-.review__actions {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: $space-4;
-}
 .reviews {
     display: flex;
     flex-direction: column;

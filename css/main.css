@@ -240,8 +240,7 @@
   }
 }
 @layer components {
-  .button,
-  .button--light {
+  .button {
     --button-bg: var(--color-primary);
     --button-fg: var(--color-on-primary);
     display: inline-flex;
@@ -262,38 +261,27 @@
     transition: background-color 300ms ease-out, color 300ms ease-out, box-shadow 300ms ease-out;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
   }
-  .button:hover,
-  .button--light:hover {
+  .button:hover {
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
   }
-  .button:focus-visible,
-  .button--light:focus-visible {
+  .button:focus-visible {
     outline: 3px solid var(--color-primary);
     outline-offset: 2px;
-  }
-  .button:disabled,
-  .button--light:disabled {
-    background-color: var(--color-deactivated);
-    color: var(--color-on-deactivated);
-    cursor: not-allowed;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
   }
   .button--light {
     --button-bg: var(--color-secondary);
     --button-fg: var(--color-on-secondary);
   }
   .button--reversed {
-    background-color: var(--color-on-secondary);
-    color: var(--color-secondary);
+    --button-bg: var(--color-on-secondary);
+    --button-fg: var(--color-secondary);
   }
-  .button--reversed:hover {
-    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2) inset;
+  .button--disabled, .button:disabled {
+    --button-bg: var(--color-deactivated);
+    --button-fg: var(--color-on-deactivated);
+    cursor: not-allowed;
   }
-  .button--disabled {
-    background-color: var(--color-deactivated);
-    color: var(--color-on-deactivated);
-  }
-  .button--disabled:hover {
+  .button--disabled:hover, .button:disabled:hover {
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
   }
   .circle-button {
@@ -332,12 +320,12 @@
     background-color: var(--color-on-surface-bg);
   }
   .input {
-    --color-bg: var(--color-surface);
+    --color-bg: var(--color-on-surface);
     --color-fg: var(--color-on-surface-text);
     --color-border: var(--color-primary);
     display: inline-flex;
-    background-color: var(--color-on-surface);
-    color: var(--color-on-surface-text);
+    background-color: var(--color-bg);
+    color: var(--color-fg);
     border: 1px solid var(--color-border);
     border-radius: 624.9375rem;
     padding: 0.5rem;
@@ -370,29 +358,17 @@
     gap: 0.75rem;
     transition: background-color 300ms ease-out, color 300ms ease-out;
   }
-  .menu_option--vertical {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: var(--option-bg);
-    color: var(--option-fg);
-    font-size: 0.875rem;
-    font-family: "Ek Mukta", "sans-serif";
-    font-weight: bold;
-    padding: 0.5rem;
-    gap: 0.75rem;
-    border-radius: 0.5rem;
-    transition: background-color 300ms ease-out, color 300ms ease-out;
-  }
-  .menu_option:hover, .menu_option--vertical:hover {
+  .menu_option:hover, .menu_option:focus-visible {
     --option-bg: var(--color-secondary);
     --option-fg: var(--color-on-secondary);
   }
-  .menu_option:focus-visible, .menu_option--vertical:focus-visible {
-    --option-bg: var(--color-secondary);
-    --option-fg: var(--color-on-secondary);
+  .menu_option:focus-visible {
     outline: 3px solid var(--color-primary);
     outline-offset: 2px;
+  }
+  .menu_option--vertical {
+    flex-direction: column;
+    border-radius: 0.5rem;
   }
   .option {
     --option-bg: var(--color-on-surface-bg);
@@ -407,17 +383,13 @@
     cursor: pointer;
     transition: background-color 300ms ease-out, color 300ms ease-out, box-shadow 300ms ease-out, font-size 300ms ease-out;
   }
-  .option:hover {
+  .option:hover, .option:focus-visible {
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
     --option-bg: var(--color-primary);
     --option-fg: var(--color-on-primary);
     font-size: 1rem;
   }
   .option:focus-visible {
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 -4px 4px 0 rgba(0, 0, 0, 0.2) inset, 0 8px 4px 0 rgba(255, 255, 255, 0.2) inset;
-    --option-bg: var(--color-primary);
-    --option-fg: var(--color-on-primary);
-    font-size: 1rem;
     outline: 3px solid var(--color-primary);
     outline-offset: 2px;
   }
@@ -440,15 +412,6 @@
   .review--error {
     border-color: var(--color-error);
   }
-  .review__error {
-    margin: 0;
-    font-family: "Ek Mukta", "sans-serif";
-    font-size: 0.875rem;
-    font-weight: bold;
-    color: var(--color-on-surface-text);
-    text-align: center;
-  }
-  .review--username,
   .review__name {
     display: flex;
     align-items: center;
@@ -457,13 +420,18 @@
     font-size: 1.25rem;
     font-weight: bold;
   }
-  .review--comment,
-  .review--rating,
-  .review__score,
-  .review__text {
+  .review__rating, .review__score, .review__text {
     font-family: "Ek Mukta", "sans-serif";
     font-size: 1rem;
     font-weight: 400;
+  }
+  .review__error {
+    margin: 0;
+    font-family: "Ek Mukta", "sans-serif";
+    font-size: 0.875rem;
+    font-weight: bold;
+    color: var(--color-on-surface-text);
+    text-align: center;
   }
   .review__tags {
     display: flex;
@@ -551,22 +519,17 @@
     cursor: pointer;
     transition: color 300ms ease-out;
   }
-  .star-bar__star:hover {
-    color: var(--color-secondary);
-  }
-  .star-bar__star--selected {
+  .star-bar__star:hover, .star-bar__star--selected, .star-bar__star:focus-visible {
     color: var(--color-secondary);
   }
   .star-bar__star:focus-visible {
-    color: var(--color-secondary);
     outline: 3px solid var(--color-primary);
     outline-offset: 2px;
   }
   .tag {
     --tag-bg: var(--color-primary);
     --tag-fg: var(--color-on-primary);
-    background-color: var(--tag-bg);
-    color: var(--tag-fg);
+    display: inline-flex;
     width: fit-content;
     height: fit-content;
     padding: 0.75rem 0.5rem;
@@ -575,21 +538,12 @@
     font-size: 0.875rem;
     font-family: "Ek Mukta", "sans-serif";
     font-weight: bold;
+    background-color: var(--tag-bg);
+    color: var(--tag-fg);
   }
   .tag--secondary {
     --tag-bg: var(--color-tag-bg);
     --tag-fg: var(--color-primary);
-    background-color: var(--tag-bg);
-    width: fit-content;
-    height: fit-content;
-    color: var(--tag-fg);
-    display: inline-flex;
-    padding: 0.75rem 0.5rem;
-    gap: 0.5rem;
-    border-radius: 1rem;
-    font-family: "Ek Mukta", "sans-serif";
-    font-size: 0.875rem;
-    font-weight: bold;
   }
   .map {
     --map-image: url("../img/map-home.png");
@@ -622,25 +576,13 @@
     flex-direction: column;
   }
   .page--padding {
-    background-color: var(--color-bg);
-    height: 100dvh;
-    display: flex;
-    flex-direction: column;
     padding-top: 3rem;
   }
   .page--padding-auto {
-    background-color: var(--color-bg);
-    height: 100dvh;
-    display: flex;
-    flex-direction: column;
     padding-top: 3rem;
     justify-content: space-between;
   }
   .page--auto {
-    background-color: var(--color-bg);
-    height: 100dvh;
-    display: flex;
-    flex-direction: column;
     justify-content: space-between;
   }
   .info-container {
@@ -669,16 +611,16 @@
     width: 100%;
     justify-content: start;
   }
-  .info-panel--title {
+  .info-panel__title {
     font-size: 1.5rem;
     font-family: "Merriweather Sans", "sans-serif";
     font-weight: bold;
   }
-  .info-panel--subtitle {
+  .info-panel__subtitle {
     font-size: 1.25rem;
     font-family: "Ek Mukta", "sans-serif";
   }
-  .info-panel--subtitle-indented {
+  .info-panel__subtitle--indented {
     margin-left: 1.5rem;
   }
   .route-indicator {

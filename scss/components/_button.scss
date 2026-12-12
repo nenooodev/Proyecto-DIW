@@ -1,8 +1,7 @@
 @use "../tools/mixins" as *;
 @use "../settings/variables" as *;
 
-.button,
-.button--light {
+.button {
     --button-bg: var(--color-primary);
     --button-fg: var(--color-on-primary);
     display: inline-flex;
@@ -34,32 +33,20 @@
         @include focus-ring;
     }
 
-    &:disabled {
-        background-color: var(--color-deactivated);
-        color: var(--color-on-deactivated);
-        cursor: not-allowed;
-        @include elevation-1;
-    }
-}
-
-.button {
     &--light {
         --button-bg: var(--color-secondary);
         --button-fg: var(--color-on-secondary);
     }
 
     &--reversed {
-        background-color: var(--color-on-secondary);
-        color: var(--color-secondary);
-
-        &:hover {
-            @include elevation-0;
-        }
+        --button-bg: var(--color-on-secondary);
+        --button-fg: var(--color-secondary);
     }
 
-    &--disabled {
-        background-color: var(--color-deactivated);
-        color: var(--color-on-deactivated);
+    &:disabled {
+        --button-bg: var(--color-deactivated);
+        --button-fg: var(--color-on-deactivated);
+        cursor: not-allowed;
 
         &:hover {
             @include elevation-1;

@@ -19,16 +19,13 @@
 
     transition: color $motion-duration $motion-easing;
 
-    &:hover {
-        color: var(--color-secondary);
-    }
-
-    &--selected {
+    &:hover,
+    &--selected,
+    &:focus-visible {
         color: var(--color-secondary);
     }
 
     &:focus-visible {
-        color: var(--color-secondary);
         @include focus-ring;
     }
 }

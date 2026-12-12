@@ -1,44 +1,34 @@
 @use "../tools/mixins" as *;
 @use "../settings/variables" as *;
-.menu_option {
---option-bg: var(--color-on-surface);
---option-fg: var(--color-secondary);
-display: flex;
-align-items: center;
-background-color: var(--option-bg);
-color: var(--option-fg);
-font-size: $font-label;
-font-weight: bold;
-font-family: $font-ek-mukta;
-padding: $space-2;
-gap: $space-3;
 
-transition: background-color $motion-duration $motion-easing,
-    color $motion-duration $motion-easing;
-&--vertical {
+.menu_option {
+    --option-bg: var(--color-on-surface);
+    --option-fg: var(--color-secondary);
     display: flex;
-    flex-direction: column;
     align-items: center;
     background-color: var(--option-bg);
     color: var(--option-fg);
     font-size: $font-label;
-    font-family: $font-ek-mukta;
     font-weight: bold;
+    font-family: $font-ek-mukta;
     padding: $space-2;
     gap: $space-3;
-    border-radius: $space-2;
 
     transition: background-color $motion-duration $motion-easing,
         color $motion-duration $motion-easing;
-}
 
-&:hover, &--vertical:hover {
-    --option-bg: var(--color-secondary);
-    --option-fg: var(--color-on-secondary);
-}
-&:focus-visible, &--vertical:focus-visible {
-    --option-bg: var(--color-secondary);
-    --option-fg: var(--color-on-secondary);
-    @include focus-ring;
-}
+    &:hover,
+    &:focus-visible {
+        --option-bg: var(--color-secondary);
+        --option-fg: var(--color-on-secondary);
+    }
+
+    &:focus-visible {
+        @include focus-ring;
+    }
+
+    &--vertical {
+        flex-direction: column;
+        border-radius: $space-2;
+    }
 }
