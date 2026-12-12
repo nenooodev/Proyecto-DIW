@@ -91,3 +91,39 @@ Le pedí a la IA que rellenase el apartado de componentes del órbita2.md ya que
 [Transcripcion](chats/opencode-chat10.md)
 
 Cuando iba por la mitad de una de las 2 páginas de información, decidí pedirle a la ia que siguiera con lo restante, viendo el patrón que ya yo estaba aplicando. Una vez hecha la pagina de información de sitios decidí cederle también la maquetación de la de información de rutas, ya que son 2 páginas muy similares entre sí.
+
+## Ayuda evitando código duplicado en variantes
+
+[Transcripcion](chats/opencode-chat11.md)
+
+Le pedí a opencode que las variantes de mis componentes no duplicasen código, separando la clase base de las variantes en el Sass.
+
+## Ayuda importando fuentes
+
+[Transcripcion](chats/opencode-chat12.md)
+
+Le pedí que importase Merriweather Sans de Google Fonts con pesos 400 y 700 junto a la Mukta que ya tenía, y que regenerase el CSS compilado.
+
+## Ayuda igualando espaciados con Figma
+
+[Transcripcion](chats/opencode-chat13.md)
+
+Le pasé la lista de espaciados que se desviaban de mi Figma (botón, buscador, tag, menú de perfil, input de reseña, lista de resultados y Place Info) y las desviaciones visuales de botones recortados para que los igualase al diseño.
+
+## Ayuda unificando iconos entre Figma y proyecto
+
+[Transcripcion](chats/opencode-chat14.md)
+
+Le pedí que modificase el Figma para que los iconos usados en mi proyecto coincidiesen con los del diseño, con los mismos nombres.
+
+## Ayuda con iconos Material en los mockups de Figma
+
+[Transcripcion](chats/opencode-chat15.md)
+
+Le pedí que modificase la página de mockups del Figma para que los iconos se correspondiesen con los Material usados en el código.
+
+## Ayuda corrigiendo semántica según la guía de estilos
+
+[Transcripcion](chats/opencode-chat16.md)
+
+Le pasé las desviaciones de equivalencias HTML respecto a mi guía de estilos (tiempo de in-route y subtítulo de info como h2) y le pedí que corrigiese la semántica de componentes.html.
