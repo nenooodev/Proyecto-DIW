@@ -34,3 +34,12 @@ $font-merriweather: "Merriweather Sans", "sans-serif";
 // Anchura de lienzo / breakpoints (variable "Width" de Figma)
 $width-mobile: f.rem(400px); // 25rem
 $width-desktop: f.rem(1200px); // 75rem
+
+// Animaciones — transiciones del prototipo de Figma: Smart Animate de
+// 0,3s EASE_OUT en los cambios de variante (hover/click) de Button,
+// Circle Button, Menu Option y Dropdown option; la apertura Open de los
+// selects usa DISSOLVE de 0,2s. Las navegaciones entre pantallas son
+// INSTANT (sin animación). En CSS se traducen a transition.
+$motion-duration: 300ms;
+$motion-duration-dissolve: 200ms;
+$motion-easing: ease-out;

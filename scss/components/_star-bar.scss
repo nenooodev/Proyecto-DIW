@@ -19,6 +19,8 @@
     background: none;
     color: var(--color-star-bg);
     cursor: pointer;
+    // Misma duración que el resto de Smart Animate (0,3s ease-out).
+    transition: color $motion-duration $motion-easing;
 
     &:hover {
         color: var(--color-secondary);

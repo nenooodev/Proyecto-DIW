@@ -12,6 +12,10 @@ font-weight: bold;
 font-family: $font-ek-mukta;
 padding: $space-2;
 gap: $space-3;
+// Smart Animate de Figma (0,3s ease-out) al cambiar a hover.
+// Las vars --option-* cambian el fondo/texto computado, que sí se anima.
+transition: background-color $motion-duration $motion-easing,
+    color $motion-duration $motion-easing;
 &--vertical {
     display: flex;
     flex-direction: column;
@@ -24,7 +28,9 @@ gap: $space-3;
     padding: $space-2;
     gap: $space-3;
     border-radius: $space-2;
-
+    // Duplicada: la variante vertical se usa sin la clase base.
+    transition: background-color $motion-duration $motion-easing,
+        color $motion-duration $motion-easing;
 }
 // Hover de Figma: "Horizontal hover" y "Variante4" (vertical).
 &:hover, &--vertical:hover {

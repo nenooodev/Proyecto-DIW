@@ -16,7 +16,8 @@
     @include meta.load-css("objects/footer-menu"); 
     @include meta.load-css("objects/info-minipanel"); 
     @include meta.load-css("objects/review-form");
-    @include meta.load-css("objects/route-form"); 
+    @include meta.load-css("objects/route-form");
+    @include meta.load-css("objects/showcase");
 }
 @layer components { @include meta.load-css("components/button"); 
     @include meta.load-css("components/circle-button");

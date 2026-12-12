@@ -1,0 +1,1025 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="color-scheme" content="light dark" />
+        <title>Proyecto DIW | Componentes</title>
+        <meta
+            name="description"
+            content="Catálogo de componentes del proyecto con todos sus estados."
+        />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+        />
+        <link rel="stylesheet" href="css/main.css" />
+    </head>
+    <body class="showcase-page">
+        <main class="o_showcase">
+            <header class="showcase-header">
+                <h1 class="showcase-title">Componentes</h1>
+                <p class="showcase-section__note">
+                    Todos los componentes del proyecto con sus estados. Los estados
+                    <strong>hover</strong> y <strong>focus-visible</strong> se ven interactuando:
+                    pasa el ratón por encima de cada pieza y navega con <strong>Tab</strong> para
+                    ver el anillo de foco.
+                </p>
+            </header>
+
+            <!-- Botones -->
+            <section class="showcase-section" id="botones" aria-labelledby="titulo-botones">
+                <h2 class="showcase-section__title" id="titulo-botones">Botones</h2>
+                <p class="showcase-section__note">
+                    Figma: Predeterminada, hover (elevation-0), light, light hover, light reversed,
+                    light reversed hover y Deactivated. Sin variante de foco en Figma: anillo
+                    <code>focus-visible</code> añadido en CSS.
+                </p>
+                <div class="showcase-row">
+                    <div class="showcase-demo">
+                        <button class="button" type="button">
+                            <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                                >explore</span
+                            >
+                            Route
+                        </button>
+                        <p class="showcase-demo__label">.button — Predeterminada</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <button class="button--light" type="button">
+                            <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                                >bookmark</span
+                            >
+                            Save
+                        </button>
+                        <p class="showcase-demo__label">.button--light — Light</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <button class="button button--reversed" type="button">Info</button>
+                        <p class="showcase-demo__label">.button--reversed — Light reversed</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <button class="button button--disabled" type="button" disabled>
+                            Publish
+                        </button>
+                        <p class="showcase-demo__label">
+                            .button--disabled / disabled — Deactivated
+                        </p>
+                    </div>
+                    <div class="showcase-demo">
+                        <a class="button" href="#botones">
+                            <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                                >my_location</span
+                            >
+                            Go
+                        </a>
+                        <p class="showcase-demo__label">.button como enlace, con icono</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Circle Button -->
+            <section
+                class="showcase-section"
+                id="circle-button"
+                aria-labelledby="titulo-circle-button"
+            >
+                <h2 class="showcase-section__title" id="titulo-circle-button">Circle Button</h2>
+                <p class="showcase-section__note">
+                    Figma: Predeterminada y Variante2 (hover: fondo primary, icono surface,
+                    elevation-0).
+                </p>
+                <div class="showcase-row">
+                    <div class="showcase-demo">
+                        <a class="circle-button" href="#" aria-label="Volver">
+                            <span
+                                class="material-symbols-rounded circle-button__icon"
+                                aria-hidden="true"
+                                >arrow_back</span
+                            >
+                        </a>
+                        <p class="showcase-demo__label">.circle-button — Predeterminada</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <a class="circle-button" href="#" aria-label="Cerrar">
+                            <span
+                                class="material-symbols-rounded circle-button__icon"
+                                aria-hidden="true"
+                                >close</span
+                            >
+                        </a>
+                        <p class="showcase-demo__label">.circle-button (hover: Variante2)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Menu Option -->
+            <section class="showcase-section" id="menu-option" aria-labelledby="titulo-menu-option">
+                <h2 class="showcase-section__title" id="titulo-menu-option">Menu Option</h2>
+                <p class="showcase-section__note">
+                    Figma: Predeterminada (vertical), Variante4 (vertical en hover), Horizontal y
+                    Horizontal hover.
+                </p>
+                <div class="showcase-row showcase-row--start">
+                    <div class="showcase-demo">
+                        <a class="menu_option" href="#">
+                            <span
+                                class="material-symbols-rounded restaurant__icon"
+                                aria-hidden="true"
+                                >restaurant</span
+                            >
+                            Bar Manolo
+                        </a>
+                        <p class="showcase-demo__label">.menu_option — Horizontal</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <a class="menu_option--vertical" href="#">
+                            <span class="material-symbols-rounded settings__icon" aria-hidden="true"
+                                >settings</span
+                            >
+                            <span>Settings</span>
+                        </a>
+                        <p class="showcase-demo__label">.menu_option--vertical — Predeterminada</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SearchBar -->
+            <section class="showcase-section" id="searchbar" aria-labelledby="titulo-searchbar">
+                <h2 class="showcase-section__title" id="titulo-searchbar">SearchBar</h2>
+                <p class="showcase-section__note">
+                    Figma: Predeterminada (barra con lupa y texto). Como enlace recibe foco; como
+                    <code>&lt;search&gt;</code> es solo etiqueta del lugar actual.
+                </p>
+                <div class="showcase-demo showcase-demo--mobile">
+                    <a class="search" href="#searchbar">
+                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                            >search</span
+                        >
+                        <p class="search__text">¿What's your next destiny?</p>
+                    </a>
+                    <p class="showcase-demo__label">.search como enlace</p>
+                </div>
+                <div class="showcase-demo showcase-demo--mobile">
+                    <search class="search" aria-label="Lugar actual">
+                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                            >search</span
+                        >
+                        <p class="search__text">Bar Manolo</p>
+                    </search>
+                    <p class="showcase-demo__label">.search estático</p>
+                </div>
+                <div class="showcase-demo">
+                    <search class="search search--big" aria-label="Lugar actual">
+                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                            >search</span
+                        >
+                        <p class="search__text">Bar Manolo</p>
+                    </search>
+                    <p class="showcase-demo__label">.search--big</p>
+                </div>
+            </section>
+
+            <!-- Inputs -->
+            <section class="showcase-section" id="inputs" aria-labelledby="titulo-inputs">
+                <h2 class="showcase-section__title" id="titulo-inputs">Inputs</h2>
+                <p class="showcase-section__note">
+                    Figma: Predeterminada (pill) y area. Sin hover ni foco en Figma: anillo
+                    <code>focus-visible</code> añadido en CSS.
+                </p>
+                <div class="showcase-row showcase-row--start">
+                    <div class="showcase-demo">
+                        <input
+                            class="input"
+                            type="text"
+                            name="origen-demo"
+                            aria-label="Origen de ejemplo"
+                            placeholder="Tu ubicación"
+                        />
+                        <p class="showcase-demo__label">.input — Predeterminada</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <input
+                            class="input input--padding"
+                            type="text"
+                            name="destino-demo"
+                            aria-label="Destino de ejemplo"
+                            placeholder="Bar Manolo"
+                        />
+                        <p class="showcase-demo__label">.input--padding</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <textarea
+                            class="input input--area"
+                            name="resena-demo"
+                            rows="3"
+                            cols="32"
+                            aria-label="Reseña de ejemplo"
+                            placeholder="Write your review..."
+                        ></textarea>
+                        <p class="showcase-demo__label">.input--area</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Selects y Dropdown option -->
+            <section class="showcase-section" id="selects" aria-labelledby="titulo-selects">
+                <h2 class="showcase-section__title" id="titulo-selects">
+                    Selects y Dropdown option
+                </h2>
+                <p class="showcase-section__note">
+                    Figma: Closed_default / Closed_accesible / Closed_partially_accesible /
+                    Closed_not_accesible y Movement Closed / Closed_Wheelchair / Closed_Walker (el
+                    estado es el valor seleccionado). Los estados Open se ven abriendo el
+                    desplegable nativo; la opción en hover/foco es el Dropdown option de Figma.
+                </p>
+                <div class="showcase-row">
+                    <div class="showcase-demo">
+                        <select
+                            class="select"
+                            name="accesibilidad-vacia"
+                            aria-label="Nivel de accesibilidad (sin elegir)"
+                            lang="en"
+                        >
+                            <option class="option" value="" selected>Accessibility</option>
+                            <option class="option" value="accessible">Accessible</option>
+                            <option class="option" value="partially-accessible">
+                                Partially accessible
+                            </option>
+                            <option class="option" value="not-accessible">Not accessible</option>
+                        </select>
+                        <p class="showcase-demo__label">.select — Closed_default</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <select
+                            class="select"
+                            name="accesibilidad-elegida"
+                            aria-label="Nivel de accesibilidad elegido"
+                            lang="en"
+                        >
+                            <option class="option" value="none">None</option>
+                            <option class="option" value="accessible" selected>Accessible</option>
+                            <option class="option" value="partially-accessible">
+                                Partially accessible
+                            </option>
+                            <option class="option" value="not-accessible">Not accessible</option>
+                        </select>
+                        <p class="showcase-demo__label">.select — Closed_accesible</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <select
+                            class="select"
+                            name="movimiento-elegido"
+                            aria-label="Método de desplazamiento elegido"
+                            lang="en"
+                        >
+                            <option class="option" value="none">None</option>
+                            <option class="option" value="wheelchair" selected>Wheelchair</option>
+                            <option class="option" value="walker">Walker</option>
+                        </select>
+                        <p class="showcase-demo__label">.select — Closed_Wheelchair</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <button class="option" type="button">Partially accessible</button>
+                        <p class="showcase-demo__label">.option — Dropdown option</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tags -->
+            <section class="showcase-section" id="tags" aria-labelledby="titulo-tags">
+                <h2 class="showcase-section__title" id="titulo-tags">Tags</h2>
+                <p class="showcase-section__note">
+                    Figma: Acessibility Level Tag y Movement Method Tag. No interactivos.
+                </p>
+                <div class="showcase-row">
+                    <div class="showcase-demo">
+                        <span class="tag">Accessible</span>
+                        <p class="showcase-demo__label">.tag — Acessibility Level Tag</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span class="tag tag--secondary">Wheelchair</span>
+                        <p class="showcase-demo__label">.tag--secondary — Movement Method Tag</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span class="tag--secondary">Walker</span>
+                        <p class="showcase-demo__label">
+                            .tag--secondary (sin .tag, como en route-info)
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- StarBar -->
+            <section class="showcase-section" id="starbar" aria-labelledby="titulo-starbar">
+                <h2 class="showcase-section__title" id="titulo-starbar">StarBar</h2>
+                <p class="showcase-section__note">
+                    Figma: Star Predeterminada (gris star-bg) y Variante2 (secondary, en hover o con
+                    <code>.star-bar__star--selected</code>).
+                </p>
+                <div class="showcase-row showcase-row--start">
+                    <div class="showcase-demo">
+                        <div class="star-bar" role="group" aria-label="Tu valoración (sin elegir)">
+                            <button class="star-bar__star" type="button" aria-label="1 estrella">
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="2 estrellas">
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="3 estrellas">
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="4 estrellas">
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="5 estrellas">
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                        </div>
+                        <p class="showcase-demo__label">.star-bar — Predeterminada</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <div class="star-bar" role="group" aria-label="Tu valoración (3 estrellas)">
+                            <button
+                                class="star-bar__star star-bar__star--selected"
+                                type="button"
+                                aria-label="1 estrella"
+                            >
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button
+                                class="star-bar__star star-bar__star--selected"
+                                type="button"
+                                aria-label="2 estrellas"
+                            >
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button
+                                class="star-bar__star star-bar__star--selected"
+                                type="button"
+                                aria-label="3 estrellas"
+                            >
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="4 estrellas">
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="5 estrellas">
+                                <span
+                                    class="material-symbols-rounded star-bar__icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </button>
+                        </div>
+                        <p class="showcase-demo__label">.star-bar__star--selected — Variante2</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Iconos -->
+            <section class="showcase-section" id="iconos" aria-labelledby="titulo-iconos">
+                <h2 class="showcase-section__title" id="titulo-iconos">Iconos</h2>
+                <p class="showcase-section__note">
+                    Material Symbols Rounded con tamaño por contexto (components/_icon.scss).
+                </p>
+                <div class="showcase-row">
+                    <div class="showcase-demo">
+                        <span class="material-symbols-rounded search__icon" aria-hidden="true"
+                            >search</span
+                        >
+                        <p class="showcase-demo__label">.search__icon — 28px</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span
+                            class="material-symbols-rounded circle-button__icon"
+                            aria-hidden="true"
+                            >arrow_back</span
+                        >
+                        <p class="showcase-demo__label">.circle-button__icon — 32px</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span class="material-symbols-rounded restaurant__icon" aria-hidden="true"
+                            >restaurant</span
+                        >
+                        <p class="showcase-demo__label">.restaurant__icon — 24px</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                            >explore</span
+                        >
+                        <p class="showcase-demo__label">.button__icon — 18px</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span
+                            class="material-symbols-rounded route-indicator__icon"
+                            aria-hidden="true"
+                            >arrow_upward</span
+                        >
+                        <p class="showcase-demo__label">.route-indicator__icon — 36px</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span class="material-symbols-rounded review__star-icon" aria-hidden="true"
+                            >star</span
+                        >
+                        <p class="showcase-demo__label">.review__star-icon — 20px</p>
+                    </div>
+                    <div class="showcase-demo">
+                        <span class="material-symbols-rounded star-bar__icon" aria-hidden="true"
+                            >star</span
+                        >
+                        <p class="showcase-demo__label">.star-bar__icon — 46px</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Review -->
+            <section class="showcase-section" id="review" aria-labelledby="titulo-review">
+                <h2 class="showcase-section__title" id="titulo-review">Review</h2>
+                <p class="showcase-section__note">
+                    Tarjeta de reseña publicada, con tags de accesibilidad y método de
+                    desplazamiento. No interactiva.
+                </p>
+                <div class="showcase-demo showcase-demo--wide">
+                    <article class="review" aria-labelledby="review-demo-autor">
+                        <header class="o_search">
+                            <h3 class="review__name" id="review-demo-autor">
+                                <span
+                                    class="material-symbols-rounded review__icon"
+                                    aria-hidden="true"
+                                    >account_circle</span
+                                >
+                                Manolo
+                            </h3>
+                            <p class="review--rating">
+                                <span class="review__score">5/5</span>
+                                <span
+                                    class="material-symbols-rounded review__star-icon"
+                                    aria-hidden="true"
+                                    >star</span
+                                >
+                            </p>
+                        </header>
+                        <ul class="review__tags" role="list" lang="en">
+                            <li class="tag">Accessible</li>
+                            <li class="tag tag--secondary">Wheelchair</li>
+                        </ul>
+                        <p class="review__text">mi bar es 100% accesible, hago la berza mu wena</p>
+                    </article>
+                    <p class="showcase-demo__label">.review</p>
+                </div>
+            </section>
+
+            <!-- Review Form: Empty / Filled / Error -->
+            <section class="showcase-section" id="review-form" aria-labelledby="titulo-review-form">
+                <h2 class="showcase-section__title" id="titulo-review-form">Review Form</h2>
+                <p class="showcase-section__note">
+                    Figma: Empty Form (Publish Deactivated), Filled Form (Publish Light) y Error
+                    Form (borde error + mensaje «You must enter a valid review»).
+                </p>
+
+                <div class="showcase-demo showcase-demo--wide">
+                    <form
+                        class="o_review-form"
+                        aria-label="Escribir una reseña (vacío)"
+                        method="post"
+                    >
+                        <div
+                            class="o_info-minipanel"
+                            role="group"
+                            aria-label="Filtros de la reseña"
+                        >
+                            <select
+                                class="select"
+                                name="accesibilidad-vacia-form"
+                                aria-label="Nivel de accesibilidad"
+                                lang="en"
+                            >
+                                <option class="option" value="" selected>Accessibility</option>
+                                <option class="option" value="accessible">Accessible</option>
+                            </select>
+                            <select
+                                class="select"
+                                name="movimiento-vacio-form"
+                                aria-label="Método de desplazamiento"
+                                lang="en"
+                            >
+                                <option class="option" value="" selected>Movement Method</option>
+                                <option class="option" value="wheelchair">Wheelchair</option>
+                            </select>
+                        </div>
+                        <section class="review" aria-label="Tu reseña">
+                            <textarea
+                                class="input input--area"
+                                name="resena-vacia"
+                                rows="3"
+                                cols="32"
+                                aria-label="Tu reseña"
+                                placeholder="Write your review..."
+                            ></textarea>
+                            <div class="review__actions">
+                                <div class="star-bar" role="group" aria-label="Tu valoración">
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="1 estrella"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="2 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="3 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="4 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="5 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                </div>
+                                <button
+                                    class="button button--disabled"
+                                    type="submit"
+                                    lang="en"
+                                    disabled
+                                >
+                                    Publish
+                                </button>
+                            </div>
+                        </section>
+                    </form>
+                    <p class="showcase-demo__label">Review Form — Empty Form</p>
+                </div>
+
+                <div class="showcase-demo showcase-demo--wide">
+                    <form
+                        class="o_review-form"
+                        aria-label="Escribir una reseña (relleno)"
+                        method="post"
+                    >
+                        <div
+                            class="o_info-minipanel"
+                            role="group"
+                            aria-label="Filtros de la reseña"
+                        >
+                            <select
+                                class="select"
+                                name="accesibilidad-rellena-form"
+                                aria-label="Nivel de accesibilidad"
+                                lang="en"
+                            >
+                                <option class="option" value="accessible" selected>
+                                    Accessible
+                                </option>
+                                <option class="option" value="partially-accessible">
+                                    Partially accessible
+                                </option>
+                            </select>
+                            <select
+                                class="select"
+                                name="movimiento-relleno-form"
+                                aria-label="Método de desplazamiento"
+                                lang="en"
+                            >
+                                <option class="option" value="wheelchair" selected>
+                                    Wheelchair
+                                </option>
+                                <option class="option" value="walker">Walker</option>
+                            </select>
+                        </div>
+                        <section class="review" aria-label="Tu reseña">
+                            <textarea
+                                class="input input--area"
+                                name="resena-rellena"
+                                rows="3"
+                                cols="32"
+                                aria-label="Tu reseña"
+                                placeholder="Write your review..."
+                            >
+Todo muy bien, rampa muy ancha</textarea
+                            >
+                            <div class="review__actions">
+                                <div class="star-bar" role="group" aria-label="Tu valoración">
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="1 estrella"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="2 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="3 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="4 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="5 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                </div>
+                                <button class="button--light" type="submit" lang="en">
+                                    Publish
+                                </button>
+                            </div>
+                        </section>
+                    </form>
+                    <p class="showcase-demo__label">Review Form — Filled Form</p>
+                </div>
+
+                <div class="showcase-demo showcase-demo--wide">
+                    <form
+                        class="o_review-form"
+                        aria-label="Escribir una reseña (error)"
+                        method="post"
+                    >
+                        <div
+                            class="o_info-minipanel"
+                            role="group"
+                            aria-label="Filtros de la reseña"
+                        >
+                            <select
+                                class="select"
+                                name="accesibilidad-error-form"
+                                aria-label="Nivel de accesibilidad"
+                                lang="en"
+                            >
+                                <option class="option" value="" selected>Accessibility</option>
+                                <option class="option" value="accessible">Accessible</option>
+                            </select>
+                            <select
+                                class="select"
+                                name="movimiento-error-form"
+                                aria-label="Método de desplazamiento"
+                                lang="en"
+                            >
+                                <option class="option" value="" selected>Movement Method</option>
+                                <option class="option" value="wheelchair">Wheelchair</option>
+                            </select>
+                        </div>
+                        <section class="review review--error" aria-label="Tu reseña">
+                            <textarea
+                                class="input input--area"
+                                name="resena-error"
+                                rows="3"
+                                cols="32"
+                                aria-label="Tu reseña"
+                                placeholder="Write your review..."
+                            ></textarea>
+                            <p class="review__error" lang="en">You must enter a valid review</p>
+                            <div class="review__actions">
+                                <div class="star-bar" role="group" aria-label="Tu valoración">
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="1 estrella"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="2 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="3 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="4 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                    <button
+                                        class="star-bar__star"
+                                        type="button"
+                                        aria-label="5 estrellas"
+                                    >
+                                        <span
+                                            class="material-symbols-rounded star-bar__icon"
+                                            aria-hidden="true"
+                                            >star</span
+                                        >
+                                    </button>
+                                </div>
+                                <button
+                                    class="button button--disabled"
+                                    type="submit"
+                                    lang="en"
+                                    disabled
+                                >
+                                    Publish
+                                </button>
+                            </div>
+                        </section>
+                    </form>
+                    <p class="showcase-demo__label">
+                        Review Form — Error Form (.review--error + .review__error)
+                    </p>
+                </div>
+            </section>
+
+            <!-- Info Card Header (Info container + panel) -->
+            <section class="showcase-section" id="info" aria-labelledby="titulo-info">
+                <h2 class="showcase-section__title" id="titulo-info">Info Card Header</h2>
+                <p class="showcase-section__note">
+                    Figma: Predeterminada (categoría + valoración) y Variante2 (solo categoría).
+                </p>
+                <div class="showcase-demo showcase-demo--wide">
+                    <div class="info-container">
+                        <header class="info-panel">
+                            <hgroup>
+                                <h3 class="info-panel--title" id="info-demo-lugar">Bar Manolo</h3>
+                                <p class="info-panel--subtitle">
+                                    <span lang="en">Restaurant</span> - 4/5
+                                    <span
+                                        class="material-symbols-rounded info-panel__icon"
+                                        aria-hidden="true"
+                                        >star</span
+                                    >
+                                </p>
+                            </hgroup>
+                        </header>
+                        <img
+                            src="img/bar-manolo.jpg"
+                            alt="Barra del Bar Manolo"
+                            width="1200"
+                            height="600"
+                        />
+                    </div>
+                    <p class="showcase-demo__label">Info Card Header — Predeterminada</p>
+                </div>
+                <div class="showcase-demo showcase-demo--wide">
+                    <div class="info-container">
+                        <header class="info-panel">
+                            <hgroup>
+                                <h3 class="info-panel--title" id="info-demo-ruta">Bar Manolo</h3>
+                                <p class="info-panel--subtitle info-panel--subtitle-indented">
+                                    Ruta
+                                </p>
+                            </hgroup>
+                        </header>
+                    </div>
+                    <p class="showcase-demo__label">
+                        Info Card Header — Variante2 (sin valoración)
+                    </p>
+                </div>
+            </section>
+
+            <!-- Ruta en curso -->
+            <section class="showcase-section" id="ruta" aria-labelledby="titulo-ruta">
+                <h2 class="showcase-section__title" id="titulo-ruta">Ruta en curso</h2>
+                <p class="showcase-section__note">
+                    Route Indicator (cabecera) y Route Info / status (pie con botón de cerrar y
+                    tiempo restante).
+                </p>
+                <div class="showcase-demo showcase-demo--wide">
+                    <div class="info-container info-container--top route-indicator">
+                        <p class="route-indicator__distance">
+                            <span
+                                class="material-symbols-rounded route-indicator__icon"
+                                aria-hidden="true"
+                                >arrow_upward</span
+                            >
+                            10km
+                        </p>
+                        <h3 class="info-panel--title route-indicator__heading" lang="en">
+                            Next checkpoint
+                        </h3>
+                    </div>
+                    <p class="showcase-demo__label">.route-indicator</p>
+                </div>
+                <div class="showcase-demo showcase-demo--wide">
+                    <div class="info-container info-container--bottom route-status">
+                        <a class="circle-button" href="#" aria-label="Terminar ruta">
+                            <span
+                                class="material-symbols-rounded circle-button__icon"
+                                aria-hidden="true"
+                                >close</span
+                            >
+                        </a>
+                        <div class="route-status__info">
+                            <p class="info-panel--title route-status__time">0 min</p>
+                            <p class="info-panel--subtitle route-status__detail">
+                                <span>1 km</span>
+                                <time datetime="23:59">23:59</time>
+                            </p>
+                        </div>
+                    </div>
+                    <p class="showcase-demo__label">.route-status</p>
+                </div>
+            </section>
+
+            <!-- Form y footer de acciones -->
+            <section class="showcase-section" id="form-footer" aria-labelledby="titulo-form-footer">
+                <h2 class="showcase-section__title" id="titulo-form-footer">
+                    Form y footer de acciones
+                </h2>
+                <div class="showcase-row showcase-row--start">
+                    <div class="showcase-demo">
+                        <div class="form o_route-form">
+                            <div class="route-form__field">
+                                <span
+                                    class="material-symbols-rounded route-form__icon"
+                                    aria-hidden="true"
+                                    >navigation</span
+                                >
+                                <input
+                                    class="input input--padding"
+                                    type="text"
+                                    name="origen-form"
+                                    aria-label="Origen"
+                                    placeholder="Tu ubicación"
+                                />
+                            </div>
+                            <div class="route-form__field">
+                                <span
+                                    class="material-symbols-rounded route-form__icon"
+                                    aria-hidden="true"
+                                    >location_on</span
+                                >
+                                <input
+                                    class="input input--padding"
+                                    type="text"
+                                    name="destino-form"
+                                    aria-label="Destino"
+                                    placeholder="Bar Manolo"
+                                />
+                            </div>
+                        </div>
+                        <p class="showcase-demo__label">
+                            .form + .o_route-form + .route-form__field
+                        </p>
+                    </div>
+                    <div class="showcase-demo showcase-demo--mobile">
+                        <footer class="footer--actions">
+                            <div class="o_buttons-group">
+                                <button class="button" type="button">Route</button>
+                                <button class="button--light" type="button">Save</button>
+                            </div>
+                        </footer>
+                        <p class="showcase-demo__label">.footer--actions + .o_buttons-group</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pendientes en Figma -->
+            <section class="showcase-section" id="pendientes" aria-labelledby="titulo-pendientes">
+                <h2 class="showcase-section__title" id="titulo-pendientes">
+                    Pendientes de Figma (sin implementar)
+                </h2>
+                <ul class="showcase-list">
+                    <li>
+                        SearchBar Variante2 (barra desplegada con resultados): en código se resuelve
+                        con la lista de resultados de <code>search.html</code>.
+                    </li>
+                    <li>Selects Open_*: la lista abierta es nativa de html</li>
+                    <li>
+                        Session Modal (Login, Sign Up, Choose Method), File Input y Accesibility
+                        check: componentes de Figma/mockups sin página en el código todavía.
+                    </li>
+                    <li>Side Option Panel y Route Selection Panel: solo desktop en los mockups.</li>
+                    <li>
+                        Mapa (.map y variantes): fondo fijo a pantalla completa por página, no tiene
+                        demo en este catálogo.
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </body>
+</html>

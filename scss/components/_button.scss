@@ -20,6 +20,10 @@
     font-size: $font-label;
     font-weight: bold;
     cursor: pointer;
+    // Smart Animate de Figma (0,3s ease-out) al cambiar a hover/reversed.
+    transition: background-color $motion-duration $motion-easing,
+        color $motion-duration $motion-easing,
+        box-shadow $motion-duration $motion-easing;
     @include elevation-1;
 
     &:hover {

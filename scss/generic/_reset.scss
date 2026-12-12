@@ -9,3 +9,13 @@ ul[role="list"], ol[role="list"] { margin: 0; padding: 0; }
 // visible por teclado aunque su componente no defina el suyo propio (los
 // componentes en @layer components ganan a esta regla de generic).
 :focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+
+// Movimiento reducido: se desactivan las transiciones Smart Animate para
+// quien lo tenga activado en su sistema (el !important gana a components).
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

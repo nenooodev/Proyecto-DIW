@@ -12,6 +12,10 @@
     padding: $space-2;
     gap: $space-3;
     border-radius: $radius-full;
+    // Smart Animate de Figma (0,3s ease-out) al pasar a Variante2 (hover).
+    transition: background-color $motion-duration $motion-easing,
+        color $motion-duration $motion-easing,
+        box-shadow $motion-duration $motion-easing;
     @include elevation-1;
 &:hover {
     background-color: var(--color-primary);
