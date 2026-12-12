@@ -3,8 +3,11 @@
 
 .star-bar {
     display: inline-flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: $space-1;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .star-bar__star {
@@ -32,11 +35,5 @@
     &:disabled {
         cursor: not-allowed;
         opacity: var(--state-disabled-opacity);
-    }
-}
-
-@container info-content (max-width: #{$info-content-compact-width}) {
-    .star-bar__icon {
-        font-size: clamp($icon-rating-size, $icon-star-fluid, $icon-star-size);
     }
 }

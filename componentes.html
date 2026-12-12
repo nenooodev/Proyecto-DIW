@@ -1038,6 +1038,157 @@ Todo muy bien, rampa muy ancha</textarea
                 </div>
             </section>
 
+            <section class="showcase-section" id="session-modal" aria-labelledby="titulo-session-modal">
+                <h2 class="showcase-section__title" id="titulo-session-modal">Session Modal</h2>
+                <p class="showcase-section__note">
+                    Figma: Predeterminada (Login), Sign Up y Choose Method. Los enlaces solo
+                    desplazan la vista a la otra demostración; todavía no hay flujo de sesión.
+                </p>
+                <div class="showcase-row showcase-row--start">
+                    <div class="showcase-demo showcase-demo--wide" id="session-modal-login">
+                        <form class="session-modal" method="post" aria-labelledby="session-login-title">
+                            <div class="session-modal__header">
+                                <a class="circle-button" href="#session-modal-choose" aria-label="Ir a elegir método de acceso">
+                                    <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                                </a>
+                                <h3 class="session-modal__title" id="session-login-title" lang="en">Login</h3>
+                            </div>
+                            <div class="session-modal__fields">
+                                <label class="session-modal__field">
+                                    <span class="u-visually-hidden">Email</span>
+                                    <input class="input session-modal__input" type="email" name="session-login-email" autocomplete="email" placeholder="Email" />
+                                </label>
+                                <label class="session-modal__field">
+                                    <span class="u-visually-hidden">Password</span>
+                                    <input class="input session-modal__input" type="password" name="session-login-password" autocomplete="current-password" placeholder="Password" />
+                                </label>
+                            </div>
+                            <div class="session-modal__actions">
+                                <button class="button" type="submit" lang="en">Login</button>
+                            </div>
+                        </form>
+                        <p class="showcase-demo__label">Session Modal — Predeterminada (Login)</p>
+                    </div>
+
+                    <div class="showcase-demo showcase-demo--wide" id="session-modal-signup">
+                        <form class="session-modal" method="post" aria-labelledby="session-signup-title">
+                            <div class="session-modal__header">
+                                <a class="circle-button" href="#session-modal-choose" aria-label="Ir a elegir método de acceso">
+                                    <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                                </a>
+                                <h3 class="session-modal__title" id="session-signup-title" lang="en">Sign Up</h3>
+                            </div>
+                            <div class="session-modal__fields">
+                                <label class="session-modal__field">
+                                    <span class="u-visually-hidden">Email</span>
+                                    <input class="input session-modal__input" type="email" name="session-signup-email" autocomplete="email" placeholder="Email" />
+                                </label>
+                                <label class="session-modal__field">
+                                    <span class="u-visually-hidden">Password</span>
+                                    <input class="input session-modal__input" type="password" name="session-signup-password" autocomplete="new-password" placeholder="Password" />
+                                </label>
+                                <label class="file-input">
+                                    <span class="material-symbols-rounded file-input__icon" aria-hidden="true">add</span>
+                                    <span lang="en">Please upload a document that proves reduced mobility</span>
+                                    <input class="file-input__control" type="file" name="session-signup-document" aria-label="Documento que acredita la movilidad reducida" />
+                                </label>
+                            </div>
+                            <div class="session-modal__actions">
+                                <button class="button" type="submit" lang="en">Sign Up</button>
+                            </div>
+                        </form>
+                        <p class="showcase-demo__label">Session Modal — Sign Up</p>
+                    </div>
+
+                    <div class="showcase-demo showcase-demo--wide" id="session-modal-choose">
+                        <section class="session-modal session-modal--choose" aria-labelledby="session-choose-title">
+                            <div class="session-modal__header session-modal__header--choose">
+                                <h3 class="session-modal__title session-modal__title--choose" id="session-choose-title" lang="en">You must be logged to do this</h3>
+                            </div>
+                            <div class="session-modal__actions">
+                                <a class="button button--reversed" href="#session-modal-login" lang="en">Login</a>
+                                <a class="button button--light" href="#session-modal-signup" lang="en">Sign Up</a>
+                            </div>
+                        </section>
+                        <p class="showcase-demo__label">Session Modal — Choose Method</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="showcase-section" id="route-selection-panel" aria-labelledby="titulo-route-selection-panel">
+                <h2 class="showcase-section__title" id="titulo-route-selection-panel">Route Selection Panel</h2>
+                <p class="showcase-section__note">
+                    Panel con SearchBar y campos de origen y destino. En las pantallas se
+                    compone con <code>.o-search</code>, <code>.search-bar</code> y
+                    <code>.o-route-form</code>.
+                </p>
+                <div class="showcase-demo showcase-demo--wide">
+                    <div class="route-selection-panel">
+                        <div class="o-search route-selection-panel__header">
+                            <a class="circle-button" href="index.html" aria-label="Volver al inicio">
+                                <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                            </a>
+                            <div class="search-bar">
+                                <span class="material-symbols-rounded search-bar__icon" aria-hidden="true">search</span>
+                                <span>Bar Manolo</span>
+                            </div>
+                        </div>
+                        <form class="o-route-form route-selection-panel__form" method="get" aria-label="Datos de la ruta (demostración)">
+                            <div class="o-route-form__field">
+                                <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">navigation</span>
+                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-origen" aria-label="Origen" placeholder="Tu ubicación" />
+                            </div>
+                            <div class="o-route-form__field">
+                                <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">location_on</span>
+                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-destino" aria-label="Destino" placeholder="Bar Manolo" />
+                            </div>
+                        </form>
+                    </div>
+                    <p class="showcase-demo__label">.route-selection-panel</p>
+                </div>
+            </section>
+
+            <section class="showcase-section" id="side-option-panel" aria-labelledby="titulo-side-option-panel">
+                <h2 class="showcase-section__title" id="titulo-side-option-panel">Side Option Panel</h2>
+                <p class="showcase-section__note">
+                    Navegación lateral de escritorio, con las opciones principales arriba y
+                    Settings y Account abajo.
+                </p>
+                <div class="showcase-demo">
+                    <nav class="side-option-panel" aria-label="Panel lateral (demostración)">
+                        <ul class="side-option-panel__group">
+                            <li>
+                                <a class="menu-option menu-option--vertical menu-option--side" href="index.html">
+                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">search</span>
+                                    <span lang="en">Explore</span>
+                                </a>
+                            </li>
+                            <li>
+                                <span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Marcadores no disponibles todavía">
+                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">bookmark</span>
+                                    <span lang="en">Bookmarks</span>
+                                </span>
+                            </li>
+                        </ul>
+                        <ul class="side-option-panel__group">
+                            <li>
+                                <span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Ajustes no disponibles todavía">
+                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">settings</span>
+                                    <span lang="en">Settings</span>
+                                </span>
+                            </li>
+                            <li>
+                                <a class="menu-option menu-option--vertical menu-option--side" href="account.html">
+                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">account_circle</span>
+                                    <span lang="en">Account</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <p class="showcase-demo__label">.side-option-panel</p>
+                </div>
+            </section>
+
             <section class="showcase-section" id="pendientes" aria-labelledby="titulo-pendientes">
                 <h2 class="showcase-section__title" id="titulo-pendientes">
                     Pendientes de Figma (sin implementar)
@@ -1049,10 +1200,9 @@ Todo muy bien, rampa muy ancha</textarea
                     </li>
                     <li>Selects Open_*: la lista abierta es nativa de html</li>
                     <li>
-                        Session Modal (Login, Sign Up, Choose Method): componente de Figma
-                        sin página ni flujo de sesión en el código todavía.
+                        El flujo de sesión no está implementado: Login y Sign Up son
+                        demostraciones del catálogo, sin autenticación.
                     </li>
-                    <li>Side Option Panel y Route Selection Panel: solo desktop en los mockups.</li>
                     <li>
                         Mapa (.map y variantes): fondo fijo a pantalla completa por página, no tiene
                         demo en este catálogo.

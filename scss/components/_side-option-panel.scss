@@ -1,0 +1,30 @@
+@use "../settings/variables" as *;
+
+.side-option-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: $desktop-nav-width;
+    max-width: 100%;
+    min-width: 0;
+    min-height: $side-option-panel-min-height;
+    padding: $space-2;
+    border-right: $border-width-thin solid var(--color-primary);
+    background-color: var(--color-on-surface);
+    color: var(--color-secondary);
+}
+
+.side-option-panel__icon {
+    flex: none;
+    width: $space-6;
+    height: $space-6;
+    font-size: $space-6;
+}
+
+.side-option-panel__group {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    margin: 0;
+    padding: $space-2 $space-3;
+}

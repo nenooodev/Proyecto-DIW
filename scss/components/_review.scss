@@ -70,3 +70,9 @@
     gap: $space-4;
     width: 100%;
 }
+
+@media (max-width: $width-mobile) {
+    .review {
+        padding: $space-1;
+    }
+}

@@ -42,5 +42,8 @@
 @include meta.load-css("components/route-indicator");
 @include meta.load-css("components/route-status");
 @include meta.load-css("components/profile");
+@include meta.load-css("components/session-modal");
+@include meta.load-css("components/route-selection-panel");
+@include meta.load-css("components/side-option-panel");
 }
 @layer utilities  { @include meta.load-css("utilities/visually-hidden"); @include meta.load-css("utilities/reduced-motion"); @include meta.load-css("utilities/responsive"); }

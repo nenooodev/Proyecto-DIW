@@ -2,6 +2,8 @@
 @use "../settings/variables" as *;
 .form {
     display: inline-flex;
+    min-width: 0;
+    max-width: 100%;
     border-radius: $space-2;
     padding: $space-4;
     gap: $space-4;

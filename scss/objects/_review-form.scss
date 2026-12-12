@@ -8,3 +8,9 @@ gap: $space-4;
 justify-items: center;
 align-items: center;
 }
+
+@media (max-width: $width-mobile) {
+    .o-review-form {
+        padding: $space-2;
+    }
+}

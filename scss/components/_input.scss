@@ -6,6 +6,8 @@
     --color-fg: var(--color-on-surface-text);
     --color-border: var(--input-border-default);
     display: inline-flex;
+    min-width: 0;
+    max-width: 100%;
     background-color: var(--color-bg);
     color: var(--color-fg);
     border: $border-width-thin solid var(--color-border);
@@ -16,7 +18,7 @@
     font-weight: 400;
 
     &--area {
-        padding: $space-2 $space-8 $space-8 $space-2;
+        padding: $space-2 $space-2 $space-8;
         border-radius: $radius-lg;
     }
 

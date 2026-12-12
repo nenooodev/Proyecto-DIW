@@ -9,6 +9,7 @@
     gap: $space-2;
     width: 100%;
     max-width: $file-input-width;
+    min-width: 0;
     min-height: $file-input-min-height;
     padding: $space-4;
     border: $border-width-thin dashed var(--color-primary);
@@ -18,6 +19,7 @@
     font-size: $font-caption;
     font-weight: 700;
     text-align: center;
+    overflow-wrap: anywhere;
     cursor: pointer;
 
     &:hover {

@@ -46,6 +46,8 @@ $button-min-height: $space-12;
 $file-input-width: f.rem(403px);
 $file-input-min-height: f.rem(81px);
 $file-input-hover-height: f.rem(71px);
+$session-modal-max-width: $file-input-width;
+$side-option-panel-min-height: $width-mobile;
 $icon-search-size: f.rem(28px);
 $icon-control-size: f.rem(24px);
 $icon-circle-button-size: f.rem(32px);
@@ -53,7 +55,6 @@ $icon-button-size: f.rem(18px);
 $icon-route-indicator-size: f.rem(36px);
 $icon-rating-size: f.rem(20px);
 $icon-star-size: f.rem(46px);
-$icon-star-fluid: 8vw;
 
 $map-preview-position: 87.96% 0;
 $map-preview-size: 304.63% 100%;

@@ -1,0 +1,72 @@
+@use "../settings/variables" as *;
+
+.session-modal {
+    display: flex;
+    flex-direction: column;
+    gap: $space-8;
+    width: 100%;
+    max-width: $session-modal-max-width;
+    min-width: 0;
+    padding: $space-2 $space-1;
+    border: $border-width-thin solid var(--color-primary);
+    border-radius: $radius-md;
+    background-color: var(--color-on-surface-bg);
+    color: var(--color-on-surface-text);
+    font-family: $font-ek-mukta;
+
+    &--choose {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.session-modal__header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-2;
+    padding-inline: $space-2;
+    min-width: 0;
+
+    &--choose {
+        flex-direction: column;
+    }
+}
+
+.session-modal__title {
+    margin: 0;
+    font-family: $font-merriweather;
+    font-size: $font-heading-2;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+
+    &--choose {
+        font-size: $font-heading-3;
+    }
+}
+
+.session-modal__fields {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    padding-inline: $space-2;
+    min-width: 0;
+}
+
+.session-modal__field {
+    display: flex;
+    min-width: 0;
+}
+
+.session-modal__input {
+    width: 100%;
+    min-width: 0;
+}
+
+.session-modal__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $space-2;
+    padding-inline: $space-2;
+}

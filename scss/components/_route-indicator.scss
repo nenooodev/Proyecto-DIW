@@ -2,6 +2,7 @@
 
 .route-indicator {
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     height: fit-content;
@@ -17,4 +18,7 @@
 
 .route-indicator__heading {
     margin: 0;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
 }

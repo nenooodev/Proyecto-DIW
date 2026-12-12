@@ -20,6 +20,11 @@
 
     background-position: $map-preview-position;
     background-size: $map-preview-size;
+
+    @media (min-width: $width-laptop) {
+        background-position: center;
+        background-size: cover;
+    }
 }
 &--in-route {
     --map-image: url("../img/map-in-route.jpg");
