@@ -15,8 +15,18 @@
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body class="page page--padding-auto">
-        <header class="info-container info-container--top route-indicator">
+    <body class="page page--auto page--responsive o-map-layout">
+        <aside class="o-side-menu o-map-layout__side-menu">
+            <nav aria-label="Desktop navigation">
+                <ul class="o-side-menu__list">
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="index.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Bookmarks not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Settings not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="account.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <header class="info-container info-container--top route-indicator o-map-layout__top">
             <p class="route-indicator__distance">
                 <span class="material-symbols-rounded route-indicator__icon" aria-hidden="true">arrow_upward</span>
                 10km
@@ -26,9 +36,9 @@
             </h1>
         </header>
 
-        <main class="map map--in-route" aria-label="Map of the route in progress"></main>
+        <main class="map map--in-route map--desktop map--desktop-route o-map-layout__map" aria-label="Map of the route in progress"></main>
 
-        <footer class="info-container info-container--bottom route-status">
+        <footer class="info-container info-container--bottom route-status o-map-layout__bottom">
             <a
                 class="circle-button"
                 href="start-route.html"

@@ -11,8 +11,18 @@
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body class="page">
-        <header class="o-search">
+    <body class="page page--responsive o-map-layout">
+        <aside class="o-side-menu o-map-layout__side-menu">
+            <nav aria-label="Desktop navigation">
+                <ul class="o-side-menu__list">
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="index.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Bookmarks not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Settings not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="account.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <header class="o-search o-map-layout__top">
             <a class="circle-button" href="index.html" aria-label="Back">
                 <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
             </a>
@@ -21,7 +31,7 @@
                 <h1 class="search-bar__text search-bar__heading">Search places</h1>
             </div>
         </header>
-        <main class="o-search-results">
+        <main class="o-search-results o-map-layout__panel">
             <span class="menu-option menu-option--static" title="Place page not available yet">
                 <span class="material-symbols-rounded menu-option__icon" aria-hidden="true">restaurant</span>
                 Bar Antonio
@@ -35,5 +45,6 @@
                 Bar Juana La Loca
             </span>
         </main>
+        <div class="map map--home map--desktop o-map-layout__map o-map-layout__map--desktop" aria-hidden="true"></div>
     </body>
 </html>

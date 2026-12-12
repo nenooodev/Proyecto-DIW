@@ -13,16 +13,31 @@ padding: 0 $space-4 0 $space-4;
 gap: $space-4;
 border-radius: $radius-lg;
 }
+.info-container__photo {
+width: calc(100% - #{$space-4});
+margin-inline: $space-2;
+border-radius: $radius-lg;
+}
 .info-container--top {
+width: auto;
+margin: $space-3;
 padding-block: $space-3 $space-4;
-border-radius: 0 0 $radius-lg $radius-lg;
+border-radius: $radius-lg;
 @media (min-width: $width-laptop) {
+    margin: 0;
     padding: $space-4 $space-6;
+    border-radius: 0;
 }
 }
 .info-container--bottom {
+width: auto;
+margin: 0 $space-3 $space-3;
 padding-block: $space-4 $space-3;
-border-radius: $radius-lg $radius-lg 0 0;
+border-radius: $radius-lg;
+@media (min-width: $width-laptop) {
+    margin: 0;
+    border-radius: 0;
+}
 }
 .info-container--sidebar {
     @media (min-width: $width-laptop) {
@@ -30,5 +45,11 @@ border-radius: $radius-lg $radius-lg 0 0;
         justify-content: flex-start;
         border-radius: 0;
         padding: 0 $space-6;
+    }
+}
+.info-container--preview {
+display: none;
+    @media (min-width: $width-laptop) {
+        display: flex;
     }
 }

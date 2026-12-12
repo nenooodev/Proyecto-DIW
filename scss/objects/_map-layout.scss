@@ -4,6 +4,15 @@
     display: none;
 }
 
+.o-map-layout__overlay {
+    width: auto;
+    margin-inline: $space-3;
+}
+
+.o-map-layout__bottom {
+    margin-bottom: $space-4;
+}
+
 @media (min-width: $width-laptop) {
     .o-map-layout {
         grid-template-columns: $desktop-nav-width $desktop-panel-width minmax(0, 1fr);
@@ -67,6 +76,7 @@
 
     .o-map-layout__bottom {
         align-self: end;
+        margin-bottom: 0;
         padding: $space-4;
     }
 

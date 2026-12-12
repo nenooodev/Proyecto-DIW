@@ -41,6 +41,11 @@
         text-align: center;
     }
 
+    &--plain {
+        --option-bg: transparent;
+        border-radius: 0;
+    }
+
     &--static {
         cursor: default;
 

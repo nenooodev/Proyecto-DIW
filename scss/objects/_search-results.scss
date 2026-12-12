@@ -3,4 +3,9 @@
  display: flex;
  flex-direction: column;
  gap: $space-2;
+ padding: $space-4;
+}
+
+.o-search-results > * {
+ border-radius: $radius-md;
 }

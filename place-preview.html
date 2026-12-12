@@ -11,8 +11,18 @@
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body class="page page--padding-auto">
-        <header class="o-search">
+    <body class="page page--padding-auto page--responsive o-map-layout">
+        <aside class="o-side-menu o-map-layout__side-menu">
+            <nav aria-label="Desktop navigation">
+                <ul class="o-side-menu__list">
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="index.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Bookmarks not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o-side-menu__settings"><span class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Settings not available yet"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu-option menu-option--vertical menu-option--side" href="account.html"><span class="material-symbols-rounded o-side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <header class="o-search o-map-layout__top">
             <a class="circle-button" href="index.html" aria-label="Back">
                 <span class="material-symbols-rounded circle-button__icon" aria-hidden="true"
                     >arrow_back</span
@@ -23,8 +33,177 @@
                 <h1 class="search-bar__text search-bar__heading">Bar Manolo</h1>
             </div>
         </header>
-        <main class="map map--place-preview"></main>
-        <footer class="">
+        <main class="info-container info-container--sidebar info-container--preview o-map-layout__panel">
+            <header class="info-panel">
+                <hgroup>
+                    <h1 class="info-panel__title" id="place-name">Bar Manolo</h1>
+                    <h2 class="info-panel__subtitle">
+                        <span lang="en">Restaurant</span> -
+                        <span class="star-bar star-bar--static" role="img" aria-label="Rating: 4 out of 5">
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                        </span>
+                    </h2>
+                </hgroup>
+            </header>
+
+            <img
+                class="info-container__photo"
+                src="img/bar-manolo.jpg"
+                alt="Bar counter at Bar Manolo"
+                width="1200"
+                height="600"
+            />
+
+            <ul class="accessibility-checks" role="list" aria-label="Accessibility checks">
+                <li>
+                    <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="accessibility-check" role="img" aria-label="Walker; accessible">
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">elderly</span>
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="o-buttons-group">
+                <a class="button" href="start-route.html">
+                    <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                        >explore</span
+                    >
+                    Route
+                </a>
+                <button class="button button--light" type="button" disabled title="Saving places is not available yet">
+                    <span class="material-symbols-rounded button__icon" aria-hidden="true"
+                        >bookmark</span
+                    >
+                    Save
+                </button>
+            </div>
+
+            <form class="o-review-form" aria-label="Write a review" method="post">
+                <div class="o-info-minipanel" role="group" aria-label="Review filters">
+                    <select
+                        class="select o-info-minipanel__select"
+                        name="accessibility"
+                        aria-label="Accessibility level"
+                        lang="en"
+                    >
+                        <option class="option" value="" selected>Accessibility</option>
+                        <option class="option" value="accessible">Accessible</option>
+                        <option class="option" value="partially-accessible">
+                            Partially accessible
+                        </option>
+                        <option class="option" value="not-accessible">Not accessible</option>
+                    </select>
+
+                    <select
+                        class="select o-info-minipanel__select"
+                        name="movement-method"
+                        aria-label="Movement method"
+                        lang="en"
+                    >
+                        <option class="option" value="none" selected>Movement Method</option>
+                        <option class="option" value="none">None</option>
+                        <option class="option" value="wheelchair">Wheelchair</option>
+                        <option class="option" value="walker">Walker</option>
+                    </select>
+                </div>
+
+                <section class="review review--form" aria-label="Your review">
+                    <textarea
+                        class="input input--area"
+                        name="review"
+                        rows="1"
+                        cols="32"
+                        aria-label="Your review"
+                        placeholder="Write your review..."
+                    ></textarea>
+
+                    <div class="review__actions">
+                        <div class="star-bar" role="group" aria-label="Your rating">
+                            <button class="star-bar__star" type="button" aria-label="1 star">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="2 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="3 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="4 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="5 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                        </div>
+                        <button class="button button--disabled" type="submit" lang="en" disabled>
+                            Publish
+                        </button>
+                    </div>
+                </section>
+            </form>
+
+            <section class="reviews" aria-labelledby="reviews-title">
+                <h2 class="u-visually-hidden" id="reviews-title">Reviews</h2>
+
+                <article class="review" aria-labelledby="review-author-1">
+                    <header class="o-search">
+                        <h3 class="review__name" id="review-author-1">
+                            <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
+                            Manolo
+                        </h3>
+                        <span class="star-bar star-bar--static" role="img" aria-label="Rating: 5 out of 5">
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                        </span>
+                    </header>
+
+                    <ul class="review__tags" role="list" lang="en">
+                        <li class="tag">Accessible</li>
+                        <li class="tag tag--secondary">Wheelchair</li>
+                    </ul>
+
+                    <p class="review__text">my bar is 100% accessible, I make a really good stew</p>
+                </article>
+
+                <article class="review" aria-labelledby="review-author-2">
+                    <header class="o-search">
+                        <h3 class="review__name" id="review-author-2">
+                            <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
+                            Lola
+                        </h3>
+                        <span class="star-bar star-bar--static" role="img" aria-label="Rating: 3 out of 5">
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star star-bar__star--selected"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                            <span class="star-bar__star"><span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span></span>
+                        </span>
+                    </header>
+
+                    <ul class="review__tags" role="list" lang="en">
+                        <li class="tag">Accessible</li>
+                        <li class="tag tag--secondary">Walker</li>
+                    </ul>
+
+                    <p class="review__text">Nice place, I'll be back.</p>
+                </article>
+            </section>
+        </main>
+        <div class="map map--place-preview map--desktop o-map-layout__map" aria-hidden="true"></div>
+        <footer class="u-mobile-only">
             <div class="o-buttons-group">
                 <a class="button" href="start-route.html">
                     <span class="material-symbols-rounded button__icon" aria-hidden="true"

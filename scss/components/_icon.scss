@@ -40,14 +40,11 @@
 
 .star-bar__icon {
     font-size: v.$icon-star-size;
+    font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
 }
 
 .star-bar--static .star-bar__icon {
     font-size: v.$icon-rating-size;
-}
-
-.info-panel__subtitle .star-bar--static .star-bar__icon {
-    font-size: v.$icon-star-text-size;
 }
 
 .profile__avatar {
