@@ -74,6 +74,11 @@
         margin-top: $space-16;
     }
 
+    .o-map-layout__panel--below-selection {
+        height: calc(100dvh - #{$space-16 * 3 + $space-4});
+        margin-top: $space-16 * 3 + $space-4;
+    }
+
     .o-map-layout__bottom {
         align-self: end;
         margin-bottom: 0;

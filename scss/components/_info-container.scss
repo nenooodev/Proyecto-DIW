@@ -51,5 +51,6 @@ border-radius: $radius-lg;
 display: none;
     @media (min-width: $width-laptop) {
         display: flex;
+        padding-bottom: $space-16 * 2;
     }
 }

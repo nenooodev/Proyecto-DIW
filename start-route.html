@@ -63,6 +63,136 @@
             </form>
         </header>
 
+        <section class="info-container info-container--sidebar info-container--preview o-map-layout__panel o-map-layout__panel--below-selection" aria-labelledby="route-name">
+            <header class="info-panel">
+                <hgroup>
+                    <h1 class="info-panel__title" id="route-name">Bar Manolo</h1>
+                    <h2 class="info-panel__subtitle info-panel__subtitle--indented">Route</h2>
+                </hgroup>
+            </header>
+
+            <ul class="accessibility-checks" role="list" aria-label="Accessibility checks">
+                <li>
+                    <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="accessibility-check" role="img" aria-label="Walker; accessible">
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">elderly</span>
+                        <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="o-buttons-group">
+                <a class="button" href="place-info.html">
+                    <span class="material-symbols-rounded button__icon" aria-hidden="true">my_location</span>
+                    Place
+                </a>
+                <button class="button button--light" type="button" disabled title="Saving places is not available yet">
+                    <span class="material-symbols-rounded button__icon" aria-hidden="true">bookmark</span>
+                    Save
+                </button>
+            </div>
+
+            <form class="o-review-form" aria-label="Write a review" method="post">
+                <div class="o-info-minipanel" role="group" aria-label="Review filters">
+                    <select
+                        class="select o-info-minipanel__select"
+                        name="accessibility"
+                        aria-label="Accessibility level"
+                        lang="en"
+                    >
+                        <option class="option" value="none">None</option>
+                        <option class="option" value="accessible" selected>Accessible</option>
+                        <option class="option" value="partially-accessible">
+                            Partially accessible
+                        </option>
+                        <option class="option" value="not-accessible">Not accessible</option>
+                    </select>
+
+                    <select
+                        class="select o-info-minipanel__select"
+                        name="movement-method"
+                        aria-label="Movement method"
+                        lang="en"
+                    >
+                        <option class="option" value="none">None</option>
+                        <option class="option" value="wheelchair" selected>Wheelchair</option>
+                        <option class="option" value="walker">Walker</option>
+                    </select>
+                </div>
+
+                <section class="review review--form" aria-label="Your review">
+                    <textarea
+                        class="input input--area"
+                        name="review"
+                        rows="1"
+                        cols="32"
+                        aria-label="Your review"
+                        placeholder="Write your review..."
+                    >
+Everything was great, very wide ramp</textarea
+                    >
+
+                    <div class="review__actions">
+                        <div class="star-bar" role="group" aria-label="Your rating">
+                            <button class="star-bar__star" type="button" aria-label="1 star">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="2 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="3 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="4 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                            <button class="star-bar__star" type="button" aria-label="5 stars">
+                                <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                            </button>
+                        </div>
+                        <button class="button button--light" type="submit" lang="en">Publish</button>
+                    </div>
+                </section>
+            </form>
+
+            <section class="reviews" aria-labelledby="reviews-title">
+                <h2 class="u-visually-hidden" id="reviews-title">Reviews</h2>
+
+                <article class="review" aria-labelledby="review-author-1">
+                    <header>
+                        <h3 class="review__name" id="review-author-1">
+                            <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
+                            Manolo
+                        </h3>
+                    </header>
+
+                    <ul class="review__tags" role="list" lang="en">
+                        <li class="tag">Accessible</li>
+                        <li class="tag tag--secondary">Wheelchair</li>
+                    </ul>
+                </article>
+
+                <article class="review" aria-labelledby="review-author-2">
+                    <header class="o-search">
+                        <h3 class="review__name" id="review-author-2">
+                            <span class="material-symbols-rounded review__icon" aria-hidden="true">account_circle</span>
+                            Lola
+                        </h3>
+                    </header>
+
+                    <ul class="review__tags" role="list" lang="en">
+                        <li class="tag">Accessible</li>
+                        <li class="tag tag--secondary">Walker</li>
+                    </ul>
+                </article>
+            </section>
+        </section>
+
         <main class="map map--start-route map--desktop map--desktop-route o-map-layout__map" aria-label="Map of the route to Bar Manolo"></main>
 
         <footer class="o-buttons-group o-map-layout__bottom">
