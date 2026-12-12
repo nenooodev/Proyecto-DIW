@@ -16,6 +16,8 @@
     @include meta.load-css("objects/review-form");
     @include meta.load-css("objects/route-form");
     @include meta.load-css("objects/showcase");
+    @include meta.load-css("objects/map-layout");
+    @include meta.load-css("objects/side-menu");
 }
 @layer components { @include meta.load-css("components/button");
     @include meta.load-css("components/circle-button");
@@ -35,7 +37,8 @@
 @include meta.load-css("components/info-panel");
 @include meta.load-css("components/route-indicator");
 @include meta.load-css("components/route-status");
+@include meta.load-css("components/profile");
 }
-@layer utilities  { @include meta.load-css("utilities/visually-hidden"); @include meta.load-css("utilities/reduced-motion"); }
+@layer utilities  { @include meta.load-css("utilities/visually-hidden"); @include meta.load-css("utilities/reduced-motion"); @include meta.load-css("utilities/responsive"); }
 @layer tools  { @include meta.load-css("tools/mixins"); }
 @include meta.load-css("components/icon");

@@ -1,4 +1,5 @@
 @use "../tools/functions" as f;
+@use "../settings/variables" as v;
 
 .material-symbols-rounded {
     display: inline-flex;
@@ -43,4 +44,8 @@
 
 .star-bar__icon {
     font-size: f.rem(46px);
+}
+
+.profile__avatar {
+    font-size: v.$profile-avatar-size;
 }

@@ -15,8 +15,18 @@
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body class="page page--padding-auto">
-        <header class="info-container info-container--top">
+    <body class="page page--padding-auto page--responsive o_map-layout">
+        <aside class="o_side-menu o_map-layout__side-menu">
+            <nav aria-label="Navegación de escritorio">
+                <ul class="o_side-menu__list">
+                    <li><a class="menu_option menu_option--vertical menu_option--side" href="index.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o_side-menu__settings"><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu_option menu_option--vertical menu_option--side" href="account.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <header class="info-container info-container--top o_map-layout__top">
             <div class="o_search">
                 <a class="circle-button" href="index.html" aria-label="Volver">
                     <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
@@ -53,10 +63,10 @@
             </form>
         </header>
 
-        <main class="map map--start-route" aria-label="Mapa de la ruta a Bar Manolo"></main>
+        <main class="map map--start-route map--desktop o_map-layout__map" aria-label="Mapa de la ruta a Bar Manolo"></main>
 
-        <footer class="o_buttons-group o_buttons-group--bottom">
-            <a class="button" href="in-route.html" lang="en">
+        <footer class="o_buttons-group o_buttons-group--bottom o_map-layout__bottom">
+            <a class="button u_mobile-only" href="in-route.html" lang="en">
                 <span class="material-symbols-rounded button__icon" aria-hidden="true">my_location</span>
                 Go
             </a>

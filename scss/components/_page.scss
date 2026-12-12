@@ -19,4 +19,13 @@
     &--auto {
         justify-content: space-between;
     }
+
+    @media (min-width: $width-laptop) {
+        &--responsive {
+            display: grid;
+            min-height: 100dvh;
+            padding: 0;
+            justify-content: normal;
+        }
+    }
 }

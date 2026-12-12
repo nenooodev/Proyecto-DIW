@@ -1,0 +1,7 @@
+@use "../settings/variables" as *;
+
+@media (min-width: $width-laptop) {
+    .u_mobile-only {
+        display: none;
+    }
+}

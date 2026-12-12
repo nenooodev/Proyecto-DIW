@@ -14,40 +14,56 @@
             href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
         />
         <link rel="stylesheet" href="css/main.css" />
-        <script src="JS/app.js"></script>
     </head>
-    <body class="page page--padding-auto">
-        <header class="o_search">
-            <a class="search" href="search.html">
+    <body class="page page--padding-auto page--responsive o_map-layout">
+        <aside class="o_side-menu o_map-layout__side-menu">
+            <nav aria-label="Navegación de escritorio">
+                <ul class="o_side-menu__list">
+                    <li><a class="menu_option menu_option--vertical menu_option--side" href="index.html" aria-current="page"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o_side-menu__settings"><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu_option menu_option--vertical menu_option--side" href="account.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <header class="o_search o_map-layout__overlay">
+            <a class="search search--mobile" href="search.html">
                 <span class="material-symbols-rounded search__icon" aria-hidden="true">search</span>
                 <p class="search__text">¿What's your next destiny?</p>
             </a>
+            <div class="search search--big search--suggestions">
+                <div class="search__field">
+                    <span class="material-symbols-rounded search__icon" aria-hidden="true">search</span>
+                    <span class="search__text">Bar</span>
+                </div>
+                <span class="menu_option menu_option--static" title="Ficha no disponible todavía"><span class="material-symbols-rounded" aria-hidden="true">restaurant</span>Bar Antonio</span>
+                <a class="menu_option" href="place-info.html"><span class="material-symbols-rounded" aria-hidden="true">restaurant</span>Bar Manolo</a>
+                <span class="menu_option menu_option--static" title="Ficha no disponible todavía"><span class="material-symbols-rounded" aria-hidden="true">restaurant</span>Bar Juana La Loca</span>
+            </div>
         </header>
-        <main class="map" aria-label="Mapa de rutas accesibles"></main>
-        <footer>
+        <main class="map map--home map--desktop o_map-layout__map o_map-layout__map--wide" aria-label="Mapa de rutas accesibles"></main>
+        <footer class="u_mobile-only">
             <nav aria-label="Menú principal">
                 <ul class="o_footer-menu">
                     <li>
-                        <a href="/settings" class="menu-option--vertical">
+                        <span class="menu_option menu_option--vertical menu_option--static" title="Ajustes no disponibles todavía">
                             <span class="material-symbols-rounded" aria-hidden="true"
                                 >settings</span
                             >
                             <span class="option__text">Settings</span>
-                        </a>
+                        </span>
                     </li>
                     <li>
-                        <a href="/bookmarks" class="menu-option--vertical">
-                            <span
-                                class="material-symbols-rounded bookmarks__icon"
-                                aria-hidden="true"
+                        <span class="menu_option menu_option--vertical menu_option--static" title="Marcadores no disponibles todavía">
+                            <span class="material-symbols-rounded" aria-hidden="true"
                                 >bookmark</span
                             >
                             <span class="option__text">Bookmarks</span>
-                        </a>
+                        </span>
                     </li>
                     <li>
-                        <a href="/account" class="menu-option--vertical">
-                            <span class="material-symbols-rounded account__icon" aria-hidden="true"
+                        <a href="account.html" class="menu_option menu_option--vertical">
+                            <span class="material-symbols-rounded" aria-hidden="true"
                                 >account_circle</span
                             >
                             <span class="option__text">Account</span>

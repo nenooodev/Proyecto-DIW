@@ -12,8 +12,18 @@
         />
         <link rel="stylesheet" href="css/main.css" />
     </head>
-    <body class="page page--padding">
-        <header class="o_search">
+    <body class="page page--padding page--responsive o_map-layout">
+        <aside class="o_side-menu o_map-layout__side-menu">
+            <nav aria-label="Navegación de escritorio">
+                <ul class="o_side-menu__list">
+                    <li><a class="menu_option menu_option--vertical menu_option--side" href="index.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">search</span>Explore</a></li>
+                    <li><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Marcadores no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">bookmark</span>Bookmarks</span></li>
+                    <li class="o_side-menu__settings"><span class="menu_option menu_option--vertical menu_option--side menu_option--static" title="Ajustes no disponibles todavía"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">settings</span>Settings</span></li>
+                    <li><a class="menu_option menu_option--vertical menu_option--side" href="account.html"><span class="material-symbols-rounded o_side-menu__icon" aria-hidden="true">account_circle</span>Account</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <header class="o_search o_map-layout__top">
             <a class="circle-button" href="index.html" aria-label="Volver">
                 <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
             </a>
@@ -24,7 +34,7 @@
             </search>
         </header>
 
-        <main class="info-container">
+        <main class="info-container info-container--sidebar o_map-layout__panel">
             <header class="info-panel">
                 <hgroup>
                     <h1 class="info-panel__title" id="place-name">Bar Manolo</h1>
@@ -36,7 +46,7 @@
             </header>
 
             <img
-                class="info-photo"
+                class="info-photo u_mobile-only"
                 src="img/bar-manolo.jpg"
                 alt="Barra del Bar Manolo"
                 width="1200"
@@ -151,5 +161,6 @@
                 </article>
             </section>
         </main>
+        <div class="map map--place-preview map--desktop o_map-layout__map o_map-layout__map--desktop" aria-hidden="true"></div>
     </body>
 </html>

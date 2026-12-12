@@ -6,7 +6,7 @@
     justify-content: start;
 
     &__title {
-        font-size: $font-heading-2;
+        font-size: clamp($font-heading-3, $font-heading-2-fluid, $font-heading-2);
         font-family: $font-merriweather;
         font-weight: bold;
     }

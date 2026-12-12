@@ -1,8 +1,22 @@
 @use "../settings/variables" as *;
 .o_info-minipanel {
     display: flex;
+    flex-wrap: wrap;
     width: fit-content;
     height: fit-content;
     gap: $space-8;
     justify-content: center;
+}
+
+@container info-content (max-width: #{$info-content-compact-width}) {
+    .o_info-minipanel {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: $space-2;
+    }
+
+    .o_info-minipanel > .select {
+        width: 100%;
+    }
 }

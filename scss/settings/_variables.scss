@@ -9,6 +9,8 @@ $space-6: f.rem(24px);
 $space-8: f.rem(32px);
 $space-12: f.rem(48px);
 $space-16: f.rem(64px);
+$visually-hidden-size: f.rem(1px);
+$border-width-thin: f.rem(1px);
 
 $radius-none: 0;
 $radius-md: f.rem(8px);
@@ -18,6 +20,8 @@ $radius-full: f.rem(9999px);
 $font-heading-1: f.rem(32px);
 $font-heading-2: f.rem(24px);
 $font-heading-3: f.rem(20px);
+$font-heading-1-fluid: 5vw;
+$font-heading-2-fluid: 4vw;
 $font-body: f.rem(16px);
 $font-label: f.rem(14px);
 $font-caption: f.rem(14px);
@@ -26,7 +30,15 @@ $font-ek-mukta: "Ek Mukta", "sans-serif";
 $font-merriweather: "Merriweather Sans", "sans-serif";
 
 $width-mobile: f.rem(400px);
+$info-content-compact-width: $width-mobile;
 $width-desktop: f.rem(1200px);
+$width-laptop: f.rem(1000px);
+$desktop-nav-width: f.rem(192px);
+$desktop-panel-width: f.rem(450px);
+$desktop-account-width: f.rem(416px);
+$desktop-search-width: f.rem(350px);
+$profile-avatar-size: f.rem(72px);
+$button-min-height: $space-12;
 
 $motion-duration: 300ms;
 $motion-duration-dissolve: 200ms;

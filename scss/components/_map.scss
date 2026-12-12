@@ -10,6 +10,11 @@
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+&--home {
+    @media (min-width: $width-laptop) {
+        --map-image: url("../img/map-home-desktop.png");
+    }
+}
 &--place-preview {
     --map-image: url("../img/map-place-preview.png");
 
@@ -24,5 +29,19 @@
 
     background-position: 77.47% 105.19%;
     background-size: 197.12% 105.01%;
+}
+&--desktop {
+    @media (min-width: $width-laptop) {
+        position: relative;
+        inset: auto;
+        z-index: 0;
+        background-position: center;
+        background-size: cover;
+    }
+}
+&--start-route.map--desktop {
+    @media (min-width: $width-laptop) {
+        --map-image: url("../img/map-route-desktop.png");
+    }
 }
 }

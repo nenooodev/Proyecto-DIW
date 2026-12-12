@@ -31,4 +31,22 @@
         flex-direction: column;
         border-radius: $space-2;
     }
+
+    &--side {
+        justify-content: center;
+        gap: $space-2;
+        padding: $space-6 $space-2;
+        font-family: $font-merriweather;
+        font-size: $font-heading-3;
+        text-align: center;
+    }
+
+    &--static {
+        cursor: default;
+
+        &:hover {
+            --option-bg: var(--color-on-surface);
+            --option-fg: var(--color-secondary);
+        }
+    }
 }

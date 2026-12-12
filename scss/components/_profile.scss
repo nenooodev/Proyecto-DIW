@@ -1,0 +1,64 @@
+@use "../settings/variables" as *;
+
+.profile {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    gap: $space-6;
+    padding-block: $space-4;
+    overflow-y: auto;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface-text);
+
+    &__header {
+        align-self: stretch;
+        padding-inline: $space-3;
+    }
+
+    &__name {
+        width: 100%;
+        margin: 0;
+        font-family: $font-merriweather;
+        font-size: $font-heading-1;
+        text-align: center;
+    }
+
+    &__avatar {
+        width: $profile-avatar-size;
+        height: $profile-avatar-size;
+        color: var(--color-primary);
+    }
+
+    &__card {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: $space-2;
+        padding: $space-2;
+        border-radius: $radius-lg;
+        background-color: var(--color-on-surface);
+    }
+
+    &__action {
+        width: 100%;
+        min-height: $space-12;
+        border-radius: $radius-lg;
+    }
+
+    &__icon {
+        flex: none;
+        width: $space-6;
+        height: $space-6;
+        font-size: $space-6;
+    }
+
+    @media (min-width: $width-laptop) {
+        padding: $space-4;
+
+        &__header {
+            padding-inline: $space-2;
+        }
+    }
+}
