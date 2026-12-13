@@ -90,6 +90,7 @@
     gap: $space-2;
     min-width: 0;
     max-width: 100%;
+    margin: 0;
 }
 
 .showcase-demo__label {
@@ -101,6 +102,12 @@
 
 .showcase-demo--wide {
     width: 100%;
+}
+
+// .info-container is a size-containment context: width auto collapses when
+// the demo does not stretch it (route indicator/status demos).
+.showcase-demo--wide > .info-container {
+    align-self: stretch;
 }
 
 .showcase-demo--mobile {

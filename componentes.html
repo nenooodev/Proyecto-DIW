@@ -1,13 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="color-scheme" content="light dark">
-        <title>Proyecto DIW | Components</title>
-        <meta
-            name="description"
-            content="Project component catalog with all their states.">
+        <title>Proyecto DIW | Componentes</title>
+        <meta name="description" content="Catálogo de componentes del proyecto con todos sus estados.">
         <link
             rel="stylesheet"
             href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
@@ -16,79 +14,74 @@
     <body class="showcase-page">
         <main class="o-showcase">
             <header class="showcase-header">
-                <h1 class="showcase-title">Components</h1>
-                <p class="showcase-section__note">
-                    Implemented components and available states; pieces still pending are
-                    listed at the end. The <strong>hover</strong> and
-                    <strong>focus-visible</strong> states can be seen by interacting: hover over
-                    each piece and navigate with <strong>Tab</strong> to see the focus ring.
-                </p>
+                <h1 class="showcase-title">Componentes</h1>
                 <fieldset class="showcase-mode">
-                    <legend>Catalog color mode</legend>
+                    <legend>Modo de color del catálogo</legend>
                     <label class="showcase-mode__label">
-                        <input class="showcase-mode__choice" type="radio" name="showcase-mode" checked>
-                        System
+                        <input
+                            class="showcase-mode__choice"
+                            type="radio"
+                            name="showcase-mode"
+                            checked>
+                        Sistema
                     </label>
                     <label class="showcase-mode__label">
-                        <input class="showcase-mode__choice showcase-mode__choice--light" type="radio" name="showcase-mode">
-                        Light
+                        <input
+                            class="showcase-mode__choice showcase-mode__choice--light"
+                            type="radio"
+                            name="showcase-mode">
+                        Claro
                     </label>
                     <label class="showcase-mode__label">
-                        <input class="showcase-mode__choice showcase-mode__choice--dark" type="radio" name="showcase-mode">
-                        Dark
+                        <input
+                            class="showcase-mode__choice showcase-mode__choice--dark"
+                            type="radio"
+                            name="showcase-mode">
+                        Oscuro
                     </label>
                 </fieldset>
             </header>
 
             <section class="showcase-section" id="botones" aria-labelledby="titulo-botones">
-                <h2 class="showcase-section__title" id="titulo-botones">Buttons</h2>
-                <p class="showcase-section__note">
-                    Figma: Default, hover (elevation-0), light, light hover, light reversed,
-                    light reversed hover and Deactivated, plus a
-                    <code>focus-ring</code> variant of Default, Light and Light reversed
-                    (3px <code>color-primary</code> ring, 2px offset), replicated in CSS with
-                    <code>:focus-visible</code>.
-                </p>
+                <h2 class="showcase-section__title" id="titulo-botones">Botones</h2>
                 <div class="showcase-row">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <button class="button" type="button">
                             <span class="material-symbols-rounded button__icon" aria-hidden="true"
                                 >explore</span
                             >
                             Route
                         </button>
-                        <p class="showcase-demo__label">.button — Default</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.button — Por defecto</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <button class="button button--light" type="button">
                             <span class="material-symbols-rounded button__icon" aria-hidden="true"
                                 >bookmark</span
                             >
                             Save
                         </button>
-                        <p class="showcase-demo__label">.button--light — Light</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.button--light — Clara</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <button class="button button--reversed" type="button">Info</button>
-                        <p class="showcase-demo__label">.button--reversed — Light reversed</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.button--reversed — Clara invertida</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <button class="button button--disabled" type="button" disabled>
                             Publish
                         </button>
-                        <p class="showcase-demo__label">
-                            .button--disabled / disabled — Deactivated
-                        </p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.button--disabled / disabled — Desactivado</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <a class="button" href="#botones">
                             <span class="material-symbols-rounded button__icon" aria-hidden="true"
                                 >my_location</span
                             >
                             Go
                         </a>
-                        <p class="showcase-demo__label">.button as a link, with icon</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.button como enlace, con icono</figcaption>
+                    </figure>
                 </div>
             </section>
 
@@ -97,13 +90,9 @@
                 id="circle-button"
                 aria-labelledby="titulo-circle-button"
             >
-                <h2 class="showcase-section__title" id="titulo-circle-button">Circle Button</h2>
-                <p class="showcase-section__note">
-                    Figma: Default and Variant 2 (hover: primary background, surface icon,
-                    elevation-0).
-                </p>
+                <h2 class="showcase-section__title" id="titulo-circle-button">Botón circular</h2>
                 <div class="showcase-row">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <a class="circle-button" href="index.html" aria-label="Back to home">
                             <span
                                 class="material-symbols-rounded circle-button__icon"
@@ -111,29 +100,29 @@
                                 >arrow_back</span
                             >
                         </a>
-                        <p class="showcase-demo__label">.circle-button — Default</p>
-                    </div>
-                    <div class="showcase-demo">
-                        <a class="circle-button" href="#circle-button" aria-label="Go to the Circle Button section">
+                        <figcaption class="showcase-demo__label">.circle-button — Por defecto</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
+                        <a
+                            class="circle-button"
+                            href="#circle-button"
+                            aria-label="Go to the Circle Button section"
+                        >
                             <span
                                 class="material-symbols-rounded circle-button__icon"
                                 aria-hidden="true"
                                 >close</span
                             >
                         </a>
-                        <p class="showcase-demo__label">.circle-button (hover: Variant 2)</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.circle-button (hover: variante 2)</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="menu-option" aria-labelledby="titulo-menu-option">
-                <h2 class="showcase-section__title" id="titulo-menu-option">Menu Option</h2>
-                <p class="showcase-section__note">
-                    Figma: Default (vertical), Variant 4 (vertical on hover), Horizontal and
-                    Horizontal on hover.
-                </p>
+                <h2 class="showcase-section__title" id="titulo-menu-option">Opción de menú</h2>
                 <div class="showcase-row showcase-row--start">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <a class="menu-option" href="place-info.html">
                             <span
                                 class="material-symbols-rounded menu-option__icon"
@@ -142,92 +131,93 @@
                             >
                             Bar Manolo
                         </a>
-                        <p class="showcase-demo__label">.menu-option — Horizontal</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.menu-option — Horizontal</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <a class="menu-option menu-option--vertical" href="index.html">
-                            <span class="material-symbols-rounded menu-option__icon" aria-hidden="true"
+                            <span
+                                class="material-symbols-rounded menu-option__icon"
+                                aria-hidden="true"
                                 >settings</span
                             >
                             <span>Settings</span>
                         </a>
-                        <p class="showcase-demo__label">.menu-option--vertical — Default</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.menu-option--vertical — Por defecto</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="searchbar" aria-labelledby="titulo-searchbar">
-                <h2 class="showcase-section__title" id="titulo-searchbar">SearchBar</h2>
-                <p class="showcase-section__note">
-                    Figma: Default (bar with search icon and text). As a link it receives focus;
-                    as <code>&lt;search&gt;</code> it is only a label for the current place.
-                </p>
-                <div class="showcase-demo showcase-demo--mobile">
+                <h2 class="showcase-section__title" id="titulo-searchbar">Barra de búsqueda</h2>
+                <figure class="showcase-demo showcase-demo--mobile" lang="en">
                     <a class="search-bar" href="#searchbar">
                         <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
                         <p class="search-bar__text">What's your next destination?</p>
                     </a>
-                    <p class="showcase-demo__label">.search-bar as a link</p>
-                </div>
-                <div class="showcase-demo showcase-demo--mobile">
+                    <figcaption class="showcase-demo__label">.search-bar como enlace</figcaption>
+                </figure>
+                <figure class="showcase-demo showcase-demo--mobile" lang="en">
                     <div class="search-bar">
                         <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
                         <p class="search-bar__text">Bar Manolo</p>
                     </div>
-                    <p class="showcase-demo__label">.search-bar static</p>
-                </div>
-                <div class="showcase-demo">
+                    <figcaption class="showcase-demo__label">.search-bar estática</figcaption>
+                </figure>
+                <figure class="showcase-demo" lang="en">
                     <div class="search-bar search-bar--big">
                         <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
                         <p class="search-bar__text">Bar Manolo</p>
                     </div>
-                    <p class="showcase-demo__label">.search-bar--big</p>
-                </div>
-                <div class="showcase-demo showcase-demo--mobile">
+                    <figcaption class="showcase-demo__label">.search-bar--big</figcaption>
+                </figure>
+                <figure class="showcase-demo showcase-demo--mobile" lang="en">
                     <div class="search-bar search-bar--expanded">
                         <div class="search-bar__field">
-                            <span class="material-symbols-rounded search-bar__icon" aria-hidden="true">search</span>
+                            <span
+                                class="material-symbols-rounded search-bar__icon"
+                                aria-hidden="true"
+                                >search</span
+                            >
                             <span>Bar</span>
                         </div>
-                        <a class="menu-option search-bar__suggestion search-bar__suggestion--interactive" href="place-info.html">Bar Manolo</a>
+                        <a
+                            class="menu-option search-bar__suggestion search-bar__suggestion--interactive"
+                            href="place-info.html"
+                            >Bar Manolo</a
+                        >
                     </div>
-                    <p class="showcase-demo__label">.search-bar--expanded — Variant 2</p>
-                </div>
+                    <figcaption class="showcase-demo__label">.search-bar--expanded — Variante 2</figcaption>
+                </figure>
             </section>
 
             <section class="showcase-section" id="inputs" aria-labelledby="titulo-inputs">
-                <h2 class="showcase-section__title" id="titulo-inputs">Inputs</h2>
-                <p class="showcase-section__note">
-                    Figma: Default (pill) and area, plus a <code>focus-ring</code> variant of
-                    each (3px <code>color-primary</code> ring, 2px offset), replicated in CSS
-                    with <code>:focus-visible</code>.
-                </p>
+                <h2 class="showcase-section__title" id="titulo-inputs">Campos de texto</h2>
                 <div class="showcase-row showcase-row--start">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <input
                             class="input"
                             type="text"
                             name="origen-demo"
                             aria-label="Example origin"
                             placeholder="Your location">
-                        <p class="showcase-demo__label">.input — Default</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.input — Por defecto</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <input
                             class="input input--padding"
                             type="text"
                             name="destino-demo"
                             aria-label="Example destination"
                             placeholder="Bar Manolo">
-                        <p class="showcase-demo__label">.input--padding</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.input--padding</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <textarea
                             class="input input--area"
                             name="resena-demo"
@@ -236,23 +226,15 @@
                             aria-label="Example review"
                             placeholder="Write your review..."
                         ></textarea>
-                        <p class="showcase-demo__label">.input--area</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.input--area</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="selects" aria-labelledby="titulo-selects">
-                <h2 class="showcase-section__title" id="titulo-selects">
-                    Selects and Dropdown option
-                </h2>
-                <p class="showcase-section__note">
-                    Figma: Closed_default / Closed_accesible / Closed_partially_accesible /
-                    Closed_not_accesible and Movement Closed / Closed_Wheelchair / Closed_Walker
-                    (the state is the selected value). Open states can be seen by opening the
-                    native dropdown; the hover/focus option is Figma's Dropdown option.
-                </p>
+                <h2 class="showcase-section__title" id="titulo-selects">Selects y opción desplegable</h2>
                 <div class="showcase-row">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <select
                             class="select"
                             name="accesibilidad-vacia"
@@ -266,9 +248,9 @@
                             </option>
                             <option class="option" value="not-accessible">Not accessible</option>
                         </select>
-                        <p class="showcase-demo__label">.select — Closed_default</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.select — Closed_default</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <select
                             class="select"
                             name="accesibilidad-elegida"
@@ -282,9 +264,9 @@
                             </option>
                             <option class="option" value="not-accessible">Not accessible</option>
                         </select>
-                        <p class="showcase-demo__label">.select — Closed_accesible</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.select — Closed_accesible</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <select
                             class="select"
                             name="movimiento-elegido"
@@ -295,52 +277,43 @@
                             <option class="option" value="wheelchair" selected>Wheelchair</option>
                             <option class="option" value="walker">Walker</option>
                         </select>
-                        <p class="showcase-demo__label">.select — Closed_Wheelchair</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.select — Closed_Wheelchair</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <button class="option" type="button">Partially accessible</button>
-                        <p class="showcase-demo__label">.option — Dropdown option</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.option — Opción desplegable</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="tags" aria-labelledby="titulo-tags">
-                <h2 class="showcase-section__title" id="titulo-tags">Tags</h2>
-                <p class="showcase-section__note">
-                    Figma: Acessibility Level Tag and Movement Method Tag. Not interactive.
-                </p>
+                <h2 class="showcase-section__title" id="titulo-tags">Etiquetas</h2>
                 <div class="showcase-row">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <ul class="review__tags" lang="en">
                             <li class="tag">Accessible</li>
                         </ul>
-                        <p class="showcase-demo__label">.tag — Acessibility Level Tag</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.tag — Etiqueta de nivel de accesibilidad</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <ul class="review__tags" lang="en">
                             <li class="tag tag--secondary">Wheelchair</li>
                         </ul>
-                        <p class="showcase-demo__label">.tag--secondary — Movement Method Tag</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.tag--secondary — Etiqueta de método de desplazamiento</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <ul class="review__tags" lang="en">
                             <li class="tag tag--secondary">Walker</li>
                         </ul>
-                        <p class="showcase-demo__label">
-                            .tag--secondary (without .tag, as in route-info)
-                        </p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.tag--secondary (sin .tag, como en route-info)</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="starbar" aria-labelledby="titulo-starbar">
-                <h2 class="showcase-section__title" id="titulo-starbar">StarBar</h2>
-                <p class="showcase-section__note">
-                    Figma: Default Star (star-bg gray) and Variant 2 (primary, on hover or with
-                    <code>.star-bar__star--selected</code>).
-                </p>
+                <h2 class="showcase-section__title" id="titulo-starbar">Barra de estrellas</h2>
                 <div class="showcase-row showcase-row--start">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <div class="star-bar" role="group" aria-label="Your rating (not chosen)">
                             <button class="star-bar__star" type="button" aria-label="1 star">
                                 <span
@@ -378,9 +351,9 @@
                                 >
                             </button>
                         </div>
-                        <p class="showcase-demo__label">.star-bar — Default</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.star-bar — Por defecto</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <div class="star-bar" role="group" aria-label="Your rating (3 stars)">
                             <button
                                 class="star-bar__star star-bar__star--selected"
@@ -430,73 +403,66 @@
                                 >
                             </button>
                         </div>
-                        <p class="showcase-demo__label">.star-bar__star--selected — Variant 2</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.star-bar__star--selected — Variante 2</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="iconos" aria-labelledby="titulo-iconos">
-                <h2 class="showcase-section__title" id="titulo-iconos">Icons</h2>
-                <p class="showcase-section__note">
-                    Material Symbols Rounded with size per context (components/_icon.scss).
-                </p>
+                <h2 class="showcase-section__title" id="titulo-iconos">Iconos</h2>
                 <div class="showcase-row">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <span class="material-symbols-rounded search-bar__icon" aria-hidden="true"
                             >search</span
                         >
-                        <p class="showcase-demo__label">.search-bar__icon — 28px</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.search-bar__icon — 28px</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <span
                             class="material-symbols-rounded circle-button__icon"
                             aria-hidden="true"
                             >arrow_back</span
                         >
-                        <p class="showcase-demo__label">.circle-button__icon — 32px</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.circle-button__icon — 32px</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <span class="material-symbols-rounded menu-option__icon" aria-hidden="true"
                             >restaurant</span
                         >
-                        <p class="showcase-demo__label">.menu-option__icon — 24px</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.menu-option__icon — 24px</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <span class="material-symbols-rounded button__icon" aria-hidden="true"
                             >explore</span
                         >
-                        <p class="showcase-demo__label">.button__icon — 18px</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.button__icon — 18px</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <span
                             class="material-symbols-rounded route-indicator__icon"
                             aria-hidden="true"
                             >arrow_upward</span
                         >
-                        <p class="showcase-demo__label">.route-indicator__icon — 36px</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.route-indicator__icon — 36px</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <span class="material-symbols-rounded review__star-icon" aria-hidden="true"
                             >star</span
                         >
-                        <p class="showcase-demo__label">.review__star-icon — 20px</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">.review__star-icon — 20px</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <span class="material-symbols-rounded star-bar__icon" aria-hidden="true"
                             >star</span
                         >
-                        <p class="showcase-demo__label">.star-bar__icon — 46px</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.star-bar__icon — 46px</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="review" aria-labelledby="titulo-review">
-                <h2 class="showcase-section__title" id="titulo-review">Review</h2>
-                <p class="showcase-section__note">
-                    Published review card, with accessibility and movement method tags. Not
-                    interactive.
-                </p>
-                <div class="showcase-demo showcase-demo--wide">
+                <h2 class="showcase-section__title" id="titulo-review">Reseña</h2>
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
                     <article class="review" aria-labelledby="review-demo-autor">
                         <header class="o-search">
                             <h3 class="review__name" id="review-demo-autor">
@@ -507,21 +473,45 @@
                                 >
                                 Manolo
                             </h3>
-                            <span class="star-bar star-bar--static" role="img" aria-label="Rating: 5 out of 5">
+                            <span
+                                class="star-bar star-bar--static"
+                                role="img"
+                                aria-label="Rating: 5 out of 5"
+                            >
                                 <span class="star-bar__star star-bar__star--selected">
-                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                    <span
+                                        class="material-symbols-rounded star-bar__icon"
+                                        aria-hidden="true"
+                                        >star</span
+                                    >
                                 </span>
                                 <span class="star-bar__star star-bar__star--selected">
-                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                    <span
+                                        class="material-symbols-rounded star-bar__icon"
+                                        aria-hidden="true"
+                                        >star</span
+                                    >
                                 </span>
                                 <span class="star-bar__star star-bar__star--selected">
-                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                    <span
+                                        class="material-symbols-rounded star-bar__icon"
+                                        aria-hidden="true"
+                                        >star</span
+                                    >
                                 </span>
                                 <span class="star-bar__star star-bar__star--selected">
-                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                    <span
+                                        class="material-symbols-rounded star-bar__icon"
+                                        aria-hidden="true"
+                                        >star</span
+                                    >
                                 </span>
                                 <span class="star-bar__star star-bar__star--selected">
-                                    <span class="material-symbols-rounded star-bar__icon" aria-hidden="true">star</span>
+                                    <span
+                                        class="material-symbols-rounded star-bar__icon"
+                                        aria-hidden="true"
+                                        >star</span
+                                    >
                                 </span>
                             </span>
                         </header>
@@ -529,30 +519,20 @@
                             <li class="tag">Accessible</li>
                             <li class="tag tag--secondary">Wheelchair</li>
                         </ul>
-                        <p class="review__text">my bar is 100% accessible, I make a really good stew</p>
+                        <p class="review__text">
+                            my bar is 100% accessible, I make a really good stew
+                        </p>
                     </article>
-                    <p class="showcase-demo__label">.review</p>
-                </div>
+                    <figcaption class="showcase-demo__label">.review</figcaption>
+                </figure>
             </section>
 
             <section class="showcase-section" id="review-form" aria-labelledby="titulo-review-form">
-                <h2 class="showcase-section__title" id="titulo-review-form">Review Form</h2>
-                <p class="showcase-section__note">
-                    Figma: Empty Form (Publish Deactivated), Filled Form (Publish Light) and
-                    Error Form (error border + "You must enter a valid review" message).
-                </p>
+                <h2 class="showcase-section__title" id="titulo-review-form">Formulario de reseña</h2>
 
-                <div class="showcase-demo showcase-demo--wide">
-                    <form
-                        class="o-review-form"
-                        aria-label="Write a review (empty)"
-                        method="post"
-                    >
-                        <div
-                            class="o-info-minipanel"
-                            role="group"
-                            aria-label="Review filters"
-                        >
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
+                    <form class="o-review-form" aria-label="Write a review (empty)" method="post">
+                        <div class="o-info-minipanel" role="group" aria-label="Review filters">
                             <select
                                 class="select o-info-minipanel__select"
                                 name="accesibilidad-vacia-form"
@@ -650,20 +630,12 @@
                             </div>
                         </section>
                     </form>
-                    <p class="showcase-demo__label">Review Form — Empty Form</p>
-                </div>
+                    <figcaption class="showcase-demo__label">Formulario de reseña — Vacío</figcaption>
+                </figure>
 
-                <div class="showcase-demo showcase-demo--wide">
-                    <form
-                        class="o-review-form"
-                        aria-label="Write a review (filled)"
-                        method="post"
-                    >
-                        <div
-                            class="o-info-minipanel"
-                            role="group"
-                            aria-label="Review filters"
-                        >
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
+                    <form class="o-review-form" aria-label="Write a review (filled)" method="post">
+                        <div class="o-info-minipanel" role="group" aria-label="Review filters">
                             <select
                                 class="select o-info-minipanel__select"
                                 name="accesibilidad-rellena-form"
@@ -764,20 +736,12 @@ Everything was great, very wide ramp</textarea
                             </div>
                         </section>
                     </form>
-                    <p class="showcase-demo__label">Review Form — Filled Form</p>
-                </div>
+                    <figcaption class="showcase-demo__label">Formulario de reseña — Relleno</figcaption>
+                </figure>
 
-                <div class="showcase-demo showcase-demo--wide">
-                    <form
-                        class="o-review-form"
-                        aria-label="Write a review (error)"
-                        method="post"
-                    >
-                        <div
-                            class="o-info-minipanel"
-                            role="group"
-                            aria-label="Review filters"
-                        >
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
+                    <form class="o-review-form" aria-label="Write a review (error)" method="post">
+                        <div class="o-info-minipanel" role="group" aria-label="Review filters">
                             <select
                                 class="select o-info-minipanel__select"
                                 name="accesibilidad-error-form"
@@ -808,7 +772,9 @@ Everything was great, very wide ramp</textarea
                                 aria-describedby="review-error-demo"
                                 placeholder="Write your review..."
                             ></textarea>
-                            <p class="review__error" id="review-error-demo" lang="en">You must enter a valid review</p>
+                            <p class="review__error" id="review-error-demo" lang="en">
+                                You must enter a valid review
+                            </p>
                             <div class="review__actions">
                                 <div class="star-bar" role="group" aria-label="Your rating">
                                     <button
@@ -878,22 +844,13 @@ Everything was great, very wide ramp</textarea
                             </div>
                         </section>
                     </form>
-                    <p class="showcase-demo__label">
-                        Review Form — Error Form (.review--error + .review__error)
-                    </p>
-                </div>
+                    <figcaption class="showcase-demo__label">Formulario de reseña — Error (.review--error + .review__error)</figcaption>
+                </figure>
             </section>
 
             <section class="showcase-section" id="info" aria-labelledby="titulo-info">
-                <h2 class="showcase-section__title" id="titulo-info">Info Card Header</h2>
-                <p class="showcase-section__note">
-                    Figma: Default (category + rating) and Variant 2 (category only). On a place
-                    or route page the title is <code>h1</code> and this subtitle is
-                    <code>h2</code> (style guide); here they are <code>h3</code>/<code>h4</code>
-                    so the catalog hierarchy (<code>h1</code> Components &gt;
-                    <code>h2</code> section) is not broken.
-                </p>
-                <div class="showcase-demo showcase-demo--wide">
+                <h2 class="showcase-section__title" id="titulo-info">Encabezado de información</h2>
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
                     <div class="info-container">
                         <header class="info-panel">
                             <h3 class="info-panel__title" id="info-demo-lugar">Bar Manolo</h3>
@@ -912,9 +869,9 @@ Everything was great, very wide ramp</textarea
                             width="1200"
                             height="600">
                     </div>
-                    <p class="showcase-demo__label">Info Card Header — Default</p>
-                </div>
-                <div class="showcase-demo showcase-demo--wide">
+                    <figcaption class="showcase-demo__label">Encabezado de tarjeta de información — Por defecto</figcaption>
+                </figure>
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
                     <div class="info-container">
                         <header class="info-panel">
                             <h3 class="info-panel__title" id="info-demo-ruta">Bar Manolo</h3>
@@ -923,22 +880,13 @@ Everything was great, very wide ramp</textarea
                             </h4>
                         </header>
                     </div>
-                    <p class="showcase-demo__label">
-                        Info Card Header — Variant 2 (no rating)
-                    </p>
-                </div>
+                    <figcaption class="showcase-demo__label">Encabezado de tarjeta de información — Variante 2 (sin valoración)</figcaption>
+                </figure>
             </section>
 
             <section class="showcase-section" id="ruta" aria-labelledby="titulo-ruta">
-                <h2 class="showcase-section__title" id="titulo-ruta">Route in progress</h2>
-                <p class="showcase-section__note">
-                    Route Indicator (header) and Route Info / status (footer with close button
-                    and remaining time). On the in-route page the next checkpoint is
-                    <code>h1</code> and the remaining time/distance and arrival time are
-                    <code>h2</code> (style guide); here they are <code>h3</code>/<code>h4</code>
-                    for the same catalog hierarchy reason as the Info Card Header above.
-                </p>
-                <div class="showcase-demo showcase-demo--wide">
+                <h2 class="showcase-section__title" id="titulo-ruta">Ruta en curso</h2>
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
                     <div class="info-container info-container--top route-indicator">
                         <p class="route-indicator__distance">
                             <span
@@ -952,9 +900,9 @@ Everything was great, very wide ramp</textarea
                             Next checkpoint
                         </h3>
                     </div>
-                    <p class="showcase-demo__label">.route-indicator</p>
-                </div>
-                <div class="showcase-demo showcase-demo--wide">
+                    <figcaption class="showcase-demo__label">.route-indicator</figcaption>
+                </figure>
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
                     <div class="info-container info-container--bottom route-status">
                         <a class="circle-button" href="start-route.html" aria-label="End route">
                             <span
@@ -971,16 +919,14 @@ Everything was great, very wide ramp</textarea
                             </h4>
                         </div>
                     </div>
-                    <p class="showcase-demo__label">.route-status</p>
-                </div>
+                    <figcaption class="showcase-demo__label">.route-status</figcaption>
+                </figure>
             </section>
 
             <section class="showcase-section" id="form-footer" aria-labelledby="titulo-form-footer">
-                <h2 class="showcase-section__title" id="titulo-form-footer">
-                    Form and actions footer
-                </h2>
+                <h2 class="showcase-section__title" id="titulo-form-footer">Pie de formulario y acciones</h2>
                 <div class="showcase-row showcase-row--start">
-                    <div class="showcase-demo">
+                    <figure class="showcase-demo" lang="en">
                         <div class="form o-route-form">
                             <div class="o-route-form__field">
                                 <span
@@ -1009,251 +955,421 @@ Everything was great, very wide ramp</textarea
                                     placeholder="Bar Manolo">
                             </div>
                         </div>
-                        <p class="showcase-demo__label">
-                            .form + .o-route-form + .o-route-form__field
-                        </p>
-                    </div>
-                    <div class="showcase-demo showcase-demo--mobile">
+                        <figcaption class="showcase-demo__label">.form + .o-route-form + .o-route-form__field</figcaption>
+                    </figure>
+                    <figure class="showcase-demo showcase-demo--mobile" lang="en">
                         <footer class="footer--actions">
                             <div class="o-buttons-group">
                                 <button class="button" type="button">Route</button>
                                 <button class="button button--light" type="button">Save</button>
                             </div>
                         </footer>
-                        <p class="showcase-demo__label">.footer--actions + .o-buttons-group</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">.footer--actions + .o-buttons-group</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section class="showcase-section" id="file-input" aria-labelledby="titulo-file-input">
-                <h2 class="showcase-section__title" id="titulo-file-input">File Input</h2>
-                <p class="showcase-section__note">Area to select a document: Default and Variant 2.</p>
+                <h2 class="showcase-section__title" id="titulo-file-input">Entrada de archivo</h2>
                 <div class="showcase-row">
-                    <label class="file-input">
-                        <span class="material-symbols-rounded file-input__icon" aria-hidden="true">add</span>
-                        <span lang="en">Please upload a document that proves reduced mobility</span>
-                        <input class="file-input__control" type="file" aria-label="Document proving reduced mobility">
-                    </label>
-                    <label class="file-input file-input--empty">
-                        <input class="file-input__control" type="file" aria-label="Select document">
-                    </label>
+                    <figure class="showcase-demo" lang="en">
+                        <label class="file-input">
+                            <span class="material-symbols-rounded file-input__icon" aria-hidden="true"
+                                >add</span
+                            >
+                            <span lang="en">Please upload a document that proves reduced mobility</span>
+                            <input
+                                class="file-input__control"
+                                type="file"
+                                aria-label="Document proving reduced mobility">
+                        </label>
+                        <figcaption class="showcase-demo__label">File Input — Por defecto</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
+                        <label class="file-input file-input--empty">
+                            <input
+                                class="file-input__control"
+                                type="file"
+                                aria-label="Select document">
+                        </label>
+                        <figcaption class="showcase-demo__label">File Input — Variante 2 (vacía)</figcaption>
+                    </figure>
                 </div>
             </section>
 
-            <section class="showcase-section" id="accessibility-check" aria-labelledby="titulo-accessibility-check">
-                <h2 class="showcase-section__title" id="titulo-accessibility-check">Accessibility check</h2>
-                <p class="showcase-section__note">
-                    Movement method (<code>accessible</code> / <code>elderly</code>) and accessibility
-                    level (<code>check_box</code> / <code>warning</code> / <code>disabled_by_default</code>)
-                    indicators. The first two combinations are the ones used in the Figma mockups; the
-                    last two are the Material equivalents of the Figma Icons <em>Partially accesible</em>
-                    and <em>Not Accesible</em>.
-                </p>
+            <section
+                class="showcase-section"
+                id="accessibility-check"
+                aria-labelledby="titulo-accessibility-check"
+            >
+                <h2 class="showcase-section__title" id="titulo-accessibility-check">Comprobación de accesibilidad</h2>
                 <div class="showcase-row showcase-row--start">
-                    <div class="showcase-demo">
-                        <div class="accessibility-check" role="img" aria-label="Wheelchair; accessible">
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                    <figure class="showcase-demo" lang="en">
+                        <div
+                            class="accessibility-check"
+                            role="img"
+                            aria-label="Wheelchair; accessible"
+                        >
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >accessible</span
+                            >
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >check_box</span
+                            >
                         </div>
-                        <p class="showcase-demo__label">accessible + check_box — Wheelchair; accessible</p>
-                    </div>
-                    <div class="showcase-demo">
+                        <figcaption class="showcase-demo__label">accessible + check_box — Silla de ruedas; accesible</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
                         <div class="accessibility-check" role="img" aria-label="Walker; accessible">
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">elderly</span>
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">check_box</span>
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >elderly</span
+                            >
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >check_box</span
+                            >
                         </div>
-                        <p class="showcase-demo__label">elderly + check_box — Walker; accessible</p>
-                    </div>
-                    <div class="showcase-demo">
-                        <div class="accessibility-check" role="img" aria-label="Wheelchair; partially accessible">
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">warning</span>
+                        <figcaption class="showcase-demo__label">elderly + check_box — Andador; accesible</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
+                        <div
+                            class="accessibility-check"
+                            role="img"
+                            aria-label="Wheelchair; partially accessible"
+                        >
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >accessible</span
+                            >
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >warning</span
+                            >
                         </div>
-                        <p class="showcase-demo__label">accessible + warning — Wheelchair; partially accessible</p>
-                    </div>
-                    <div class="showcase-demo">
-                        <div class="accessibility-check" role="img" aria-label="Wheelchair; not accessible">
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">accessible</span>
-                            <span class="material-symbols-rounded accessibility-check__icon" aria-hidden="true">disabled_by_default</span>
+                        <figcaption class="showcase-demo__label">accessible + warning — Silla de ruedas; parcialmente accesible</figcaption>
+                    </figure>
+                    <figure class="showcase-demo" lang="en">
+                        <div
+                            class="accessibility-check"
+                            role="img"
+                            aria-label="Wheelchair; not accessible"
+                        >
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >accessible</span
+                            >
+                            <span
+                                class="material-symbols-rounded accessibility-check__icon"
+                                aria-hidden="true"
+                                >disabled_by_default</span
+                            >
                         </div>
-                        <p class="showcase-demo__label">accessible + disabled_by_default — Wheelchair; not accessible</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">accessible + disabled_by_default — Silla de ruedas; no accesible</figcaption>
+                    </figure>
                 </div>
             </section>
 
-            <section class="showcase-section" id="session-modal" aria-labelledby="titulo-session-modal">
-                <h2 class="showcase-section__title" id="titulo-session-modal">Session Modal</h2>
-                <p class="showcase-section__note">
-                    Figma: Default (Login), Sign Up and Choose Method. The links only move the
-                    view to the other demo; there is no session flow yet. The style guide marks
-                    a standalone modal title as <code>h1</code>; here it stays
-                    <code>h3</code> under this section's <code>h2</code>, because an
-                    <code>h1</code> inside the catalog would break its hierarchy.
-                </p>
+            <section
+                class="showcase-section"
+                id="session-modal"
+                aria-labelledby="titulo-session-modal"
+            >
+                <h2 class="showcase-section__title" id="titulo-session-modal">Modal de sesión</h2>
                 <div class="showcase-row showcase-row--start">
-                    <div class="showcase-demo showcase-demo--wide" id="session-modal-login">
-                        <form class="session-modal" method="post" aria-labelledby="session-login-title">
+                    <figure class="showcase-demo showcase-demo--wide" id="session-modal-login" lang="en">
+                        <form
+                            class="session-modal"
+                            method="post"
+                            aria-labelledby="session-login-title"
+                        >
                             <div class="session-modal__header">
-                                <a class="circle-button" href="#session-modal-choose" aria-label="Go to choose access method">
-                                    <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                                <a
+                                    class="circle-button"
+                                    href="#session-modal-choose"
+                                    aria-label="Go to choose access method"
+                                >
+                                    <span
+                                        class="material-symbols-rounded circle-button__icon"
+                                        aria-hidden="true"
+                                        >arrow_back</span
+                                    >
                                 </a>
-                                <h3 class="session-modal__title" id="session-login-title" lang="en">Login</h3>
+                                <h3 class="session-modal__title" id="session-login-title" lang="en">
+                                    Login
+                                </h3>
                             </div>
                             <div class="session-modal__fields">
                                 <label class="session-modal__field">
                                     <span class="u-visually-hidden">Email</span>
-                                    <input class="input session-modal__input" type="email" name="session-login-email" autocomplete="email" placeholder="Email">
+                                    <input
+                                        class="input session-modal__input"
+                                        type="email"
+                                        name="session-login-email"
+                                        autocomplete="email"
+                                        placeholder="Email">
                                 </label>
                                 <label class="session-modal__field">
                                     <span class="u-visually-hidden">Password</span>
-                                    <input class="input session-modal__input" type="password" name="session-login-password" autocomplete="current-password" placeholder="Password">
+                                    <input
+                                        class="input session-modal__input"
+                                        type="password"
+                                        name="session-login-password"
+                                        autocomplete="current-password"
+                                        placeholder="Password">
                                 </label>
                             </div>
                             <div class="session-modal__actions">
                                 <button class="button" type="submit" lang="en">Login</button>
                             </div>
                         </form>
-                        <p class="showcase-demo__label">Session Modal — Default (Login)</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">Modal de sesión — Por defecto (Login)</figcaption>
+                    </figure>
 
-                    <div class="showcase-demo showcase-demo--wide" id="session-modal-signup">
-                        <form class="session-modal" method="post" aria-labelledby="session-signup-title">
+                    <figure class="showcase-demo showcase-demo--wide" id="session-modal-signup" lang="en">
+                        <form
+                            class="session-modal"
+                            method="post"
+                            aria-labelledby="session-signup-title"
+                        >
                             <div class="session-modal__header">
-                                <a class="circle-button" href="#session-modal-choose" aria-label="Go to choose access method">
-                                    <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                                <a
+                                    class="circle-button"
+                                    href="#session-modal-choose"
+                                    aria-label="Go to choose access method"
+                                >
+                                    <span
+                                        class="material-symbols-rounded circle-button__icon"
+                                        aria-hidden="true"
+                                        >arrow_back</span
+                                    >
                                 </a>
-                                <h3 class="session-modal__title" id="session-signup-title" lang="en">Sign Up</h3>
+                                <h3
+                                    class="session-modal__title"
+                                    id="session-signup-title"
+                                    lang="en"
+                                >
+                                    Sign Up
+                                </h3>
                             </div>
                             <div class="session-modal__fields">
                                 <label class="session-modal__field">
                                     <span class="u-visually-hidden">Email</span>
-                                    <input class="input session-modal__input" type="email" name="session-signup-email" autocomplete="email" placeholder="Email">
+                                    <input
+                                        class="input session-modal__input"
+                                        type="email"
+                                        name="session-signup-email"
+                                        autocomplete="email"
+                                        placeholder="Email">
                                 </label>
                                 <label class="session-modal__field">
                                     <span class="u-visually-hidden">Password</span>
-                                    <input class="input session-modal__input" type="password" name="session-signup-password" autocomplete="new-password" placeholder="Password">
+                                    <input
+                                        class="input session-modal__input"
+                                        type="password"
+                                        name="session-signup-password"
+                                        autocomplete="new-password"
+                                        placeholder="Password">
                                 </label>
                                 <label class="file-input">
-                                    <span class="material-symbols-rounded file-input__icon" aria-hidden="true">add</span>
-                                    <span lang="en">Please upload a document that proves reduced mobility</span>
-                                    <input class="file-input__control" type="file" name="session-signup-document" aria-label="Document proving reduced mobility">
+                                    <span
+                                        class="material-symbols-rounded file-input__icon"
+                                        aria-hidden="true"
+                                        >add</span
+                                    >
+                                    <span lang="en"
+                                        >Please upload a document that proves reduced mobility</span
+                                    >
+                                    <input
+                                        class="file-input__control"
+                                        type="file"
+                                        name="session-signup-document"
+                                        aria-label="Document proving reduced mobility">
                                 </label>
                             </div>
                             <div class="session-modal__actions">
                                 <button class="button" type="submit" lang="en">Sign Up</button>
                             </div>
                         </form>
-                        <p class="showcase-demo__label">Session Modal — Sign Up</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">Modal de sesión — Registro</figcaption>
+                    </figure>
 
-                    <div class="showcase-demo showcase-demo--wide" id="session-modal-choose">
-                        <section class="session-modal session-modal--choose" aria-labelledby="session-choose-title">
+                    <figure class="showcase-demo showcase-demo--wide" id="session-modal-choose" lang="en">
+                        <section
+                            class="session-modal session-modal--choose"
+                            aria-labelledby="session-choose-title"
+                        >
                             <div class="session-modal__header session-modal__header--choose">
-                                <h3 class="session-modal__title session-modal__title--choose" id="session-choose-title" lang="en">You must be logged to do this</h3>
+                                <h3
+                                    class="session-modal__title session-modal__title--choose"
+                                    id="session-choose-title"
+                                    lang="en"
+                                >
+                                    You must be logged to do this
+                                </h3>
                             </div>
                             <div class="session-modal__actions">
-                                <a class="button button--reversed" href="#session-modal-login" lang="en">Login</a>
-                                <a class="button button--light" href="#session-modal-signup" lang="en">Sign Up</a>
+                                <a
+                                    class="button button--reversed"
+                                    href="#session-modal-login"
+                                    lang="en"
+                                    >Login</a
+                                >
+                                <a
+                                    class="button button--light"
+                                    href="#session-modal-signup"
+                                    lang="en"
+                                    >Sign Up</a
+                                >
                             </div>
                         </section>
-                        <p class="showcase-demo__label">Session Modal — Choose Method</p>
-                    </div>
+                        <figcaption class="showcase-demo__label">Modal de sesión — Elegir método</figcaption>
+                    </figure>
                 </div>
             </section>
 
-            <section class="showcase-section" id="route-selection-panel" aria-labelledby="titulo-route-selection-panel">
-                <h2 class="showcase-section__title" id="titulo-route-selection-panel">Route Selection Panel</h2>
-                <p class="showcase-section__note">
-                    Panel with SearchBar and origin and destination fields. On the screens it
-                    is composed with <code>.o-search</code>, <code>.search-bar</code> and
-                    <code>.o-route-form</code>.
-                </p>
-                <div class="showcase-demo showcase-demo--wide">
+            <section
+                class="showcase-section"
+                id="route-selection-panel"
+                aria-labelledby="titulo-route-selection-panel"
+            >
+                <h2 class="showcase-section__title" id="titulo-route-selection-panel">Panel de selección de ruta</h2>
+                <figure class="showcase-demo showcase-demo--wide" lang="en">
                     <div class="route-selection-panel">
                         <div class="o-search route-selection-panel__header">
                             <a class="circle-button" href="index.html" aria-label="Back to home">
-                                <span class="material-symbols-rounded circle-button__icon" aria-hidden="true">arrow_back</span>
+                                <span
+                                    class="material-symbols-rounded circle-button__icon"
+                                    aria-hidden="true"
+                                    >arrow_back</span
+                                >
                             </a>
                             <div class="search-bar">
-                                <span class="material-symbols-rounded search-bar__icon" aria-hidden="true">search</span>
+                                <span
+                                    class="material-symbols-rounded search-bar__icon"
+                                    aria-hidden="true"
+                                    >search</span
+                                >
                                 <span>Bar Manolo</span>
                             </div>
                         </div>
-                        <form class="o-route-form route-selection-panel__form" method="get" aria-label="Route details (demo)">
+                        <form
+                            class="o-route-form route-selection-panel__form"
+                            method="get"
+                            aria-label="Route details (demo)"
+                        >
                             <div class="o-route-form__field">
-                                <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">navigation</span>
-                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-origen" aria-label="Origin" placeholder="Your location">
+                                <span
+                                    class="material-symbols-rounded o-route-form__icon"
+                                    aria-hidden="true"
+                                    >navigation</span
+                                >
+                                <input
+                                    class="input input--padding o-route-form__input"
+                                    type="text"
+                                    name="route-selection-origen"
+                                    aria-label="Origin"
+                                    placeholder="Your location">
                             </div>
                             <div class="o-route-form__field">
-                                <span class="material-symbols-rounded o-route-form__icon" aria-hidden="true">location_on</span>
-                                <input class="input input--padding o-route-form__input" type="text" name="route-selection-destino" aria-label="Destination" placeholder="Bar Manolo">
+                                <span
+                                    class="material-symbols-rounded o-route-form__icon"
+                                    aria-hidden="true"
+                                    >location_on</span
+                                >
+                                <input
+                                    class="input input--padding o-route-form__input"
+                                    type="text"
+                                    name="route-selection-destino"
+                                    aria-label="Destination"
+                                    placeholder="Bar Manolo">
                             </div>
                         </form>
                     </div>
-                    <p class="showcase-demo__label">.route-selection-panel</p>
-                </div>
+                    <figcaption class="showcase-demo__label">.route-selection-panel</figcaption>
+                </figure>
             </section>
 
-            <section class="showcase-section" id="side-option-panel" aria-labelledby="titulo-side-option-panel">
-                <h2 class="showcase-section__title" id="titulo-side-option-panel">Side Option Panel</h2>
-                <p class="showcase-section__note">
-                    Desktop side navigation, with the main options at the top and Settings and
-                    Account at the bottom.
-                </p>
-                <div class="showcase-demo">
+            <section
+                class="showcase-section"
+                id="side-option-panel"
+                aria-labelledby="titulo-side-option-panel"
+            >
+                <h2 class="showcase-section__title" id="titulo-side-option-panel">Panel de opciones lateral</h2>
+                <figure class="showcase-demo" lang="en">
                     <nav class="side-option-panel" aria-label="Side panel (demo)">
                         <ul class="side-option-panel__group">
                             <li>
-                                <a class="menu-option menu-option--vertical menu-option--side" href="index.html">
-                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">search</span>
+                                <a
+                                    class="menu-option menu-option--vertical menu-option--side"
+                                    href="index.html"
+                                >
+                                    <span
+                                        class="material-symbols-rounded side-option-panel__icon"
+                                        aria-hidden="true"
+                                        >search</span
+                                    >
                                     <span lang="en">Explore</span>
                                 </a>
                             </li>
                             <li>
-                                <button type="button" disabled class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Bookmarks not available yet">
-                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">bookmark</span>
+                                <button
+                                    type="button"
+                                    disabled
+                                    class="menu-option menu-option--vertical menu-option--side menu-option--static"
+                                    title="Bookmarks not available yet"
+                                >
+                                    <span
+                                        class="material-symbols-rounded side-option-panel__icon"
+                                        aria-hidden="true"
+                                        >bookmark</span
+                                    >
                                     <span lang="en">Bookmarks</span>
                                 </button>
                             </li>
                         </ul>
                         <ul class="side-option-panel__group">
                             <li>
-                                <button type="button" disabled class="menu-option menu-option--vertical menu-option--side menu-option--static" title="Settings not available yet">
-                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">settings</span>
+                                <button
+                                    type="button"
+                                    disabled
+                                    class="menu-option menu-option--vertical menu-option--side menu-option--static"
+                                    title="Settings not available yet"
+                                >
+                                    <span
+                                        class="material-symbols-rounded side-option-panel__icon"
+                                        aria-hidden="true"
+                                        >settings</span
+                                    >
                                     <span lang="en">Settings</span>
                                 </button>
                             </li>
                             <li>
-                                <a class="menu-option menu-option--vertical menu-option--side" href="account.html">
-                                    <span class="material-symbols-rounded side-option-panel__icon" aria-hidden="true">account_circle</span>
+                                <a
+                                    class="menu-option menu-option--vertical menu-option--side"
+                                    href="account.html"
+                                >
+                                    <span
+                                        class="material-symbols-rounded side-option-panel__icon"
+                                        aria-hidden="true"
+                                        >account_circle</span
+                                    >
                                     <span lang="en">Account</span>
                                 </a>
                             </li>
                         </ul>
                     </nav>
-                    <p class="showcase-demo__label">.side-option-panel</p>
-                </div>
-            </section>
-
-            <section class="showcase-section" id="pendientes" aria-labelledby="titulo-pendientes">
-                <h2 class="showcase-section__title" id="titulo-pendientes">
-                    Pending from Figma (not implemented)
-                </h2>
-                <ul class="showcase-list">
-                    <li>
-                        Search and suggestions are static screens: there is no interactive
-                        filtering of results yet.
-                    </li>
-                    <li>Open_* selects: the open list is native HTML</li>
-                    <li>
-                        The session flow is not implemented: Login and Sign Up are catalog
-                        demos, with no authentication.
-                    </li>
-                    <li>
-                        Map (.map and variants): fixed full-screen background per page, it has
-                        no demo in this catalog.
-                    </li>
-                </ul>
+                    <figcaption class="showcase-demo__label">.side-option-panel</figcaption>
+                </figure>
             </section>
         </main>
     </body>
